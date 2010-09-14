@@ -1,0 +1,27 @@
+In Less 1.x, you could define (for example) a common button style, including :hover and :focus behaviours, in a mixin as such:
+
+<pre>
+    .button-styles() {
+      color: #fff;
+      :hover {
+        color: #eee;
+      }
+    }
+</pre>
+
+and that would output as expected, to style the button that it is mixin'd on, as opposed to its children. In this example:
+
+<pre>
+    button {
+      .common-button-styles();
+    }
+</pre>
+
+renders in Less 1.x to:
+
+<pre>
+    button { color: #fff; }
+    button:hover { color: #eee; }
+</pre>
+
+You can achieve the same behaviour in Less 2 (less.js) by using "&:hover" instead, and less.js will compile as expected.
