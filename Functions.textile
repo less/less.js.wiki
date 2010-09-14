@@ -1,0 +1,41 @@
+less.js has some pretty cool functions you can use in your styles.
+
+h2. Generating colours
+
+<pre>
+rgb(r, g, b)
+</pre>
+
+<pre>
+rgba(r, g, b, a)
+</pre>
+
+<pre>
+hsl(h, s, l)
+</pre>
+
+<pre>
+hsla(h, s, l, a)
+</pre>
+
+h2. Modifying colours
+
+<pre>
+saturate(color, amount)
+</pre>
+
+<pre>
+desaturate(color, amount)
+</pre>
+
+<pre>
+lighten(color, amount)
+</pre>
+
+<pre>
+darken(color, amount)
+</pre>
+
+<pre>
+greyscale(color, amount)
+</pre>
