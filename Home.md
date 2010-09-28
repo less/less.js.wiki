@@ -42,7 +42,7 @@ And we want to use these properties inside other rule-sets. Well, we just have t
 
 The properties of the .bordered class will now appear in both #menu a and .post a. (Note that you can also use #ids as mixins)
 
-#### Nested rules
+### Nested rules
 
 LESS gives you the ability to use nesting instead of, or in combination with cascading. Lets say we have the following CSS:
 
