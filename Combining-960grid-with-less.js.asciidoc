@@ -1,26 +1,23 @@
 Using less.js can maximize the potential of CSS grid frameworks like 960grid, Blue Print, and OOCSS.
 
-The following is a version of the 960grid framework rewritten into in less.js:
-
-The result is not only cleaner and lighter code but greater flexibility.
+The following is the 960grid framework rewritten as less.js:
 
 ```css
-/* Grid >> Global
+/* Grid Constants
 ----------------------------------------------------------------------------------------------------*/
 @gridMargin 		: 10px;
 @totalMargin 		: @gridMargin * 2;
 @colWidth 		: 40px;
+@gridWidth 		: 960px;
 
-/* Containers
-----------------------------------------------------------------------------------------------------*/
+/* Containers */
 .container_24 {
 	margin-left: auto;
 	margin-right: auto;
-	width: 960px;
+	width: @gridWidth;
 }
 
-/* instead of grid_1, grid_2, etc.
-----------------------------------------------------------------------------------------------------*/
+/* instead of grid_1, grid_2, etc. */
 .grid960 (@gridNum) {
 	width: (@colWidth * @gridNum) - @totalMargin;
 	display:inline;
@@ -30,26 +27,22 @@ The result is not only cleaner and lighter code but greater flexibility.
 	margin-right: @gridMargin;
 }
 
-/* instead of prefix_1, prefix_2, etc.
-----------------------------------------------------------------------------------------------------*/
+/* instead of prefix_1, prefix_2, etc. */
 .prefix960 (@gridNum) {
 	padding-left:@colWidth * @gridNum;
 }
 
-/* instead of sufix_1, sufix_2, etc.
-----------------------------------------------------------------------------------------------------*/
+/* instead of sufix_1, sufix_2, etc. */
 .suffix960 (@gridNum) {
 	padding-right: @colWidth * @gridNum;
 }
 
-/* instead of push_1, push_2, etc.
-----------------------------------------------------------------------------------------------------*/
+/* instead of push_1, push_2, etc. */
 .push960 (@gridNum) {
 	left: (@colWidth * @gridNum);
 }
 
-/* instead of pull_1, pull_2, etc.
-----------------------------------------------------------------------------------------------------*/
+/* instead of pull_1, pull_2, etc. */
 .pull960 (@gridNum) {
 	@thisCol : @colWidth * @gridNum;
 	left : ( (@thisCol) - ( (@thisCol) * 2) );
