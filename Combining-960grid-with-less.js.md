@@ -1,7 +1,8 @@
-
 Using less.js can maximize the potential of CSS grid frameworks like 960grid, Blue Print, and OOCSS.
 
-The following is the 960grid framework rewritten as less.js:
+##960grid in less.js
+
+The following is 960grid framework rewritten as less.js:
 
 ```css
 /* Grid Constants
@@ -81,13 +82,14 @@ The following is the 960grid framework rewritten as less.js:
 	}
 }
 ```
-==Applying grid styling
+##Applying grid styling to elements
 Applying the styling to html elements is simple.
 
 ```css
 
 #Wrapper {
 	.container_24;
+	.clearfix;
 }
 
 #Page {
