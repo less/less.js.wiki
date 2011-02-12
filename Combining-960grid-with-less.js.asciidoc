@@ -64,9 +64,14 @@ The result is not only cleaner and lighter code but greater flexibility.
 }
 ```
 
-There are obviously ways to truly make this more dynamic
+Applying the styling to html elements is simple.
 
 ```css
+
+#Wrapper {
+	.container_24;
+}
+
 #Page {
 	.grid960(19);
 	.push960(5);
@@ -75,5 +80,13 @@ There are obviously ways to truly make this more dynamic
 #Sidebar{
 	.grid960(5);
 	.pull960(19);
+}
+#Footer {
+	.container_24;
+	//create 6 equal columns 
+	> .section {
+		.grid960(4);
+		.alpha;
+	}
 }
 ```
