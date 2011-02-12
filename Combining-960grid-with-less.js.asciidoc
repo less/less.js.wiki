@@ -1,3 +1,4 @@
+
 Using less.js can maximize the potential of CSS grid frameworks like 960grid, Blue Print, and OOCSS.
 
 The following is the 960grid framework rewritten as less.js:
@@ -55,8 +56,32 @@ The following is the 960grid framework rewritten as less.js:
 .omega {
 	margin-right: 0;
 }
+/* http://sonspring.com/journal/clearing-floats */
+.clear {
+	clear: both;
+	display: block;
+	overflow: hidden;
+	visibility: hidden;
+	width: 0;
+	height: 0;
+}
+.clearfix {
+	display: inline-block;
+	*display : inline;
+	zoom : 1;
+	&:after {
+		clear: both;
+		content: ' ';
+		display: block;
+		font-size: 0;
+		line-height: 0;
+		visibility: hidden;
+		width: 0;
+		height: 0;
+	}
+}
 ```
-
+==Applying grid styling
 Applying the styling to html elements is simple.
 
 ```css
