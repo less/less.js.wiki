@@ -77,4 +77,3 @@ There are obviously ways to truly make this more dynamic
 	.pull960(19);
 }
 ```
-There are some advantages with 
