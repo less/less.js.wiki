@@ -9,7 +9,7 @@ In LESS 1.x, you could define a common button style, including `:hover` and `:fo
     }
 ```
 
-And this would output as expected.  It would style the button that it's used on (as opposed to its children). 
+And this would output as expected.  It would style the button it's used on (as opposed to its children). 
 
 To continue the above example (in LESS 1.x):
 
