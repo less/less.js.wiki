@@ -1,8 +1,8 @@
-Using less.js can maximize the potential of CSS grid frameworks like 960grid, Blue Print, and OOCSS.
+Using LESS.js can maximize the potential of CSS grid frameworks like 960grid, Blue Print, and OOCSS.
 
-##960grid in less.js
+##960grid in LESS.js
 
-The following is 960grid framework rewritten as less.js:
+The following is 960grid framework rewritten as LESS.js:
 
 ```css
 /* Grid Constants
