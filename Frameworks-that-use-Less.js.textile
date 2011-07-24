@@ -1,4 +1,0 @@
-Here is a list of css frameworks that build apon less.js:
-
-* "Flaw{LESS} Css Framework":http://github.com/DominikGuzei/flawless.css
-* "Centage!":http://centage.peruste.net
