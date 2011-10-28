@@ -12,7 +12,7 @@ Here's a little bash script that converts a folder full of PNGs to a .less file,
         echo "@gfx_$f: \"data:$(file -b --mime-type "$i");base64,$(base64 -w0 "$i")\";"
         echo "@size_$f: $(gm identify -format "%wpx %hpx" "$i" 2>/dev/null);"
     done > "$TMP";
-    mv "$TMP" "$DST"`
+    mv "$TMP" "$DST"
 
 You may need to change paths/params to `mktemp`, `file`, `base64` and `gm` [GraphicsMagick] according to your setup.
 
