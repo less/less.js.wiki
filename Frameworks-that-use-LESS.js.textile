@@ -7,3 +7,5 @@ Here’s a list of CSS frameworks using LESS.js:
 * "More Less":https://github.com/pailoro/Moreless
 * "Perkins":http://p.erkins.com/
 * "Golden Grid System":https://github.com/jonikorpi/Golden-Grid-System
+* "Ruby Less":https://github.com/cowboyd/less.rb
+* "Less In Rails Asset Pipeline":https://github.com/metaskills/less-rails
