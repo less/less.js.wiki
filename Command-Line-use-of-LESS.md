@@ -33,8 +33,6 @@ or
 
 `lessc input.less [output.css] [-compress]`
 
-or
-
 ### With .Less
 
 [.Less](http://www.dotlesscss.org)
