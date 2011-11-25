@@ -1,4 +1,4 @@
-This page focusses on GUI compilers. For command line usage see [this page](https://github.com/cloudhead/less.js/wiki/Command-Line-use-of-LESS).
+This page focusses on GUI compilers. For command line usage and tools see [this page](https://github.com/cloudhead/less.js/wiki/Command-Line-use-of-LESS).
 
 ## Cross platform
 1. [SimpLESS](http://wearekiss.com/simpless)
