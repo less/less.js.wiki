@@ -2,7 +2,7 @@ This page focusses on GUI compilers. For command line usage see [this page](http
 
 ***
 
-## Cros platform
+## Cross platform
 1. [SimpLESS](http://wearekiss.com/simpless)
 
 ## OSx
