@@ -4,7 +4,7 @@ Some examples of how to use LESS on the command line to compile .less files to .
 ### Wro4j Runner CLI
 Download the [wro4j-runner.jar](http://wro4j.googlecode.com/files/wro4j-runner-1.4.1-jar-with-dependencies.jar) file and run the following command: 
 
-~java -jar wro4j-runner-1.4.1-jar-with-dependencies.jar --preProcessors lessCss
+`java -jar wro4j-runner-1.4.1-jar-with-dependencies.jar --preProcessors lessCss
 
 More details can be found here: [Wro4j Runner CLI](http://code.google.com/p/wro4j/wiki/wro4jRunner)
 
