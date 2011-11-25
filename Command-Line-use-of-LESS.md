@@ -1,4 +1,4 @@
-Some examples of how to use LESS on the command line to compile .less files to .css.
+Some examples of how to use LESS on the command line to compile .less files to .css. For GUI compilers see [this page](https://github.com/cloudhead/less.js/wiki/GUI-compilers-that-use-LESS.js).
 
 ## *nix / OSX
 ### lessc
