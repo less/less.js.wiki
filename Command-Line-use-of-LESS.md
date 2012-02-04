@@ -36,7 +36,3 @@ or
 ### With .Less
 
 [.Less](http://www.dotlesscss.org)
-
-## Mac
-
-OK, not for the command line, but [LESS.app](http://incident57.com/less/) is an awesome friendly user interface for compiling .less to .css on OSX.
