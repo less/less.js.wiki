@@ -26,9 +26,3 @@ The binary included in this repository, `bin/lessc` works with Node.js on *nix a
 or 
 
 `lessc input.less [output.css] [-compress]`
-
-### with Node.js
-[Less.app for Windows (Sort of)](http://www.vertstudios.com/blog/less-app-windows-sorta/) with this usage:
-
-`node less.js` in the same directory as your .less files
-(Note: you'll need [this less.js](http://www.vertstudios.com/blog/images/less-app-windows/less.js))
