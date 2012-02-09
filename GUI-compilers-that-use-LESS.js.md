@@ -1,13 +1,21 @@
 This page focuses on GUI compilers. For command line usage and tools see [this page](https://github.com/cloudhead/less.js/wiki/Command-Line-use-of-LESS).
 
+Tip: try out the different LESS tools available for your platform, to see which one fits you best.
+
 ## Cross platform
 ### Crunch!
 [http://crunchapp.net/](http://crunchapp.net/)
+
+Crunch is not just a LESS compiler, it is also a LESS editor. If you work a lot with LESS files you should definitely try it out. 
+Crunch is build on the Adobe AIR platform.
 
 ![Crunch screenshot](http://crunchapp.net/img/screenshot4.png)
 
 ### SimpLESS
 [http://wearekiss.com/simpless](http://wearekiss.com/simpless)
+
+SimpLESS is a minimalistic LESS compiler. Just drag, drop and compile. One of the unique features of SimpLESS is that it supports 'prefixing' your CSS by using [http://prefixr.com.](http://prefixr.com).
+SimpLESS is build on titanium platform.
 
 ![SimpLESS screenshot](http://wearekiss.com/lib/img/simpless/app-windows.png?1)
 
@@ -15,10 +23,14 @@ This page focuses on GUI compilers. For command line usage and tools see [this p
 ### LESS.app
 [http://incident57.com/less](http://incident57.com/less)
 
+LESS.app was the first GUI compiler for LESS. LESS.app has a 'Compiler' tab where you can see the compiler results.
+
 ![LESS.app screenshot](http://incident57.com/less/images/hero-window.png)
 
 ## Windows
 ### WinLess
 [http://winless.org](http://winless.org)
+
+WinLess started out as a clone of LESS.app. It takes a more feature-complete approach and has several settings. It also supports starting with command line arguments. 
 
 ![WinLess screenshot](http://files.web-mark.nl/winless/style/images/WinLess_Screenshot.png)
