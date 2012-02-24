@@ -10,4 +10,4 @@ Here’s a list of CSS frameworks using LESS.js:
 * "Ruby Less":https://github.com/cowboyd/less.rb
 * "Less In Rails Asset Pipeline":https://github.com/metaskills/less-rails
 * "Foundation (Branch:Less)":https://github.com/zurb/foundation/tree/less
-* "Graphite (ASP.NET)":http://graphite.estate.nl/
+* "Graphite, for ASP.NET platform":http://graphite.estate.nl/
