@@ -34,7 +34,7 @@ The following is 960grid framework rewritten as LESS.js:
 	padding-left:@colWidth * @gridNum;
 }
 
-/* instead of sufix_1, sufix_2, etc. */
+/* instead of suffix_1, suffix_2, etc. */
 .suffix960 (@gridNum) {
 	padding-right: @colWidth * @gridNum;
 }
