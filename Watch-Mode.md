@@ -9,3 +9,5 @@ var less = { env: "development" };
 <script type="text/javascript" src="/lib/less-1.3.0.min.js"></script>
 ```
 Note that the script must be run before the less.js file is included.
+
+This manually puts Less in development mode, and enables watch mode.
