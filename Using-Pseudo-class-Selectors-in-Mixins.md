@@ -1,7 +1,7 @@
 In LESS 1.x, you could define a common button style, including `:hover` and `:focus` behaviours, in a mixin like this:
 
 ```css
-    .button-styles() {
+    .common-button-styles() {
         color: #fff;
         :hover {
             color: #eee;
