@@ -26,3 +26,11 @@ The binary included in this repository, `bin/lessc` works with Node.js on *nix a
 or 
 
 `lessc input.less [output.css] [-compress]`
+
+### dotless
+[dotless for Windows](http://www.dotlesscss.org/) can be run like this:
+
+`dotless.Compiler.exe [-switches] <inputfile> [outputfile]`
+
+
+
