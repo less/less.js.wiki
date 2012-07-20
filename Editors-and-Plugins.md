@@ -1,0 +1,9 @@
+netbeans http://plugins.netbeans.org/plugin/32782/lesscss-module (please someone can update it to netbeans 7? ;) )
+
+textmate https://github.com/appden/less.tmbundle
+
+vim https://github.com/groenewege/vim-less
+
+jetBrains (build in support) http://www.jetbrains.com/phpstorm/
+
+Visual studio http://visualstudiogallery.msdn.microsoft.com/dd5635b0-3c70-484f-abcb-cbdcabaa9923
