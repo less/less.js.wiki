@@ -4,6 +4,8 @@ textmate https://github.com/appden/less.tmbundle
 
 vim https://github.com/groenewege/vim-less
 
+sublimetext (build in support) http://sublimetext.com/
+
 jetBrains (build in support) http://www.jetbrains.com/phpstorm/
 
 Visual studio http://visualstudiogallery.msdn.microsoft.com/dd5635b0-3c70-484f-abcb-cbdcabaa9923
