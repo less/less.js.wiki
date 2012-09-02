@@ -8,4 +8,6 @@ sublimetext (build in support) http://sublimetext.com/
 
 jetBrains (build in support) http://www.jetbrains.com/phpstorm/
 
-Visual studio http://visualstudiogallery.msdn.microsoft.com/dd5635b0-3c70-484f-abcb-cbdcabaa9923
+Visual Studio http://visualstudiogallery.msdn.microsoft.com/dd5635b0-3c70-484f-abcb-cbdcabaa9923
+
+Visual Studio 2012 http://visualstudiogallery.msdn.microsoft.com/07d54d12-7133-4e15-becb-6f451ea3bea6
