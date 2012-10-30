@@ -2,6 +2,7 @@
 
 ### Java
 * [LESS Engine](https://github.com/Asual/lesscss-engine) (Runs less.js in the Rhino JVM-based JavaScript interpreter)
+* [LESS CSS Compiler for Java](https://github.com/marceloverdijk/lesscss-java) (Runs less.js in the Rhino JVM-based JavaScript interpreter)
 * [Less4j](https://github.com/SomMeri/less4j) (Native Java implementation.  Warning: Alpha release - API may change)
 
 ### .Net
