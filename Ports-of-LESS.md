@@ -1,7 +1,8 @@
 ## LESS ported to or used in other languages, etc.
 
 ### Java
-* [LESS Engine](https://github.com/Asual/lesscss-engine)
+* [LESS Engine](https://github.com/Asual/lesscss-engine) (Runs less.js in the Rhino JVM-based JavaScript interpreter)
+* [Less4j](https://github.com/SomMeri/less4j) (Native Java implementation.  Warning: Alpha release - API may change)
 
 ### .Net
 * [LESS CSS for .Net](http://www.dotlesscss.org/)
@@ -12,4 +13,3 @@
 
 ### Ruby
 * [Less.js In Ruby's V8 Engine](https://github.com/cowboyd/less.rb)
-
