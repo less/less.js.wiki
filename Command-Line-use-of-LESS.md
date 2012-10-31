@@ -14,7 +14,7 @@ More details can be found here: [Wro4j Runner CLI](http://code.google.com/p/wro4
 
 The binary included in this repository, `bin/lessc` works with Node.js on *nix and OSX, and has the following usage:
 
-`lessc source [destination] [--version] [--compress] [--yui-compress] [--verbose] [--silent] [--no-color] [--include path]`
+`lessc source [destination] [--version] [--compress] [--yui-compress] [--verbose] [--silent] [--no-color] [--include-path=path1:path2]`
 
 ## Windows
 ### with Windows Script Host
