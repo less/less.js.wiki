@@ -16,6 +16,11 @@ The binary included in this repository, `bin/lessc` works with Node.js on *nix a
 
 `lessc source [destination] [--version] [--compress] [--yui-compress] [--verbose] [--silent] [--no-color] [--include-path=path1:path2]`
 
+### recess
+Twitter's code quality tool for CSS built on top of LESS
+
+https://github.com/twitter/recess
+
 ## Windows
 ### with Windows Script Host
 
@@ -31,6 +36,5 @@ or
 [dotless for Windows](http://www.dotlesscss.org/) can be run like this:
 
 `dotless.Compiler.exe [-switches] <inputfile> [outputfile]`
-
 
 
