@@ -21,6 +21,12 @@ Twitter's code quality tool for CSS built on top of LESS
 
 https://github.com/twitter/recess
 
+### CSS::LESSp
+
+http://search.cpan.org/~drinchev/CSS-LESSp/
+
+`lessp.pl css.less > css.css`
+
 ## Windows
 ### with Windows Script Host
 
