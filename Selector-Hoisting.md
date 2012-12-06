@@ -1,4 +1,4 @@
-When using the [nesting feature], it is difficult to override a rule based on the context of a parent selector.  Normally, this would require you to duplicate the nesting.  For example:
+When using **Nested rules**, it is difficult to override a rule based on the context of a parent selector.  Normally, this would require you to duplicate the nesting.  For example:
 
 	.car {
 		.exterior {
