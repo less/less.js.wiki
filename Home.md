@@ -146,8 +146,8 @@ Now if we want to mixin the `.button` class in our `#header a`, we can do:
   #bundle > .button;
 }
 ```
-
-LESS also allows you to access specific properties or variables from different rule-sets:
+Update: The current version of Less does not support namespaced variables or properties.  
+~~LESS also allows you to access specific properties or variables from different rule-sets:~~
 
 ```css
 #defaults {
@@ -163,7 +163,7 @@ LESS also allows you to access specific properties or variables from different r
 }
 ```
 
-Variables and accessors can be used almost interchangeably, use whichever is best suited for the situation. Accessors might make more sense if that property only needs to be accessed once.
+~~Variables and accessors can be used almost interchangeably, use whichever is best suited for the situation. Accessors might make more sense if that property only needs to be accessed once.~~
 
 ### Scope
 
