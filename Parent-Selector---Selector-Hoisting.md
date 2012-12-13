@@ -20,7 +20,7 @@ When using **Nested rules**, it is difficult to override a rule based on the con
 	}
 
 The code would be greatly improved if the overriding rules could be inline, right next to the original rules.  
-Putting an ampersand `&` after a selector will "hoist" the selector to the outer-most scope.  This feature is known as **Selector Hoisting**.  
+Putting a selector before an ampersand `&` will "hoist" the selector to the outer-most scope.  This feature is known as **Selector Hoisting**.  
 The above code can be rewritten as follows:  
 
 	.car {
