@@ -1,4 +1,4 @@
-## THESE EXAMPLES ARE INCORRECT. THE APPEND & CHARACTER DOES NOT COMBINE WITH OUTERMOST SCOPE
+## THESE EXAMPLES ARE INCORRECT. THE APPEND (&) CHARACTER DOES NOT COMBINE WITH OUTERMOST SCOPE
 
 When using **Nested rules**, it can be very useful to prepend a selector to the outermost (parent) scope.  This feature is known as "Parent Selectors", and can be done by putting the parent selector before an ampersand `&`.  This will "hoist" the selector to the outer-most scope.  
 
