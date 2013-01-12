@@ -7,7 +7,7 @@ Tip: try out the different LESS tools available for your platform, to see which 
 [http://crunchapp.net/](http://crunchapp.net/)
 
 Crunch is not just a LESS compiler, it is also a LESS editor for Windows and Mac. If you work a lot with LESS files, you should definitely try it out. 
-Crunch is build on the Adobe AIR platform.
+Crunch is built on the Adobe AIR platform.
 
 ![Crunch screenshot](http://crunchapp.net/img/Crunch.png)
 
