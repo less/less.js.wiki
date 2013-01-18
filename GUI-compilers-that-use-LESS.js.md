@@ -15,7 +15,7 @@ Crunch is built on the Adobe AIR platform.
 [http://wearekiss.com/simpless](http://wearekiss.com/simpless)
 
 SimpLESS is a minimalistic LESS compiler. Just drag, drop and compile. One of the unique features of SimpLESS is that it supports 'prefixing' your CSS by using [http://prefixr.com.](http://prefixr.com).
-SimpLESS is built on titanium platform.
+SimpLESS is built on the Titanium platform.
 
 ![SimpLESS screenshot](http://wearekiss.com/lib/img/simpless/app-windows.png?1)
 
