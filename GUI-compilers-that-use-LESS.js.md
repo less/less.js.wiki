@@ -19,6 +19,14 @@ SimpLESS is built on the Titanium platform.
 
 ![SimpLESS screenshot](http://wearekiss.com/lib/img/simpless/app-windows.png?1)
 
+##Linux
+###Plessc
+[https://github.com/Mte90/Plessc](https://github.com/Mte90/Plessc)
+
+Plessc is a gui fronted made with PyQT. Support the log and the option for open the less file (or the less file present in the folder of the input file) on the editor choosen.
+
+![Plessc screenshot](http://www.mte90.net/wp-content/uploads/2013/02/screenshot.png)
+
 ## OSx
 ### LESS.app
 [http://incident57.com/less](http://incident57.com/less)
