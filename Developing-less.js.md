@@ -1,13 +1,16 @@
-Install these tools
+## Install these tools
 
-cygwin
-  - ensure make is selected
-node
-phantomjs
+* cygwin (ensure make is selected)
+* node
+* phantomjs
 
 make sure the paths are setup. If you startup cygwin and type `node -v` you should see the node compiler. If you run `phantomjs -v` you should see the phantomjs version number.
 
+## git
+
 Next, clone the git repository locally.
+
+## usage
 
 To get the current version of the less compiler do `npm -g install less` - npm is the node package manager and "-g" installs it to be available globally.
 
