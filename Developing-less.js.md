@@ -8,6 +8,7 @@ make sure the paths are setup. If you startup cygwin and type `node -v` you shou
 
 * clone your less.js repository locally
 * navigate to your local less.js repository and run `npm install` this installs less' npm dependencies.
+* run `npm -g install uglify-js` if you want to do builds. This needs to be done so that uglify-js is available globally.
 
 ## usage
 
