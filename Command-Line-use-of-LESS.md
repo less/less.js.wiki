@@ -28,6 +28,11 @@ http://search.cpan.org/~drinchev/CSS-LESSp/
 
 `lessp.pl css.less > css.css`
 
+### autoless
+A .less files watcher, with dependency tracking (changes to imported files cause other files to be updated too) and growl notifications.
+
+https://github.com/jgonera/autoless
+
 ## Windows
 ### with Windows Script Host
 
