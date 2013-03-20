@@ -3,6 +3,14 @@ This page focuses on GUI compilers. For command line usage and tools see [this p
 Tip: try out the different LESS tools available for your platform, to see which one fits you best.
 
 ## Cross platform
+### Koala 
+
+Get it at: [http://koala-app.com/](http://koala-app.com/)
+
+Koala is a cross-platform gui application for less, sass adn coffeescript compilation,Features: cross platform, compile error notification supports and compile options supports. 
+
+![koala](http://koala-app.com/images/screenshots/windows.png)
+
 ### Crunch!
 [http://crunchapp.net/](http://crunchapp.net/)
 
