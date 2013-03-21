@@ -1,6 +1,12 @@
 ### Command line options
 > to do...
 
+#### option.name
+Type: `type`
+Default: `value`
+
+Description here...
+
 
 ### Browser Options
 > You can set options by setting things on a global LESS object **before** the script:
