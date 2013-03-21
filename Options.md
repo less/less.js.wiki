@@ -1,4 +1,4 @@
-## Command line options
+### Command line options
 > to do...
 
 #### option.name
@@ -8,7 +8,7 @@ Default: `value`
 Description here...
 
 
-## Browser Options
+### Browser Options
 > You can set options by setting things on a global LESS object **before** the script:
 
 ``` html
