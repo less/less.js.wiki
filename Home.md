@@ -1,13 +1,23 @@
 # Welcome to the LESS wiki!
-The official documentation for LESS and Less.js. 
+
+> The official documentation for LESS and Less.js. 
+
+As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS uses _existing CSS syntax_ for the extra features it adds. This makes learning LESS a _breeze_, and allows you to you fall back to CSS if in doubt.
 
 **Visit the website, [lesscss.org](http://www.lesscss.org)** for more information about the language and features.
 
+
+### [[Getting Started]]
+* [[About]]
+
+
 ### Developer information
-* [options](/cloudhead/less.js/wiki/Options)
+* [[Command Line Options]]
+* [[Browser Options]]
 * [Developing less.js](/cloudhead/less.js/wiki/Developing less.js)
 * [Roadmap](/cloudhead/less.js/wiki/Road Map.js)
 * [Other ports of LESS](/cloudhead/less.js/wiki/Ports-of-LESS)
+
 
 ### Usage and compiling
 **Command line**
@@ -19,6 +29,7 @@ The official documentation for LESS and Less.js.
 * [Editors and Plugins](/cloudhead/less.js/wiki/Editors-and-Plugins)
 * [Frameworks that use LESS.js](/cloudhead/less.js/wiki/Frameworks-that-use-LESS.js)
 * [Combining 960grid with LESS.js](/cloudhead/less.js/wiki/Combining-960grid-with-LESS.js)
+
 
 ### General information
 * [Problem solving deployments](/cloudhead/less.js/wiki/Problem solving deployments.js)
