@@ -1,5 +1,3 @@
-**TODO**: Combine with [[Command Line use of LESS]]
-
 > to do...
 
 #### option.name
