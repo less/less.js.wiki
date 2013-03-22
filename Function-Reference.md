@@ -1,86 +1,103 @@
-#Index
+## Index
 
-    escape(@string);               // URL encodes a string
-    e(@string);                    // escape string content
-    %(@string, values...);         // formats a string
 
-    unit(@dimension, [@unit: ""]); // remove or change the unit of a dimension
-    color(@string);                // parses a string to a color
-    data-uri([mimetype,] url);       // * inlines a resource and falls back to url()
+| Name                            | Description          |
+| ------------------------------- | -------------------- |
+| escape(@string);                | URL encodes a string |
+| e(@string);                     | escape string content |
+| %(@string, values...);          | formats a string |
 
-    ceil(@number);                 // rounds up to an integer
-    floor(@number);                // rounds down to an integer
-    percentage(@number);           // converts to a %, e.g. 0.5 -> 50%
-    round(number, [places: 0]);    // rounds a number to a number of places
-	sqrt(number);                  // * calculates square root of a number
-	abs(number);                   // * absolute value of a number
-	sin(number);                   // * sine function
-	asin(number);                  // * arcsine - inverse of sine function
-	cos(number);                   // * cosine function
-	acos(number);                  // * arccosine - inverse of cosine function
-	tan(number);                   // * tangent function
-	atan(number);                  // * arctangent - inverse of tangent function
-	pi();                          // * returns pi
-	pow(@base, @exponent);	   // * first argument raised to the power of the second argument
-	mod(number, number);	   // * first argument modulus second argument
+| Name                            | Description          |
+| ------------------------------- | -------------------- |
+| unit(@dimension, [@unit: ""]);  | remove or change the unit of a dimension |
+| color(@string);                 | parses a string to a color |
+| data-uri([mimetype,] url);        | * inlines a resource and falls back to url() |
 
-	convert(number, units);    // * converts between number types
-	unit(number, units);       // *changes number units without converting it
-	color(string);             // converts string or escaped value into color
+| Name                            | Description          |
+| ------------------------------- | -------------------- |
+| ceil(@number);                  | rounds up to an integer |
+| floor(@number);                 | rounds down to an integer |
+| percentage(@number);            | converts to a %, e.g. 0.5 -> 50% |
+| round(number, [places: 0]);     | rounds a number to a number of places |
+| sqrt(number);                   | * calculates square root of a number |
+| abs(number);                    | * absolute value of a number |
+| sin(number);                    | * sine function |
+| asin(number);                   | * arcsine - inverse of sine function |
+| cos(number);                    | * cosine function |
+| acos(number);                   | * arccosine - inverse of cosine function |
+| tan(number);                    | * tangent function |
+| atan(number);                   | * arctangent - inverse of tangent function |
+| pi();                           | * returns pi |
+| pow(@base, @exponent);      | * first argument raised to the power of the second argument |
+| mod(number, number);      | * first argument modulus second argument |
 
-    rgb(@r, @g, @b);                             // converts to a color
-    rgba(@r, @g, @b, @a);                        // converts to a color
-    argb(@color);                                // creates a #AARRGGBB
-    hsl(@hue, @saturation, @lightness);          // creates a color
-    hsla(@hue, @saturation, @lightness, @alpha); // creates a color
-    hsv(@hue, @saturation, @value);              // creates a color
-    hsva(@hue, @saturation, @value, @alpha);     // creates a color
+| Name                            | Description          |
+| ------------------------------- | -------------------- |
+| convert(number, units);     | * converts between number types |
+| unit(number, units);        | *changes number units without converting it |
+| color(string);              | converts string or escaped value into color |
 
-    hue(@color);           // returns the `hue` channel of @color in the HSL space
-    saturation(@color);    // returns the `saturation` channel of @color in the HSL space
-    lightness(@color);     // returns the 'lightness' channel of @color in the HSL space
-    hsvhue(@color);        // * returns the `hue` channel of @color in the HSV space
-    hsvsaturation(@color); // * returns the `saturation` channel of @color in the HSV space
-    hsvvalue(@color);      // * returns the 'value' channel of @color in the HSV space
-    red(@color);           // returns the 'red' channel of @color
-    green(@color);         // returns the 'green' channel of @color
-    blue(@color);          // returns the 'blue' channel of @color
-    alpha(@color);         // returns the 'alpha' channel of @color
-    luma(@color);          // returns the 'luma' value (perceptual brightness) of @color
+| Name                            | Description          |
+| ------------------------------- | -------------------- |
+| rgb(@r, @g, @b);                              | converts to a color |
+| rgba(@r, @g, @b, @a);                         | converts to a color |
+| argb(@color);                                 | creates a #AARRGGBB |
+| hsl(@hue, @saturation, @lightness);           | creates a color |
+| hsla(@hue, @saturation, @lightness, @alpha);  | creates a color |
+| hsv(@hue, @saturation, @value);               | creates a color |
+| hsva(@hue, @saturation, @value, @alpha);      | creates a color |
 
-    saturate(@color, 10%);                  // return a color 10% points *more* saturated
-    desaturate(@color, 10%);                // return a color 10% points *less* saturated
-    lighten(@color, 10%);                   // return a color 10% points *lighter*
-    darken(@color, 10%);                    // return a color 10% points *darker*
-    fadein(@color, 10%);                    // return a color 10% points *less* transparent
-    fadeout(@color, 10%);                   // return a color 10% points *more* transparent
-    fade(@color, 50%);                      // return @color with 50% transparency
-    spin(@color, 10);                       // return a color with a 10 degree larger in hue
-    mix(@color1, @color2, [@weight: 50%]);  // return a mix of @color1 and @color2
-    greyscale(@color);                      // returns a grey, 100% desaturated color
-    contrast(@color1, [@darkcolor: black], [@lightcolor: white], [@threshold: 43%]); 
-                                            // return @darkcolor if @color1 is > 43% luma
-                                            // otherwise return @lightcolor, see notes
+| Name                            | Description          |
+| ------------------------------- | -------------------- |
+| hue(@color);            | returns the `hue` channel of @color in the HSL space |
+| saturation(@color);     | returns the `saturation` channel of @color in the HSL space |
+| lightness(@color);      | returns the 'lightness' channel of @color in the HSL space |
+| hsvhue(@color);         | * returns the `hue` channel of @color in the HSV space |
+| hsvsaturation(@color);  | * returns the `saturation` channel of @color in the HSV space |
+| hsvvalue(@color);       | * returns the 'value' channel of @color in the HSV space |
+| red(@color);            | returns the 'red' channel of @color |
+| green(@color);          | returns the 'green' channel of @color |
+| blue(@color);           | returns the 'blue' channel of @color |
+| alpha(@color);          | returns the 'alpha' channel of @color |
+| luma(@color);           | returns the 'luma' value (perceptual brightness) of @color |
 
-    multiply(@color1, @color2);
-    screen(@color1, @color2);
-    overlay(@color1, @color2);
-    softlight(@color1, @color2);
-    hardlight(@color1, @color2);
-    difference(@color1, @color2);
-    exclusion(@color1, @color2);
-    average(@color1, @color2);
-    negation(@color1, @color2);
+| Name                            | Description          |
+| ------------------------------- | -------------------- |
+| saturate(@color, 10%);                   | return a color 10% points *more* saturated |
+| desaturate(@color, 10%);                 | return a color 10% points *less* saturated |
+| lighten(@color, 10%);                    | return a color 10% points *lighter* |
+| darken(@color, 10%);                     | return a color 10% points *darker* |
+| fadein(@color, 10%);                     | return a color 10% points *less* transparent |
+| fadeout(@color, 10%);                    | return a color 10% points *more* transparent |
+| fade(@color, 50%);                       | return @color with 50% transparency |
+| spin(@color, 10);                        | return a color with a 10 degree larger in hue |
+| mix(@color1, @color2, [@weight: 50%]);   | return a mix of @color1 and @color2 |
+| greyscale(@color);                       | returns a grey, 100% desaturated color |
+| contrast(@color1, [@darkcolor: black], [@lightcolor: white], [@threshold: 43%]);   | return @darkcolor if @color1 is > 43% luma, otherwise return @lightcolor, see notes |
 
-	// * These functions are only available in the 1.4.0 beta
-	
-#String functions
-###escape
+| Name                            | Description          |
+| ------------------------------- | -------------------- |
+| multiply(@color1, @color2);  | description... |
+| screen(@color1, @color2);  |  description... |
+| overlay(@color1, @color2);  |  description... |
+| softlight(@color1, @color2);  |  description... |
+| hardlight(@color1, @color2);  |  description... |
+| difference(@color1, @color2);  |  description... |
+| exclusion(@color1, @color2);  |  description... |
+| average(@color1, @color2);  |  description... |
+| negation(@color1, @color2);  |  description... |
+
+\* These functions are only available in the 1.4.0 beta
+  
+
+## String functions
+
+### escape
 
 Applies [URL-encoding](http://en.wikipedia.org/wiki/Percent-encoding) to special characters found in the input string. 
 
 * Following characters are exceptions and not encoded: `,`, `/`, `?`, `@`, `&`, `+`, `'`, `~`, `!` and `$`. 
-* Most common encoded characters are: `<space>`, `#`, `^`, `(`, `)`, `{`, `}`, `|`, `:`, `>`, `<`, `;`, `]`, `[` and `=`.
+* Most common encoded characters are: `\<space\>`, `#`, `^`, `(`, `)`, `{`, `}`, `|`, `:`, `>`, `<`, `;`, `]`, `[` and `=`.
 
 Parameters:
 
@@ -98,7 +115,7 @@ Output:
     
 Note: Function behavior if a parameter is non-string parameters is not defined. Current implementation returns `undefined` on color and unchanged input on any other kind of argument. This behaviour should not be relied on and can change in the future.
 
-###e
+### e
 CSS escaping similar to `~"value"` syntax. It expects string as a parameter and return its content as is, but without quotes. It can be used to output CSS value which is either not valid CSS syntax, or uses proprietary syntax which LESS doesn�t recognize.
 
 Parameters:
@@ -117,7 +134,7 @@ Output:
     
 Note: The function accepts also `~""` escaped values and numbers as parameters. Anything else returns an error.
 
-###% format
+### % format
 The function `%("format", arguments ...)` formats a string. The first argument is string with placeholders. All placeholders start with percentage symbol `%` followed by letter `s`,`S`,`d`,`D`,`a`, or `A`. Remaining arguments contain expressions to replace placeholders. If you need to print the percentage symbol, escape it by another percentage `%%`.
 
 Use uppercase placeholders if you need to escape special characters into their utf-8 escape codes. 
@@ -308,7 +325,7 @@ Example:
 Output:
 
     5cm
-	
+  
 Example:
 
     sqrt(18.6%)
@@ -333,7 +350,7 @@ Example:
 Output:
 
     25cm
-	
+  
 Example:
 
     abs(-18.6%)
