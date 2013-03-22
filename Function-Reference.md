@@ -100,17 +100,17 @@
 * Following characters are exceptions and not encoded: `,`, `/`, `?`, `@`, `&`, `+`, `'`, `~`, `!` and `$`. 
 * Most common encoded characters are: `\<space\>`, `#`, `^`, `(`, `)`, `{`, `}`, `|`, `:`, `>`, `<`, `;`, `]`, `[` and `=`.
 
-**Parameters**:
+_Parameters_:
 
 * `string`: A string to escape
 
 **Returns**: escaped `string` content without quotes.
 
-**Example**:
+_Example_:
 
     escape('a=1')
 
-**Output**:
+_Output_:
 
     a%3D1
     
@@ -123,17 +123,17 @@ Note: Function behavior if a parameter is non-string parameters is not defined. 
 
 It expects string as a parameter and return its content as is, but without quotes. It can be used to output CSS value which is either not valid CSS syntax, or uses proprietary syntax which LESS doesn�t recognize.
 
-**Parameters**:
+_Parameters_:
 
 * `string`: A string to escape
 
 **Returns**: `string` content without quotes.
 
-**Example**:
+_Example_:
 
     filter: ~"ms:alwaysHasItsOwnSyntax.For.Stuff()";
 
-**Output**:
+_Output_:
 
     filter: ms:alwaysHasItsOwnSyntax.For.Stuff();
     
@@ -153,21 +153,21 @@ Placeholders:
 * `d`, `D`, `a`, `A` - can be replaced by any kind of argument (color, number, escaped value, expression, ...). If you use them in combination with string, the whole string will be used - including its quotes. However, the quotes are placed into the string as they are, they are not escaped by "/" nor anything similar.
 * `s`, `S` - can be replaced by any kind of argument except color. If you use them in combination with string, only the string value will be used - string quotes are omitted.
 
-**Parameters**:
+_Parameters_:
 
 * `string`: format string with placeholders,
 * `anything`* : values to replace placeholders.
 
 **Returns**: formatted `string`.
 
-**Example**:
+_Example_:
 
     format-a-d: %("repetitions: %a file: %d", 1 + 2, "directory/file.less");
     format-a-d-upper: %('repetitions: %A file: %D', 1 + 2, "directory/file.less");
     format-s: %("repetitions: %s file: %s", 1 + 2, "directory/file.less");
     format-s-upper: %('repetitions: %S file: %S', 1 + 2, "directory/file.less");
 
-**Output**:
+_Output_:
 
     format-a-d: "repetitions: 3 file: "directory/file.less"";
     format-a-d-upper: "repetitions: 3 file: %22directory%2Ffile.less%22";
@@ -183,15 +183,15 @@ Placeholders:
 
 > Parses a color, so a string representing a color becomes a color.
 
-**Parameters**:
+_Parameters_:
 
 * `string`: A string of the color
 
-**Example**:
+_Example_:
 
     color("#aaa");
 
-**Output**:
+_Output_:
 
     #aaa
 
@@ -200,24 +200,24 @@ Placeholders:
 
 > Remove or change the unit of a dimension
 
-**Parameters**:
+_Parameters_:
 
 * `dimension`: A number, with or without a dimension
 * `unit`: Optional: the unit to change to, or if omitted it will remove the unit
 
-**Example**:
+_Example_:
 
     unit(5, px)
 
-**Output**:
+_Output_:
 
     5px
 
-**Example**:
+_Example_:
 
     unit(5em)
 
-**Output**:
+_Output_:
 
     5
 
@@ -226,16 +226,16 @@ Placeholders:
 
 > Inlines a resource and falls back to `url()` if the ieCompat option is on and the resource is too large, or if you use the function in the browser. If the mime is not given then node uses the mime package to determine the correct mime type.
 
-**Parameters**:
+_Parameters_:
 
 * `mimetype`: A mime type string. Optional.
 * `url`: The URL of the file to inline.
 
-**Example**:
+_Example_:
 
     data-uri('../data/image.jpg');
 
-**Output**:
+_Output_:
 
     url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');
 
@@ -243,11 +243,11 @@ Output in the browser:
 
     url('../data/image.jpg');
 
-**Example**:
+_Example_:
 
     data-uri('image/jpeg;base64', '../data/image.jpg');
 
-**Output**:
+_Output_:
 
     url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');
 
@@ -257,17 +257,17 @@ Output in the browser:
 
 > Rounds up to the next highest integer.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number.
 
 **Returns**: `integer`
 
-**Example**:
+_Example_:
 
     ceil(2.4)
 
-**Output**:
+_Output_:
 
 
     3
@@ -275,17 +275,17 @@ Output in the browser:
 
 > Rounds down to the next lowest integer.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number.
 
 **Returns**: `integer`
 
-**Example**:
+_Example_:
 
     floor(2.6)
 
-**Output**:
+_Output_:
 
 
     2
@@ -293,17 +293,17 @@ Output in the browser:
 
 > Converts a floating point number into a percentage string.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number.
 
 **Returns**: `string`
 
-**Example**:
+_Example_:
 
     percentage(0.5)
 
-**Output**:
+_Output_:
 
 
     50%
@@ -311,26 +311,26 @@ Output in the browser:
 
 > Applies rounding.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number.
 * `decimalPlaces`: Optional: The number of decimal places to round to. Defaults to 0.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     round(1.67)
 
-**Output**:
+_Output_:
 
     2
 
-**Example**:
+_Example_:
 
     round(1.67, 1)
 
-**Output**:
+_Output_:
 
     1.7
 
@@ -339,25 +339,25 @@ Output in the browser:
 
 > Calculates square root of a number. Keeps units as they are.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     sqrt(25cm)
 
-**Output**:
+_Output_:
 
     5cm
   
-**Example**:
+_Example_:
 
     sqrt(18.6%)
 
-**Output**:
+_Output_:
 
     4.312771730569565%;
 
@@ -366,25 +366,25 @@ Output in the browser:
 
 > Calculates absolute value of a number. Keeps units as they are.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     abs(25cm)
 
-**Output**:
+_Output_:
 
     25cm
   
-**Example**:
+_Example_:
 
     abs(-18.6%)
 
-**Output**:
+_Output_:
 
     18.6%;
 
@@ -396,19 +396,19 @@ Output in the browser:
 
 Assumes radians on numbers without units.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     sin(1); // sine of 1 radian
     sin(1deg); // sine of 1 degree
     sin(1grad); // sine of 1 gradian
 
-**Output**:
+_Output_:
 
     0.8414709848078965; // sine of 1 radian
     0.01745240643728351; // sine of 1 degree
@@ -421,19 +421,19 @@ Assumes radians on numbers without units.
 
 Returns number in radians e.g. a number between -&pi;/2 and &pi;/2.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number from [-1, 1] interval.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     asin(-0.8414709848078965)
     asin(0) 
     asin(2)
 
-**Output**:
+_Output_:
 
     -1rad
     0rad
@@ -446,19 +446,19 @@ Returns number in radians e.g. a number between -&pi;/2 and &pi;/2.
 
 Assumes radians on numbers without units.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     cos(1) // cosine of 1 radian
     cos(1deg) // cosine of 1 degree
     cos(1grad) // cosine of 1 gradian
 
-**Output**:
+_Output_:
 
     0.5403023058681398 // cosine of 1 radian
     0.9998476951563913 // cosine of 1 degree
@@ -471,19 +471,19 @@ Assumes radians on numbers without units.
 
 Returns number in radians e.g. a number between 0 and &pi;.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number from [-1, 1] interval.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     acos(0.5403023058681398)
     acos(1) 
     acos(2)
 
-**Output**:
+_Output_:
 
     1rad
     0rad
@@ -496,19 +496,19 @@ Returns number in radians e.g. a number between 0 and &pi;.
 
 Assumes radians on numbers without units.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     tan(1) // tangent of 1 radian
     tan(1deg) // tangent of 1 degree
     tan(1grad) // tangent of 1 gradian
 
-**Output**:
+_Output_:
 
     1.5574077246549023 // tangent of 1 radian
     0.017455064928217585 // tangent of 1 degree
@@ -521,19 +521,19 @@ Assumes radians on numbers without units.
 
 Returns number in radians e.g. a number between -&pi;/2 and &pi;/2.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: A floating point number.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     atan(-1.5574077246549023)
     atan(0)
     round(atan(22), 6) // arctangent of 22 rounded to 6 decimal places
 
-**Output**:
+_Output_:
 
     -1rad
     0rad
@@ -544,17 +544,17 @@ Returns number in radians e.g. a number between -&pi;/2 and &pi;/2.
 
 > Returns &pi; (pi);
 
-**Parameters**:
+_Parameters_:
 
 * none
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     pi()
 
-**Output**:
+_Output_:
 
     3.141592653589793
 
@@ -565,14 +565,14 @@ Returns number in radians e.g. a number between -&pi;/2 and &pi;/2.
 
 Returned value has the same dimension as the first parameter and the dimension of the second parameter is ignored.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: base -a floating point number.
 * `number`: exponent - a floating point number.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     pow(0cm, 0px)
     pow(25, -2)
@@ -580,7 +580,7 @@ Returned value has the same dimension as the first parameter and the dimension o
     pow(-25, 0.5)
     pow(-25%, -0.5)
 
-**Output**:
+_Output_:
 
     1cm
     0.0016
@@ -595,20 +595,20 @@ Returned value has the same dimension as the first parameter and the dimension o
 
 Returned value has the same dimension as the first parameter, the dimension of the second parameter is ignored. The function is able to handle also negative and floating point numbers.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: a floating point number.
 * `number`: a floating point number.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     mod(0cm, 0px)
     mod(11cm, 6px);
     mod(-26%, -5);
 
-**Output**:
+_Output_:
 
     NaNcm;
     5cm
@@ -627,20 +627,20 @@ Compatible unit groups:
 * angle: `rad`, `deg`, `grad` and `turn`.
 
 
-**Parameters**:
+_Parameters_:
 
 * `number`: a floating point number with units.
 * `identifier`, `string` or `escaped value`: units
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     convert(9s, "ms")
     convert(14cm, mm)
     convert(8, mm) // incompatible unit types
 
-**Output**:
+_Output_:
 
     9000ms
     140mm
@@ -653,19 +653,19 @@ Compatible unit groups:
 
 The function assumes that second parameter contains valid unit type.
 
-**Parameters**:
+_Parameters_:
 
 * `number`: a floating point number with units.
 * `identifier` or `escaped value`: units.
 
 **Returns**: `number`
 
-**Example**:
+_Example_:
 
     unit(9s, ~"ms")
     unit(-9, m)
 
-**Output**:
+_Output_:
 
     9ms
     -9m
@@ -677,18 +677,18 @@ The function assumes that second parameter contains valid unit type.
 
 The input must contain color in hexadecimal or shorthand representation. 
 
-**Parameters**:
+_Parameters_:
 
 * `identifier` or `escaped value` with valid color in hexadecimal or shorthand representation.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     color("#445566")
     color(~"#123")
 
-**Output**:
+_Output_:
 
     #445566
     #112233
@@ -706,7 +706,7 @@ The input must contain color in hexadecimal or shorthand representation.
 
 Literal color values in standard HTML/CSS formats may also be used to define colors, for example `#ff0000`.
 
-**Parameters**:
+_Parameters_:
 
 * `red`: An integer 0-255 or percentage 0-100%.
 * `green`: An integer 0-255 or percentage 0-100%.
@@ -714,11 +714,11 @@ Literal color values in standard HTML/CSS formats may also be used to define col
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     rgb(90, 129, 32)
 
-**Output**:
+_Output_:
 
 
     #5a8120
@@ -726,7 +726,7 @@ Literal color values in standard HTML/CSS formats may also be used to define col
 
 > Creates a transparent color object from decimal red, green, blue and alpha (RGBA) values.
 
-**Parameters**:
+_Parameters_:
 
 * `red`: An integer 0-255 or percentage 0-100%.
 * `green`: An integer 0-255 or percentage 0-100%.
@@ -735,11 +735,11 @@ Literal color values in standard HTML/CSS formats may also be used to define col
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     rgba(90, 129, 32, 0.5)
 
-**Output**:
+_Output_:
 
 
     rgba(90, 129, 32, 0.5)
@@ -749,17 +749,17 @@ Literal color values in standard HTML/CSS formats may also be used to define col
 
 This format is used in Internet Explorer, and .NET and Android development.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `string`
 
-**Example**:
+_Example_:
 
     argb(rgba(90, 23, 148, 0.5));
 
-**Output**:
+_Output_:
 
 
     #805a1794
@@ -767,7 +767,7 @@ This format is used in Internet Explorer, and .NET and Android development.
 
 > Creates an opaque color object from hue, saturation and lightness (HSL) values.
 
-**Parameters**:
+_Parameters_:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
@@ -775,15 +775,15 @@ This format is used in Internet Explorer, and .NET and Android development.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     hsl(90, 100%, 50%)
 
-**Output**:
+_Output_:
 
     #80ff00
 
-This is useful if you want to create a new color based on another color's channel, for **example**:
+This is useful if you want to create a new color based on another color's channel, for _example_:
 
     @new: hsl(hue(@old), 45%, 90%);
 
@@ -794,7 +794,7 @@ This is useful if you want to create a new color based on another color's channe
 
 > Creates a transparent color object from hue, saturation, lightness and alpha (HSLA) values.
 
-**Parameters**:
+_Parameters_:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
@@ -803,11 +803,11 @@ This is useful if you want to create a new color based on another color's channe
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     hsl(90, 100%, 50%, 0.5)
 
-**Output**:
+_Output_:
 
 
     rgba(128, 255, 0, 0.5)
@@ -817,7 +817,7 @@ This is useful if you want to create a new color based on another color's channe
 
 Note that this is not the same as `hsl`, and is a color space available in Photoshop.
 
-**Parameters**:
+_Parameters_:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
@@ -825,11 +825,11 @@ Note that this is not the same as `hsl`, and is a color space available in Photo
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     hsv(90, 100%, 50%)
 
-**Output**:
+_Output_:
 
     #408000
 
@@ -840,7 +840,7 @@ Note that this is not the same as `hsl`, and is a color space available in Photo
 
 Note that this is not the same as `hsla`, and is a color space available in Photoshop.
 
-**Parameters**:
+_Parameters_:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
@@ -849,11 +849,11 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     hsva(90, 100%, 50%, 0.5)
 
-**Output**:
+_Output_:
 
     rgba(64, 128, 0, 0.5)
 
@@ -864,17 +864,17 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 > Extracts the hue channel of a color object.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `integer` 0-360
 
-**Example**:
+_Example_:
 
     hue(hsl(90, 100%, 50%))
 
-**Output**:
+_Output_:
 
     90
 
@@ -883,17 +883,17 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 > Extracts the saturation channel of a color object.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `percentage` 0-100
 
-**Example**:
+_Example_:
 
     saturation(hsl(90, 100%, 50%))
 
-**Output**:
+_Output_:
 
     100%
 
@@ -903,17 +903,17 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 > Extracts the lightness channel of a color object.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `percentage` 0-100
 
-**Example**:
+_Example_:
 
     lightness(hsl(90, 100%, 50%))
 
-**Output**:
+_Output_:
 
     50%
 
@@ -923,17 +923,17 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 > Extracts the hue channel of a color object in the HSV color space.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `integer` 0-360
 
-**Example**:
+_Example_:
 
     hsvhue(hsv(90, 100%, 50%))
 
-**Output**:
+_Output_:
 
     90
 
@@ -943,17 +943,17 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 > Extracts the saturation channel of a color object in the HSV color space.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `percentage` 0-100
 
-**Example**:
+_Example_:
 
     hsvsaturation(hsv(90, 100%, 50%))
 
-**Output**:
+_Output_:
 
     100%
 
@@ -963,17 +963,17 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 > Extracts the value channel of a color object in the HSV color space.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `percentage` 0-100
 
-**Example**:
+_Example_:
 
     hsvvalue(hsv(90, 100%, 50%))
 
-**Output**:
+_Output_:
 
     50%
 
@@ -983,17 +983,17 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 > Extracts the red channel of a color object.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `integer` 0-255
 
-**Example**:
+_Example_:
 
     red(rgb(10, 20, 30))
 
-**Output**:
+_Output_:
 
     10
 
@@ -1003,17 +1003,17 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 > Extracts the green channel of a color object.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `integer` 0-255
 
-**Example**:
+_Example_:
 
     green(rgb(10, 20, 30))
 
-**Output**:
+_Output_:
 
     20
 
@@ -1023,17 +1023,17 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 > Extracts the blue channel of a color object.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `integer` 0-255
 
-**Example**:
+_Example_:
 
     blue(rgb(10, 20, 30))
 
-**Output**:
+_Output_:
 
     30
 
@@ -1043,17 +1043,17 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 > Extracts the alpha channel of a color object.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `float` 0-1
 
-**Example**:
+_Example_:
 
     alpha(rgba(10, 20, 30, 0.5))
 
-**Output**:
+_Output_:
 
     0.5
 
@@ -1065,17 +1065,17 @@ Note that this is not the same as `hsla`, and is a color space available in Phot
 
 Uses SMPTE C / Rec. 709 coefficients, as recommended in [WCAG 2.0](http://www.w3.org/TR/2008/REC-WCAG20-20081211/#relativeluminancedef). This calculation is also used in the contrast function.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `percentage` 0-100%
 
-**Example**:
+_Example_:
 
     luma(rgb(100, 200, 30))
 
-**Output**:
+_Output_:
 
     65%
 
@@ -1090,18 +1090,18 @@ Color operations generally take parameters in the same units as the values they 
 
 > Increase the saturation of a color by an absolute amount.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     saturate(hsl(90, 90%, 50%), 10%)
 
-**Output**:
+_Output_:
 
     #80ff00 // hsl(90, 100%, 50%)
 
@@ -1110,18 +1110,18 @@ Color operations generally take parameters in the same units as the values they 
 
 > Decrease the saturation of a color by an absolute amount.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     desaturate(hsl(90, 90%, 50%), 10%)
 
-**Output**:
+_Output_:
 
 
     #80e51a // hsl(90, 80%, 50%)
@@ -1129,18 +1129,18 @@ Color operations generally take parameters in the same units as the values they 
 
 > Increase the lightness of a color by an absolute amount.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     lighten(hsl(90, 90%, 50%), 10%)
 
-**Output**:
+_Output_:
 
 
     #99f53d // hsl(90, 90%, 60%)
@@ -1148,18 +1148,18 @@ Color operations generally take parameters in the same units as the values they 
 
 > Decrease the lightness of a color by an absolute amount.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     darken(hsl(90, 90%, 50%), 10%)
 
-**Output**:
+_Output_:
 
 
     #66c20a // hsl(90, 90%, 40%)
@@ -1169,18 +1169,18 @@ Color operations generally take parameters in the same units as the values they 
 
 Has no effect on opaque colours. To fade in the other direction use `fadeout`.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     fadein(hsla(90, 90%, 50%, 0.5), 10%)
 
-**Output**:
+_Output_:
 
 
     rgba(128, 242, 13, 0.6) // hsla(90, 90%, 50%, 0.6)
@@ -1188,18 +1188,18 @@ Has no effect on opaque colours. To fade in the other direction use `fadeout`.
 
 > Increase the transparency (or decrease the opacity) of a color, making it less opaque. To fade in the other direction use `fadein`.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     fadeout(hsla(90, 90%, 50%, 0.5), 10%)
 
-**Output**:
+_Output_:
 
     rgba(128, 242, 13, 0.4) // hsla(90, 90%, 50%, 0.6)
 
@@ -1208,18 +1208,18 @@ Has no effect on opaque colours. To fade in the other direction use `fadeout`.
 
 > Set the absolute transparency of a color. Can be applied to colors whether they already have an opacity value or not.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     fade(hsl(90, 90%, 50%), 10%)
 
-**Output**:
+_Output_:
 
     rgba(128, 242, 13, 0.1) //hsla(90, 90%, 50%, 0.1)
 
@@ -1238,19 +1238,19 @@ Do this instead:
 
 Colors are always returned as RGB values, so applying `spin` to a grey value will do nothing.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 * `angle`: A number of degrees to rotate (+ or -).
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     spin(hsl(10, 90%, 50%), 20)
     spin(hsl(10, 90%, 50%), -20)
 
-**Output**:
+_Output_:
 
     #f27f0d // hsl(30, 90%, 50%)
 
@@ -1259,7 +1259,7 @@ Colors are always returned as RGB values, so applying `spin` to a grey value wil
 
 > Mix two colors together in variable proportion. Opacity is included in the calculations.
 
-**Parameters**:
+_Parameters_:
 
 * `color1`: A color object.
 * `color1`: A color object.
@@ -1267,12 +1267,12 @@ Colors are always returned as RGB values, so applying `spin` to a grey value wil
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     mix(#ff0000, #0000ff, 50%)
     mix(rgba(100,0,0,1.0), rgba(0,100,0,0.5), 50%)
 
-**Output**:
+_Output_:
 
     #800080
 
@@ -1283,17 +1283,17 @@ Colors are always returned as RGB values, so applying `spin` to a grey value wil
 
 Because the saturation is not affected by hue, the resulting color mapping may be somewhat dull or muddy; `luma` may provide a better result as it extracts perceptual rather than linear brightness, for example `greyscale('#0000ff')` will return the same value as `greyscale('#00ff00')`, though they appear quite different in brightness to the human eye.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     greyscale(hsl(90, 90%, 50%))
 
-**Output**:
+_Output_:
 
 
     #808080 // hsl(90, 0%, 50%)
@@ -1303,7 +1303,7 @@ Because the saturation is not affected by hue, the resulting color mapping may b
 
 The light and dark parameters can be supplied in either order - the function will calculate their luma values and assign light and dark appropriately.
 
-**Parameters**:
+_Parameters_:
 
 * `color`: A color object to compare against.
 * `dark`: optional - A designated dark color (defaults to black).
@@ -1312,7 +1312,7 @@ The light and dark parameters can be supplied in either order - the function wil
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     contrast(#aaaaaa)
     contrast(#222222, #101010)
@@ -1320,7 +1320,7 @@ The light and dark parameters can be supplied in either order - the function wil
     contrast(hsl(90, 100%, 50%),#000000,#ffffff,40%);
     contrast(hsl(90, 100%, 50%),#000000,#ffffff,60%);
 
-**Output**:
+_Output_:
 
     #000000 // black
     #ffffff // white
@@ -1339,7 +1339,7 @@ These operations are _similar_ as the blend modes found in image editors like Ph
 
 > Multiply two colors. For each two colors their RGB channel are multiplied then divided by 255. The result is a darker color.
 
-**Parameters**:
+_Parameters_:
 
 * `color1`: A color object to multiply against.
 * `color2`: A color object to multiply against.
@@ -1407,14 +1407,14 @@ These operations are _similar_ as the blend modes found in image editors like Ph
 
 > Do the opposite effect from `multiply`. The result is a brighter color.
 
-**Parameters**:
+_Parameters_:
 
 * `color1`: A color object to _screen_ against.
 * `color2`: A color object to _screen_ against.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     screen(#ff6600, #000000);
 
@@ -1475,14 +1475,14 @@ These operations are _similar_ as the blend modes found in image editors like Ph
 
 > Combines the effect from both `multiply` and `screen`. Conditionally make light channels lighter and dark channels darker. **Note**: The results of the conditions are determined by the first color parameter.
 
-**Parameters**:
+_Parameters_:
 
 * `color1`: A color object to overlay another. Also it is the determinant color to make the result lighter or darker.
 * `color2`: A color object to be _overlayed_.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     overlay(#ff6600, #000000);
 
@@ -1543,14 +1543,14 @@ These operations are _similar_ as the blend modes found in image editors like Ph
 
 > Similar to `overlay` but avoid pure black resulting in pure black, and pure white resulting in pure white.
 
-**Parameters**:
+_Parameters_:
 
 * `color1`: A color object to _soft light_ another.
 * `color2`: A color object to be _soft lighten_.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     softlight(#ff6600, #000000);
 
@@ -1611,14 +1611,14 @@ These operations are _similar_ as the blend modes found in image editors like Ph
 
 > Similar to `overlay` but use the second color to detect light and dark channels instead of using the first color.
 
-**Parameters**:
+_Parameters_:
 
 * `color1`: A color object to overlay another.
 * `color2`: A color object to be _overlayed_. Also it is the determinant color to make the result lighter or darker.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     hardlight(#ff6600, #000000);
 
@@ -1679,14 +1679,14 @@ These operations are _similar_ as the blend modes found in image editors like Ph
 
 > Substracts the second color from the first color. The operation is made per RGB channels. The result is a darker color.
 
-**Parameters**:
+_Parameters_:
 
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     difference(#ff6600, #000000);
 
@@ -1747,14 +1747,14 @@ These operations are _similar_ as the blend modes found in image editors like Ph
 
 > Similar effect to `difference` with lower contrast.
 
-**Parameters**:
+_Parameters_:
 
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     exclusion(#ff6600, #000000);
 
@@ -1815,14 +1815,14 @@ These operations are _similar_ as the blend modes found in image editors like Ph
 
 > Compute the average of two colors. The operation is made per RGB channels.
 
-**Parameters**:
+_Parameters_:
 
 * `color1`: A color object.
 * `color2`: A color object.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     average(#ff6600, #000000);
 
@@ -1886,14 +1886,14 @@ These operations are _similar_ as the blend modes found in image editors like Ph
 
 The result is a brighter color. **Note**: The _opposite_ effect doesn't mean the _inverted_ effect as resulting to an _addition_ operation.
 
-**Parameters**:
+_Parameters_:
 
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
 **Returns**: `color`
 
-**Example**:
+_Example_:
 
     negation(#ff6600, #000000);
 
