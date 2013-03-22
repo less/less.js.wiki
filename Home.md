@@ -8,15 +8,6 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 
 **For more information** about the language and features visit [lesscss.org](http://www.lesscss.org).
 
-### Quick navigation
-
-| About Less.js              | Project & Community             | Getting Started               | Language Features         |
-|----------------------------|---------------------------------|-------------------------------|---------------------------|
-| ![About LESS](wiki/icons/about.png) | [[wiki/images/community.png]] | [[wiki/images/docs.png]] | [[wiki/images/features.png]] |
-| [[About Less.js|overview]] | [[Project & Community|less-project-and-community]] | [[Getting Started|getting-started]] | [[Language Features|features]]|
-| Introducing Less.js, the  | About our community and how to contribute | A step-by-step guide to getting started | Detailed technical documentation about Less.js Features |
-
-
 ### [[Getting Started]]
 * [[About]]
 
@@ -46,11 +37,3 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 * [[Include Data URI Base64 encoded images easily]]
 * [[Parent Selectors]]
 * [[Using Pseudo class Selectors in Mixins]]
-
-
-TESTS: Ignore these!
-
-[About LESS](https://github.com/cloudhead/less.js/wiki/icons/about.png)
-![About LESS](https://github.com/cloudhead/less.js/wiki/icons/about.png)
-[![About LESS|About](wiki/icons/help.png)](wiki/About)
-![About LESS](wiki/icons/help.png)
