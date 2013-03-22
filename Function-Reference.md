@@ -17,7 +17,7 @@
 | ------------------------------- | -------------------- |
 | `ceil(@number);`                  | rounds up to an integer |
 | `floor(@number);`                 | rounds down to an integer |
-| `percentage(@number);`            | converts to a %, e.g. 0.5 -> 50% |
+| `percentage(@number);`            | converts to a %, e.g. 0.5 > 50% |
 | `round(number, [places: 0]);`     | rounds a number to a number of places |
 | `sqrt(number);`                   | \* calculates square root of a number |
 | `abs(number);`                    | \* absolute value of a number |
@@ -73,7 +73,7 @@
 | `spin(@color, 10);`                        | return `@color` with a 10 degree larger in hue |
 | `mix(@color1, @color2, [@weight: 50%]);`   | return a mix of `@color1` and `@color2` |
 | `greyscale(@color);`                       | returns a grey, 100% desaturated color |
-| `contrast(@color1, [@darkcolor: black], [@lightcolor: white], [@threshold: 43%]);`   | return `@darkcolor` if `@color1 is > 43% luma`, otherwise return `@lightcolor`, see notes |
+| `contrast(@color1, [@darkcolor: black], [@lightcolor: white], [@threshold: 43%]);`   | return `@darkcolor` if `@color1 is> 43% luma`, otherwise return `@lightcolor`, see notes |
 
 | Name                            | Description          |
 | ------------------------------- | -------------------- |
@@ -92,133 +92,150 @@
 
 ## String functions
 
+
 ### escape
 
-Applies [URL-encoding](http://en.wikipedia.org/wiki/Percent-encoding) to special characters found in the input string. 
+> Applies [URL-encoding](http://en.wikipedia.org/wiki/Percent-encoding) to special characters found in the input string. 
 
 * Following characters are exceptions and not encoded: `,`, `/`, `?`, `@`, `&`, `+`, `'`, `~`, `!` and `$`. 
 * Most common encoded characters are: `\<space\>`, `#`, `^`, `(`, `)`, `{`, `}`, `|`, `:`, `>`, `<`, `;`, `]`, `[` and `=`.
 
-Parameters:
+**Parameters**:
 
 * `string`: A string to escape
 
-Returns: escaped `string` content without quotes.
+**Returns**: escaped `string` content without quotes.
 
-Example:
+**Example**:
 
     escape('a=1')
 
-Output:
+**Output**:
 
     a%3D1
     
 Note: Function behavior if a parameter is non-string parameters is not defined. Current implementation returns `undefined` on color and unchanged input on any other kind of argument. This behaviour should not be relied on and can change in the future.
 
-### e
-CSS escaping similar to `~"value"` syntax. It expects string as a parameter and return its content as is, but without quotes. It can be used to output CSS value which is either not valid CSS syntax, or uses proprietary syntax which LESS doesn�t recognize.
 
-Parameters:
+### e
+
+> CSS escaping similar to `~"value"` syntax. 
+
+It expects string as a parameter and return its content as is, but without quotes. It can be used to output CSS value which is either not valid CSS syntax, or uses proprietary syntax which LESS doesn�t recognize.
+
+**Parameters**:
 
 * `string`: A string to escape
 
-Returns: `string` content without quotes.
+**Returns**: `string` content without quotes.
 
-Example:
+**Example**:
 
     filter: ~"ms:alwaysHasItsOwnSyntax.For.Stuff()";
 
-Output:
+**Output**:
 
     filter: ms:alwaysHasItsOwnSyntax.For.Stuff();
     
 Note: The function accepts also `~""` escaped values and numbers as parameters. Anything else returns an error.
 
+
 ### % format
-The function `%("format", arguments ...)` formats a string. The first argument is string with placeholders. All placeholders start with percentage symbol `%` followed by letter `s`,`S`,`d`,`D`,`a`, or `A`. Remaining arguments contain expressions to replace placeholders. If you need to print the percentage symbol, escape it by another percentage `%%`.
+
+> The function `%("format", arguments ...)` formats a string. 
+
+The first argument is string with placeholders. All placeholders start with percentage symbol `%` followed by letter `s`,`S`,`d`,`D`,`a`, or `A`. Remaining arguments contain expressions to replace placeholders. If you need to print the percentage symbol, escape it by another percentage `%%`.
 
 Use uppercase placeholders if you need to escape special characters into their utf-8 escape codes. 
 The function escapes all special characters except `()'~!`. Space is encoded as `%20`. Lowercase placeholders leave special characters as they are. 
 
 Placeholders:
-* d, D, a, A - can be replaced by any kind of argument (color, number, escaped value, expression, ...). If you use them in combination with string, the whole string will be used - including its quotes. However, the quotes are placed into the string as they are, they are not escaped by "/" nor anything similar.
-* s, S - can be replaced by any kind of argument except color. If you use them in combination with string, only the string value will be used - string quotes are omitted.
+* `d`, `D`, `a`, `A` - can be replaced by any kind of argument (color, number, escaped value, expression, ...). If you use them in combination with string, the whole string will be used - including its quotes. However, the quotes are placed into the string as they are, they are not escaped by "/" nor anything similar.
+* `s`, `S` - can be replaced by any kind of argument except color. If you use them in combination with string, only the string value will be used - string quotes are omitted.
 
-Parameters:
+**Parameters**:
 
 * `string`: format string with placeholders,
 * `anything`* : values to replace placeholders.
 
-Returns: formatted `string`.
+**Returns**: formatted `string`.
 
-Example:
+**Example**:
 
     format-a-d: %("repetitions: %a file: %d", 1 + 2, "directory/file.less");
     format-a-d-upper: %('repetitions: %A file: %D', 1 + 2, "directory/file.less");
     format-s: %("repetitions: %s file: %s", 1 + 2, "directory/file.less");
     format-s-upper: %('repetitions: %S file: %S', 1 + 2, "directory/file.less");
 
-Output:
+**Output**:
 
     format-a-d: "repetitions: 3 file: "directory/file.less"";
     format-a-d-upper: "repetitions: 3 file: %22directory%2Ffile.less%22";
     format-s: "repetitions: 3 file: directory/file.less";
     format-s-upper: "repetitions: 3 file: directory%2Ffile.less";
     
-#Misc functions
-###color
-Parses a color, so a string representing a color becomes a color.
 
-Parameters:
+
+
+# Misc functions
+
+### color
+
+> Parses a color, so a string representing a color becomes a color.
+
+**Parameters**:
 
 * `string`: A string of the color
 
-Example:
+**Example**:
 
     color("#aaa");
 
-Output:
+**Output**:
 
     #aaa
 
-###unit
-Remove or change the unit of a dimension
 
-Parameters:
+### unit
+
+> Remove or change the unit of a dimension
+
+**Parameters**:
 
 * `dimension`: A number, with or without a dimension
 * `unit`: Optional: the unit to change to, or if omitted it will remove the unit
 
-Example:
+**Example**:
 
     unit(5, px)
 
-Output:
+**Output**:
 
     5px
 
-Example:
+**Example**:
 
     unit(5em)
 
-Output:
+**Output**:
 
     5
 
-###data-uri
 
-Inlines a resource and falls back to `url()` if the ieCompat option is on and the resource is too large, or if you use the function in the browser. If the mime is not given then node uses the mime package to determine the correct mime type.
+### data-uri
 
-Parameters:
+> Inlines a resource and falls back to `url()` if the ieCompat option is on and the resource is too large, or if you use the function in the browser. If the mime is not given then node uses the mime package to determine the correct mime type.
+
+**Parameters**:
 
 * `mimetype`: A mime type string. Optional.
 * `url`: The URL of the file to inline.
 
-Example:
+**Example**:
 
     data-uri('../data/image.jpg');
 
-Output:
+**Output**:
 
     url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');
 
@@ -226,294 +243,336 @@ Output in the browser:
 
     url('../data/image.jpg');
 
-Example:
+**Example**:
 
     data-uri('image/jpeg;base64', '../data/image.jpg');
 
-Output:
+**Output**:
 
     url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');
 
-#Math functions
-###ceil
-Rounds up to the next highest integer.
 
-Parameters:
+#Math functions
+### ceil
+
+> Rounds up to the next highest integer.
+
+**Parameters**:
 
 * `number`: A floating point number.
 
-Returns: `integer`
+**Returns**: `integer`
 
-Example:
+**Example**:
 
     ceil(2.4)
 
-Output:
+**Output**:
+
 
     3
-###floor
-Rounds down to the next lowest integer.
+### floor
 
-Parameters:
+> Rounds down to the next lowest integer.
+
+**Parameters**:
 
 * `number`: A floating point number.
 
-Returns: `integer`
+**Returns**: `integer`
 
-Example:
+**Example**:
 
     floor(2.6)
 
-Output:
+**Output**:
+
 
     2
-###percentage
-Converts a floating point number into a percentage string.
+### percentage
 
-Parameters:
+> Converts a floating point number into a percentage string.
+
+**Parameters**:
 
 * `number`: A floating point number.
 
-Returns: `string`
+**Returns**: `string`
 
-Example:
+**Example**:
 
     percentage(0.5)
 
-Output:
+**Output**:
+
 
     50%
-###round
-Applies rounding.
+### round
 
-Parameters:
+> Applies rounding.
+
+**Parameters**:
 
 * `number`: A floating point number.
 * `decimalPlaces`: Optional: The number of decimal places to round to. Defaults to 0.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     round(1.67)
 
-Output:
+**Output**:
 
     2
 
-Example:
+**Example**:
 
     round(1.67, 1)
 
-Output:
+**Output**:
 
     1.7
 
-###sqrt
-Calculates square root of a number. Keeps units as they are.
 
-Parameters:
+### sqrt
+
+> Calculates square root of a number. Keeps units as they are.
+
+**Parameters**:
 
 * `number`: A floating point number.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     sqrt(25cm)
 
-Output:
+**Output**:
 
     5cm
   
-Example:
+**Example**:
 
     sqrt(18.6%)
 
-Output:
+**Output**:
 
     4.312771730569565%;
 
-###abs
-Calculates absolute value of a number. Keeps units as they are.
 
-Parameters:
+### abs
+
+> Calculates absolute value of a number. Keeps units as they are.
+
+**Parameters**:
 
 * `number`: A floating point number.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     abs(25cm)
 
-Output:
+**Output**:
 
     25cm
   
-Example:
+**Example**:
 
     abs(-18.6%)
 
-Output:
+**Output**:
 
     18.6%;
 
 
-###sin
-Calculates sine function. Assumes radians on numbers without units.
 
-Parameters:
+### sin
+
+> Calculates sine function.
+
+Assumes radians on numbers without units.
+
+**Parameters**:
 
 * `number`: A floating point number.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     sin(1); // sine of 1 radian
     sin(1deg); // sine of 1 degree
     sin(1grad); // sine of 1 gradian
 
-Output:
+**Output**:
 
     0.8414709848078965; // sine of 1 radian
     0.01745240643728351; // sine of 1 degree
     0.015707317311820675; // sine of 1 gradian
 
-###asin
-Calculates arcsine (inverse of sine) function. Returns number in radians e.g. a number between -&pi;/2 and &pi;/2.
 
-Parameters:
+### asin
+
+> Calculates arcsine (inverse of sine) function. 
+
+Returns number in radians e.g. a number between -&pi;/2 and &pi;/2.
+
+**Parameters**:
 
 * `number`: A floating point number from [-1, 1] interval.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     asin(-0.8414709848078965)
     asin(0) 
     asin(2)
 
-Output:
+**Output**:
 
     -1rad
     0rad
     NaNrad
 
-###cos
-Calculates cosine function. Assumes radians on numbers without units.
 
-Parameters:
+### cos
+
+> Calculates cosine function. 
+
+Assumes radians on numbers without units.
+
+**Parameters**:
 
 * `number`: A floating point number.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     cos(1) // cosine of 1 radian
     cos(1deg) // cosine of 1 degree
     cos(1grad) // cosine of 1 gradian
 
-Output:
+**Output**:
 
     0.5403023058681398 // cosine of 1 radian
     0.9998476951563913 // cosine of 1 degree
     0.9998766324816606 // cosine of 1 gradian
 
-###acos
-Calculates arccosine (inverse of cosine) function. Returns number in radians e.g. a number between 0 and &pi;.
 
-Parameters:
+### acos
+
+> Calculates arccosine (inverse of cosine) function. 
+
+Returns number in radians e.g. a number between 0 and &pi;.
+
+**Parameters**:
 
 * `number`: A floating point number from [-1, 1] interval.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     acos(0.5403023058681398)
     acos(1) 
     acos(2)
 
-Output:
+**Output**:
 
     1rad
     0rad
     NaNrad
 
-###tan
-Calculates tangent function. Assumes radians on numbers without units.
 
-Parameters:
+### tan
+
+> Calculates tangent function. 
+
+Assumes radians on numbers without units.
+
+**Parameters**:
 
 * `number`: A floating point number.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     tan(1) // tangent of 1 radian
     tan(1deg) // tangent of 1 degree
     tan(1grad) // tangent of 1 gradian
 
-Output:
+**Output**:
 
     1.5574077246549023 // tangent of 1 radian
     0.017455064928217585 // tangent of 1 degree
     0.015709255323664916 // tangent of 1 gradian
 
-###atan
-Calculates arctangent (inverse of tangent) function. Returns number in radians e.g. a number between -&pi;/2 and &pi;/2.
 
-Parameters:
+### atan
+
+> Calculates arctangent (inverse of tangent) function. 
+
+Returns number in radians e.g. a number between -&pi;/2 and &pi;/2.
+
+**Parameters**:
 
 * `number`: A floating point number.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     atan(-1.5574077246549023)
     atan(0)
     round(atan(22), 6) // arctangent of 22 rounded to 6 decimal places
 
-Output:
+**Output**:
 
     -1rad
     0rad
     1.525373rad;
 
-###pi
-Returns &pi; (pi);
 
-Parameters:
+### pi
+
+> Returns &pi; (pi);
+
+**Parameters**:
 
 * none
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     pi()
 
-Output:
+**Output**:
 
     3.141592653589793
 
-###pow
-Returns the value of the first argument raised to the power of the second argument. Returned value has the same dimension as the first parameter and the dimension of the second parameter is ignored.
 
-Parameters:
+### pow
+
+> Returns the value of the first argument raised to the power of the second argument. 
+
+Returned value has the same dimension as the first parameter and the dimension of the second parameter is ignored.
+
+**Parameters**:
 
 * `number`: base -a floating point number.
 * `number`: exponent - a floating point number.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     pow(0cm, 0px)
     pow(25, -2)
@@ -521,7 +580,7 @@ Example:
     pow(-25, 0.5)
     pow(-25%, -0.5)
 
-Output:
+**Output**:
 
     1cm
     0.0016
@@ -529,30 +588,38 @@ Output:
     NaN
     NaN%
 
-###mod
-Returns the value of the first argument modulus second argument. Returned value has the same dimension as the first parameter, the dimension of the second parameter is ignored. The function is able to handle also negative and floating point numbers.
 
-Parameters:
+### mod
+
+> Returns the value of the first argument modulus second argument. 
+
+Returned value has the same dimension as the first parameter, the dimension of the second parameter is ignored. The function is able to handle also negative and floating point numbers.
+
+**Parameters**:
 
 * `number`: a floating point number.
 * `number`: a floating point number.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     mod(0cm, 0px)
     mod(11cm, 6px);
     mod(-26%, -5);
 
-Output:
+**Output**:
 
     NaNcm;
     5cm
     -1%;
 
-###convert
-Converts numbers from one type into another. First argument contains number with units and second argument contains units. If both units are compatible, the number is converted. If they are not compatible, function returns first argument without modifying it.
+
+### convert
+
+> Converts numbers from one type into another. 
+
+First argument contains number with units and second argument contains units. If both units are compatible, the number is converted. If they are not compatible, function returns first argument without modifying it.
 
 Compatible unit groups:
 * lengths: `m`, `cm`, `mm`, `in`, `pt` and `pc`,
@@ -560,504 +627,608 @@ Compatible unit groups:
 * angle: `rad`, `deg`, `grad` and `turn`.
 
 
-Parameters:
+**Parameters**:
 
 * `number`: a floating point number with units.
 * `identifier`, `string` or `escaped value`: units
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     convert(9s, "ms")
     convert(14cm, mm)
     convert(8, mm) // incompatible unit types
 
-Output:
+**Output**:
 
     9000ms
     140mm
     8
 
-### Unit 
-Returns number with different units. Only units are changed, number itself is not converted. The function assumes that second parameter contains valid unit type.
 
-Parameters:
+### Unit 
+
+> Returns number with different units. Only units are changed, number itself is not converted. 
+
+The function assumes that second parameter contains valid unit type.
+
+**Parameters**:
 
 * `number`: a floating point number with units.
 * `identifier` or `escaped value`: units.
 
-Returns: `number`
+**Returns**: `number`
 
-Example:
+**Example**:
 
     unit(9s, ~"ms")
     unit(-9, m)
 
-Output:
+**Output**:
 
     9ms
     -9m
 
-### Color
-Converts a string or escaped value into a color. The input must contain color in hexadecimal or shorthand representation. 
 
-Parameters:
+### Color
+
+> Converts a string or escaped value into a color. 
+
+The input must contain color in hexadecimal or shorthand representation. 
+
+**Parameters**:
 
 * `identifier` or `escaped value` with valid color in hexadecimal or shorthand representation.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     color("#445566")
     color(~"#123")
 
-Output:
+**Output**:
 
     #445566
     #112233
 
 
-#Color functions
-##Color definition
-###rgb
-Creates an opaque color object from decimal red, green and blue (RGB) values. Literal color values in standard HTML/CSS formats may also be used to define colors, for example `#ff0000`.
 
-Parameters:
+
+# Color functions
+
+## Color definition
+
+### rgb
+
+> Creates an opaque color object from decimal red, green and blue (RGB) values. 
+
+Literal color values in standard HTML/CSS formats may also be used to define colors, for example `#ff0000`.
+
+**Parameters**:
 
 * `red`: An integer 0-255 or percentage 0-100%.
 * `green`: An integer 0-255 or percentage 0-100%.
 * `blue`: An integer 0-255 or percentage 0-100%.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     rgb(90, 129, 32)
 
-Output:
+**Output**:
+
 
     #5a8120
-###rgba
-Creates a transparent color object from decimal red, green, blue and alpha (RGBA) values.
+### rgba
 
-Parameters:
+> Creates a transparent color object from decimal red, green, blue and alpha (RGBA) values.
+
+**Parameters**:
 
 * `red`: An integer 0-255 or percentage 0-100%.
 * `green`: An integer 0-255 or percentage 0-100%.
 * `blue`: An integer 0-255 or percentage 0-100%.
 * `alpha`: An number 0-1 or percentage 0-100%.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
-
-    rgba(90, 129, 32, 0.5)
-
-Output:
+**Example**:
 
     rgba(90, 129, 32, 0.5)
-###argb
-Creates a hex representation of a color in `#AARRGGBB` format (**NOT** `#RRGGBBAA`!). This format is used in Internet Explorer, and .NET and Android development.
 
-Parameters:
+**Output**:
+
+
+    rgba(90, 129, 32, 0.5)
+### argb
+
+> Creates a hex representation of a color in `#AARRGGBB` format (**NOT** `#RRGGBBAA`!). 
+
+This format is used in Internet Explorer, and .NET and Android development.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `string`
+**Returns**: `string`
 
-Example:
+**Example**:
 
     argb(rgba(90, 23, 148, 0.5));
 
-Output:
+**Output**:
+
 
     #805a1794
-###hsl
-Creates an opaque color object from hue, saturation and lightness (HSL) values.
+### hsl
 
-Parameters:
+> Creates an opaque color object from hue, saturation and lightness (HSL) values.
+
+**Parameters**:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
 * `lightness`: A percentage 0-100% or number 0-1.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     hsl(90, 100%, 50%)
 
-Output:
+**Output**:
 
     #80ff00
 
-This is useful if you want to create a new color based on another color's channel, for example:
+This is useful if you want to create a new color based on another color's channel, for **example**:
 
     @new: hsl(hue(@old), 45%, 90%);
 
 `@new` will have `@old`'s *hue*, and its own saturation and lightness.
 
-###hsla
-Creates a transparent color object from hue, saturation, lightness and alpha (HSLA) values.
 
-Parameters:
+### hsla
+
+> Creates a transparent color object from hue, saturation, lightness and alpha (HSLA) values.
+
+**Parameters**:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
 * `lightness`: A percentage 0-100% or number 0-1.
 * `alpha`: A percentage 0-100% or number 0-1.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     hsl(90, 100%, 50%, 0.5)
 
-Output:
+**Output**:
+
 
     rgba(128, 255, 0, 0.5)
-###hsv
-Creates an opaque color object from hue, saturation and value (HSV) values. Note that this is not the same as `hsl`, and is a color space available in Photoshop.
+### hsv
 
-Parameters:
+> Creates an opaque color object from hue, saturation and value (HSV) values. 
+
+Note that this is not the same as `hsl`, and is a color space available in Photoshop.
+
+**Parameters**:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
 * `value`: A percentage 0-100% or number 0-1.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     hsv(90, 100%, 50%)
 
-Output:
+**Output**:
 
     #408000
 
-###hsva
-Creates a transparent color object from hue, saturation, value and alpha (HSVA) values. Note that this is not the same as `hsla`, and is a color space available in Photoshop.
 
-Parameters:
+### hsva
+
+> Creates a transparent color object from hue, saturation, value and alpha (HSVA) values. 
+
+Note that this is not the same as `hsla`, and is a color space available in Photoshop.
+
+**Parameters**:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
 * `value`: A percentage 0-100% or number 0-1.
 * `alpha`: A percentage 0-100% or number 0-1.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     hsva(90, 100%, 50%, 0.5)
 
-Output:
+**Output**:
 
     rgba(64, 128, 0, 0.5)
 
-##Color channel information
-###hue
-Extracts the hue channel of a color object.
 
-Parameters:
+##Color channel information
+
+### hue
+
+> Extracts the hue channel of a color object.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `integer` 0-360
+**Returns**: `integer` 0-360
 
-Example:
+**Example**:
 
     hue(hsl(90, 100%, 50%))
 
-Output:
+**Output**:
 
     90
-###saturation
-Extracts the saturation channel of a color object.
 
-Parameters:
+
+### saturation
+
+> Extracts the saturation channel of a color object.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `percentage` 0-100
+**Returns**: `percentage` 0-100
 
-Example:
+**Example**:
 
     saturation(hsl(90, 100%, 50%))
 
-Output:
+**Output**:
 
     100%
-###lightness
-Extracts the lightness channel of a color object.
 
-Parameters:
+
+
+### lightness
+
+> Extracts the lightness channel of a color object.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `percentage` 0-100
+**Returns**: `percentage` 0-100
 
-Example:
+**Example**:
 
     lightness(hsl(90, 100%, 50%))
 
-Output:
+**Output**:
 
     50%
-###hsvhue
-Extracts the hue channel of a color object in the HSV color space.
 
-Parameters:
+
+
+### hsvhue
+
+> Extracts the hue channel of a color object in the HSV color space.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `integer` 0-360
+**Returns**: `integer` 0-360
 
-Example:
+**Example**:
 
     hsvhue(hsv(90, 100%, 50%))
 
-Output:
+**Output**:
 
     90
-###hsvsaturation
-Extracts the saturation channel of a color object in the HSV color space.
 
-Parameters:
+
+
+### hsvsaturation
+
+> Extracts the saturation channel of a color object in the HSV color space.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `percentage` 0-100
+**Returns**: `percentage` 0-100
 
-Example:
+**Example**:
 
     hsvsaturation(hsv(90, 100%, 50%))
 
-Output:
+**Output**:
 
     100%
-###hsvvalue
-Extracts the value channel of a color object in the HSV color space.
 
-Parameters:
+
+
+### hsvvalue
+
+> Extracts the value channel of a color object in the HSV color space.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `percentage` 0-100
+**Returns**: `percentage` 0-100
 
-Example:
+**Example**:
 
     hsvvalue(hsv(90, 100%, 50%))
 
-Output:
+**Output**:
 
     50%
-###red
-Extracts the red channel of a color object.
 
-Parameters:
+
+
+### red
+
+> Extracts the red channel of a color object.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `integer` 0-255
+**Returns**: `integer` 0-255
 
-Example:
+**Example**:
 
     red(rgb(10, 20, 30))
 
-Output:
+**Output**:
 
     10
-###green
-Extracts the green channel of a color object.
 
-Parameters:
+
+
+### green
+
+> Extracts the green channel of a color object.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `integer` 0-255
+**Returns**: `integer` 0-255
 
-Example:
+**Example**:
 
     green(rgb(10, 20, 30))
 
-Output:
+**Output**:
 
     20
-###blue
-Extracts the blue channel of a color object.
 
-Parameters:
+
+
+### blue
+
+> Extracts the blue channel of a color object.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `integer` 0-255
+**Returns**: `integer` 0-255
 
-Example:
+**Example**:
 
     blue(rgb(10, 20, 30))
 
-Output:
+**Output**:
 
     30
-###alpha
-Extracts the alpha channel of a color object.
 
-Parameters:
+
+
+### alpha
+
+> Extracts the alpha channel of a color object.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `float` 0-1
+**Returns**: `float` 0-1
 
-Example:
+**Example**:
 
     alpha(rgba(10, 20, 30, 0.5))
 
-Output:
+**Output**:
 
     0.5
-###luma
-Calculates the [luma](http://en.wikipedia.org/wiki/Luma_(video)) (perceptual brightness) of a color object. Uses SMPTE C / Rec. 709 coefficients, as recommended in [WCAG 2.0](http://www.w3.org/TR/2008/REC-WCAG20-20081211/#relativeluminancedef). This calculation is also used in the contrast function.
 
-Parameters:
+
+
+### luma
+
+> Calculates the [luma](http://en.wikipedia.org/wiki/Luma_(video)) (perceptual brightness) of a color object. 
+
+Uses SMPTE C / Rec. 709 coefficients, as recommended in [WCAG 2.0](http://www.w3.org/TR/2008/REC-WCAG20-20081211/#relativeluminancedef). This calculation is also used in the contrast function.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `percentage` 0-100%
+**Returns**: `percentage` 0-100%
 
-Example:
+**Example**:
 
     luma(rgb(100, 200, 30))
 
-Output:
+**Output**:
 
     65%
-##Color operations
-Color operations generally take parameters in the same units as the values they are changing, and percentage are handled as absolutes, so increasing a 10% value by 10% results in 20%, not 11%, and values are clamped to their allowed ranges; they do not wrap around. Where return values are shown, we've also shown formats that make it clear what each function has done, in addition to the hex versions that you will usually be be working with.
-###saturate
-Increase the saturation of a color by an absolute amount.
 
-Parameters:
+
+
+## Color operations
+Color operations generally take parameters in the same units as the values they are changing, and percentage are handled as absolutes, so increasing a 10% value by 10% results in 20%, not 11%, and values are clamped to their allowed ranges; they do not wrap around. Where return values are shown, we've also shown formats that make it clear what each function has done, in addition to the hex versions that you will usually be be working with.
+
+
+
+### saturate
+
+> Increase the saturation of a color by an absolute amount.
+
+**Parameters**:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     saturate(hsl(90, 90%, 50%), 10%)
 
-Output:
+**Output**:
 
     #80ff00 // hsl(90, 100%, 50%)
 
-###desaturate
-Decrease the saturation of a color by an absolute amount.
 
-Parameters:
+### desaturate
+
+> Decrease the saturation of a color by an absolute amount.
+
+**Parameters**:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     desaturate(hsl(90, 90%, 50%), 10%)
 
-Output:
+**Output**:
+
 
     #80e51a // hsl(90, 80%, 50%)
-###lighten
-Increase the lightness of a color by an absolute amount.
+### lighten
 
-Parameters:
+> Increase the lightness of a color by an absolute amount.
+
+**Parameters**:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     lighten(hsl(90, 90%, 50%), 10%)
 
-Output:
+**Output**:
+
 
     #99f53d // hsl(90, 90%, 60%)
-###darken
-Decrease the lightness of a color by an absolute amount.
+### darken
 
-Parameters:
+> Decrease the lightness of a color by an absolute amount.
+
+**Parameters**:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     darken(hsl(90, 90%, 50%), 10%)
 
-Output:
+**Output**:
+
 
     #66c20a // hsl(90, 90%, 40%)
-###fadein
-Decrease the transparency (or increase the opacity) of a color, making it more opaque. Has no effect on opaque colours. To fade in the other direction use `fadeout`.
+### fadein
 
-Parameters:
+> Decrease the transparency (or increase the opacity) of a color, making it more opaque. 
+
+Has no effect on opaque colours. To fade in the other direction use `fadeout`.
+
+**Parameters**:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     fadein(hsla(90, 90%, 50%, 0.5), 10%)
 
-Output:
+**Output**:
+
 
     rgba(128, 242, 13, 0.6) // hsla(90, 90%, 50%, 0.6)
-###fadeout
-Increase the transparency (or decrease the opacity) of a color, making it less opaque. To fade in the other direction use `fadein`.
+### fadeout
 
-Parameters:
+> Increase the transparency (or decrease the opacity) of a color, making it less opaque. To fade in the other direction use `fadein`.
+
+**Parameters**:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     fadeout(hsla(90, 90%, 50%, 0.5), 10%)
 
-Output:
+**Output**:
 
     rgba(128, 242, 13, 0.4) // hsla(90, 90%, 50%, 0.6)
-###fade
-Set the absolute transparency of a color. Can be applied to colors whether they already have an opacity value or not.
 
-Parameters:
+
+### fade
+
+> Set the absolute transparency of a color. Can be applied to colors whether they already have an opacity value or not.
+
+**Parameters**:
 
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     fade(hsl(90, 90%, 50%), 10%)
 
-Output:
+**Output**:
 
     rgba(128, 242, 13, 0.1) //hsla(90, 90%, 50%, 0.1)
-###spin
-Rotate the hue angle of a color in either direction. While the angle range is 0-360, it applies a mod 360 operation, so you can pass in much larger (or negative) values and they will wrap around e.g. angles of 360 and 720 will produce the same result. Note that colours are passed through an RGB conversion, which doesn't retain hue value for greys (because hue has no meaning when there is no saturation), so make sure you apply functions in a way that preserves hue, for example don't do this:
+
+
+### spin
+
+> Rotate the hue angle of a color in either direction. 
+
+While the angle range is 0-360, it applies a mod 360 operation, so you can pass in much larger (or negative) values and they will wrap around e.g. angles of 360 and 720 will produce the same result. Note that colours are passed through an RGB conversion, which doesn't retain hue value for greys (because hue has no meaning when there is no saturation), so make sure you apply functions in a way that preserves hue, for example don't do this:
 
     @c: saturate(spin(#aaaaaa, 10), 10%);
 
@@ -1067,73 +1238,81 @@ Do this instead:
 
 Colors are always returned as RGB values, so applying `spin` to a grey value will do nothing.
 
-Parameters:
+**Parameters**:
 
 * `color`: A color object.
 * `angle`: A number of degrees to rotate (+ or -).
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     spin(hsl(10, 90%, 50%), 20)
     spin(hsl(10, 90%, 50%), -20)
 
-Output:
+**Output**:
 
     #f27f0d // hsl(30, 90%, 50%)
-    #f20d33 // hsl(350, 90%, 50%)
-###mix
-Mix two colors together in variable proportion. Opacity is included in the calculations.
 
-Parameters:
+    #f20d33 // hsl(350, 90%, 50%)
+### mix
+
+> Mix two colors together in variable proportion. Opacity is included in the calculations.
+
+**Parameters**:
 
 * `color1`: A color object.
 * `color1`: A color object.
 * `weight`: Optional, a percentage balance point between the two colors, defaults to 50%.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     mix(#ff0000, #0000ff, 50%)
     mix(rgba(100,0,0,1.0), rgba(0,100,0,0.5), 50%)
 
-Output:
+**Output**:
 
     #800080
-    rgba(75, 25, 0, 0.75)
-###greyscale
-Remove all saturation from a color; the same as calling `desaturate(@color, 100%)`. Because the saturation is not affected by hue, the resulting color mapping may be somewhat dull or muddy; `luma` may provide a better result as it extracts perceptual rather than linear brightness, for example `greyscale('#0000ff')` will return the same value as `greyscale('#00ff00')`, though they appear quite different in brightness to the human eye.
 
-Parameters:
+    rgba(75, 25, 0, 0.75)
+### greyscale
+
+> Remove all saturation from a color; the same as calling `desaturate(@color, 100%)`. 
+
+Because the saturation is not affected by hue, the resulting color mapping may be somewhat dull or muddy; `luma` may provide a better result as it extracts perceptual rather than linear brightness, for example `greyscale('#0000ff')` will return the same value as `greyscale('#00ff00')`, though they appear quite different in brightness to the human eye.
+
+**Parameters**:
 
 * `color`: A color object.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     greyscale(hsl(90, 90%, 50%))
 
-Output:
+**Output**:
+
 
     #808080 // hsl(90, 0%, 50%)
-###contrast
-Choose which of two colors provides the greatest contrast with another. This is useful for ensuring that a color is readable against a background, which is also useful for accessibility compliance. This function works the same way as the [contrast function in Compass for SASS](http://compass-style.org/reference/compass/utilities/color/contrast/). In accordance with [WCAG 2.0](http://www.w3.org/TR/2008/REC-WCAG20-20081211/#relativeluminancedef), colors are compared using their luma value, not their lightness.
+### contrast
+
+> Choose which of two colors provides the greatest contrast with another. This is useful for ensuring that a color is readable against a background, which is also useful for accessibility compliance. This function works the same way as the [contrast function in Compass for SASS](http://compass-style.org/reference/compass/utilities/color/contrast/). In accordance with [WCAG 2.0](http://www.w3.org/TR/2008/REC-WCAG20-20081211/#relativeluminancedef), colors are compared using their luma value, not their lightness.
 
 The light and dark parameters can be supplied in either order - the function will calculate their luma values and assign light and dark appropriately.
 
-Parameters:
+**Parameters**:
 
 * `color`: A color object to compare against.
 * `dark`: optional - A designated dark color (defaults to black).
 * `light`: optional - A designated light color (defaults to white).
 * `threshold`: optional - A percentage 0-100% specifying where the transition from "dark" to "light" is (defaults to 43%). This is used to bias the contrast one way or another, for example to allow you to decide whether a 50% grey background should result in black or white text. You would generally set this lower for 'lighter' palettes, higher for 'darker' ones. Defaults to 43%.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     contrast(#aaaaaa)
     contrast(#222222, #101010)
@@ -1141,7 +1320,7 @@ Example:
     contrast(hsl(90, 100%, 50%),#000000,#ffffff,40%);
     contrast(hsl(90, 100%, 50%),#000000,#ffffff,60%);
 
-Output:
+**Output**:
 
     #000000 // black
     #ffffff // white
@@ -1149,20 +1328,25 @@ Output:
     #000000 // black
     #ffffff // white
 
-##Color blending
+
+
+## Color blending
+
 These operations are _similar_ as the blend modes found in image editors like Photoshop, Firework or GIMP, so you can use them to make your CSS colors match your images.
 
-###multiply
-Multiply two colors. For each two colors their RGB channel are multiplied then divided by 255. The result is a darker color.
 
-Parameters:
+### multiply
+
+> Multiply two colors. For each two colors their RGB channel are multiplied then divided by 255. The result is a darker color.
+
+**Parameters**:
 
 * `color1`: A color object to multiply against.
 * `color2`: A color object to multiply against.
 
-Returns: `color`
+**Returns**: `color`
 
-Examples:
+**Examples**:
 
     multiply(#ff6600, #000000);
     
@@ -1218,17 +1402,19 @@ Examples:
 ![Color 2](http://placehold.it/100x40/0000ff/ffffff&text=0000ff)
 ![Color 3](http://placehold.it/100x40/ff6600/ffffff&text=ff6600)
 
-###screen
-Do the opposite effect from `multiply`. The result is a brighter color.
 
-Parameters:
+### screen
+
+> Do the opposite effect from `multiply`. The result is a brighter color.
+
+**Parameters**:
 
 * `color1`: A color object to _screen_ against.
 * `color2`: A color object to _screen_ against.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     screen(#ff6600, #000000);
 
@@ -1284,17 +1470,19 @@ Example:
 ![Color 2](http://placehold.it/100x40/999999/ffffff&text=999999)
 ![Color 3](http://placehold.it/100x40/ff66ff/000000&text=ff66ff)
 
-###overlay
-Combines the effect from both `multiply` and `screen`. Conditionally make light channels lighter and dark channels darker. **Note**: The results of the conditions are determined by the first color parameter.
 
-Parameters:
+### overlay
+
+> Combines the effect from both `multiply` and `screen`. Conditionally make light channels lighter and dark channels darker. **Note**: The results of the conditions are determined by the first color parameter.
+
+**Parameters**:
 
 * `color1`: A color object to overlay another. Also it is the determinant color to make the result lighter or darker.
 * `color2`: A color object to be _overlayed_.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     overlay(#ff6600, #000000);
 
@@ -1350,17 +1538,19 @@ Example:
 ![Color 2](http://placehold.it/100x40/0000ff/ffffff&text=0000ff)
 ![Color 3](http://placehold.it/100x40/ff0000/ffffff&text=ff0000)
 
-###softlight
-Similar to `overlay` but avoid pure black resulting in pure black, and pure white resulting in pure white.
 
-Parameters:
+### softlight
+
+> Similar to `overlay` but avoid pure black resulting in pure black, and pure white resulting in pure white.
+
+**Parameters**:
 
 * `color1`: A color object to _soft light_ another.
 * `color2`: A color object to be _soft lighten_.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     softlight(#ff6600, #000000);
 
@@ -1416,17 +1606,19 @@ Example:
 ![Color 2](http://placehold.it/100x40/0000ff/ffffff&text=0000ff)
 ![Color 3](http://placehold.it/100x40/ff2900/ffffff&text=ff2900)
 
-###hardlight
-Similar to `overlay` but use the second color to detect light and dark channels instead of using the first color.
 
-Parameters:
+### hardlight
+
+> Similar to `overlay` but use the second color to detect light and dark channels instead of using the first color.
+
+**Parameters**:
 
 * `color1`: A color object to overlay another.
 * `color2`: A color object to be _overlayed_. Also it is the determinant color to make the result lighter or darker.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     hardlight(#ff6600, #000000);
 
@@ -1482,17 +1674,19 @@ Example:
 ![Color 2](http://placehold.it/100x40/0000ff/ffffff&text=0000ff)
 ![Color 3](http://placehold.it/100x40/0000ff/ffffff&text=0000ff)
 
-###difference
-Substracts the second color from the first color. The operation is made per RGB channels. The result is a darker color.
 
-Parameters:
+### difference
+
+> Substracts the second color from the first color. The operation is made per RGB channels. The result is a darker color.
+
+**Parameters**:
 
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     difference(#ff6600, #000000);
 
@@ -1548,17 +1742,19 @@ Example:
 ![Color 2](http://placehold.it/100x40/0000ff/ffffff&text=0000ff)
 ![Color 3](http://placehold.it/100x40/ff66ff/000000&text=ff66ff)
 
-###exclusion
-Similar effect to `difference` with lower contrast.
 
-Parameters:
+### exclusion
+
+> Similar effect to `difference` with lower contrast.
+
+**Parameters**:
 
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     exclusion(#ff6600, #000000);
 
@@ -1614,17 +1810,19 @@ Example:
 ![Color 2](http://placehold.it/100x40/0000ff/ffffff&text=0000ff)
 ![Color 3](http://placehold.it/100x40/ff66ff/000000&text=ff66ff)
 
-###average
-Compute the average of two colors. The operation is made per RGB channels.
 
-Parameters:
+### average
+
+> Compute the average of two colors. The operation is made per RGB channels.
+
+**Parameters**:
 
 * `color1`: A color object.
 * `color2`: A color object.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     average(#ff6600, #000000);
 
@@ -1680,17 +1878,22 @@ Example:
 ![Color 2](http://placehold.it/100x40/0000ff/ffffff&text=0000ff)
 ![Color 3](http://placehold.it/100x40/803380/ffffff&text=803380)
 
-###negation
-Do the opposite effect from `difference`. The result is a brighter color. **Note**: The _opposite_ effect doesn't mean the _inverted_ effect as resulting to an _addition_ operation.
 
-Parameters:
+
+### negation
+
+> Do the opposite effect from `difference`. 
+
+The result is a brighter color. **Note**: The _opposite_ effect doesn't mean the _inverted_ effect as resulting to an _addition_ operation.
+
+**Parameters**:
 
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
-Returns: `color`
+**Returns**: `color`
 
-Example:
+**Example**:
 
     negation(#ff6600, #000000);
 
