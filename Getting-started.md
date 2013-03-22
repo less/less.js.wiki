@@ -11,11 +11,15 @@ And then:
 ``` bash
 lessc styles.less styles.css
 ```
-### Node.js ([[more info|Converting-LESS-to-CSS]])
+
+### Additional options
+
+**Node.js**
 * **[assemble-styles](https://github.com/assemble/assemble-styles)**: Full-featured Grunt.js plugin for compiling LESS files to CSS.
 * **[RECESS](https://github.com/twitter/recess)**: Twitter's code quality tool for CSS built on top of LESS. 
 * **[autoless](https://github.com/jgonera/autoless)**: A LESS files watcher, with dependency tracking and growl notifications.
 
+[[more info|Converting-LESS-to-CSS]] about node.js compilers.
 
 ### GUI 
 TODO: add a summary of GUI tools
