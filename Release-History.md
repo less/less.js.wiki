@@ -6,19 +6,20 @@
 
 ### v1.4.x-beta
 
-Released: 2013-03-07
+> Released: 2013-03-07
 
-#### Breaking changes
-
+**Breaking changes**
 * maths is now only done inside brackets - disable with strictMaths
 * units must be consistent - disable with strictUnits
 * variables from mixins do not leak into the parent scope
 * @import defaults to only importing the same file once
 
-#### Features
+**Features**
+TODO...
+**Bugs**
+TODO...
 
-#### Bugs
-
+Unsorted
  - support for `:extend()` in selectors (e.g. `input:extend(.button) {}`) and `&:extend();` in ruleset (e.g. `input { &:extend(.button all); }`)
  - maths is now only done inside brackets. This means font: statements, media queries and the calc function can use a simpler format without being escaped. Disable this with --strict-maths-off in lessc and strictMaths:false in JavaScript.
  - units are calculated, e.g. 200cm+1m = 3m, 3px/1px = 3. If you use units inconsistently you will get an error. Suppress this error with --strict-units-off in lessc or strictUnits:false in JavaScript
@@ -44,7 +45,7 @@ Released: 2013-03-07
 
 ### v1.3.3
 
-Released: 2012-12-30
+> Released: 2012-12-30
 
  - Fix critical bug with mixin call if using multiple brackets
  - when using the filter contrast function, the function is passed through if the first argument is not a color
@@ -53,7 +54,7 @@ Released: 2012-12-30
 
 ### v1.3.2
 
-Released: 2012-12-28
+> Released: 2012-12-28
 
  - browser and server url re-writing is now aligned to not re-write (previous lessc behaviour)
  - url-rewriting can be made to re-write to be relative to the entry file using the relative-urls option (less.relativeUrls option)
@@ -92,7 +93,7 @@ Released: 2012-12-28
 
 ### v1.3.1
 
-Released: 2012-10-18
+> Released: 2012-10-18
 
 - Support for comment and @media debugging statements
 - bug fix for async access in chrome extensions
@@ -119,7 +120,7 @@ Released: 2012-10-18
 
 ### v1.3.0
 
-Released: 2012-03-10
+> Released: 2012-03-10
 
 - @media bubbling
 - Support arbitrary entities as selectors
@@ -138,7 +139,7 @@ Released: 2012-03-10
 
 ### v1.2.1
 
-Released: 2012-01-15
+> Released: 2012-01-15
 
 - Fix imports in browser
 - Improve error reporting in browser
@@ -149,7 +150,7 @@ Released: 2012-01-15
 
 ### v1.2.0
 
-Released: 2012-01-07
+> Released: 2012-01-07
 
 - Mixin guards
 - New function `percentage`
