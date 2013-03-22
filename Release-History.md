@@ -1,5 +1,12 @@
+**TODO**: Clean up v1.4.0 changes. Sort into "breaking changes", "features" and "bugs"
+
 # Release History
 
+
+
+## v1.4.x-beta
+
+Released: 2013-03-07
 
 #### Breaking changes
 
@@ -10,13 +17,7 @@
 
 #### Features
 
-
 #### Bugs
-
-
-## v1.4.x-beta
-
-Released: 2013-03-07
 
  - support for `:extend()` in selectors (e.g. `input:extend(.button) {}`) and `&:extend();` in ruleset (e.g. `input { &:extend(.button all); }`)
  - maths is now only done inside brackets. This means font: statements, media queries and the calc function can use a simpler format without being escaped. Disable this with --strict-maths-off in lessc and strictMaths:false in JavaScript.
