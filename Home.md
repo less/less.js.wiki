@@ -12,7 +12,7 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 
 | About Less.js              | Project & Community             | Getting Started               | Language Features         |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
-| [[/images/help.png|align=center]] | [[/images/community.png|align=center]] | [[/images/docs.png|align=center]] | [[/images/features.png|align=center]] |
+| ![About LESS](/images/help.png) | [[/images/community.png|align=center]] | [[/images/docs.png|align=center]] | [[/images/features.png|align=center]] |
 | [[About Less.js|overview]] | [[Project & Community|less-project-and-community]] | [[Getting Started|getting-started]] | [[Language Features|features]]|
 | Introducing Less.js, the  | About our community and how to contribute | A step-by-step guide to getting started | Detailed technical documentation about Less.js Features |
 
