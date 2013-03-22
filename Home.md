@@ -31,6 +31,6 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 
 
 ### General information
-* [[Function Reference]]
+* [Function Reference](https://github.com/cloudhead/less.js/wiki/Function-Reference#index)
 * [[Include Data URI Base64 encoded images easily]]
 * [[Parent Selectors]]
