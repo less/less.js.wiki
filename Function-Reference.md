@@ -175,9 +175,7 @@ _Output_:
 
 > Parses a color, so a string representing a color becomes a color.
 
-_Parameters_:
-
-* `string`: A string of the color
+_Parameters_: `string` - a string of the color
 
 _Example_: `color("#aaa");`
 
@@ -211,82 +209,58 @@ _Parameters_:
 * `mimetype`: A mime type string. Optional.
 * `url`: The URL of the file to inline.
 
-_Example_:
+_Example_: `data-uri('../data/image.jpg');`
 
-    data-uri('../data/image.jpg');
+_Output_: `url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');`
 
-_Output_:
+_Output in the browser_: `url('../data/image.jpg');`
 
-    url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');
+_Example_: `data-uri('image/jpeg;base64', '../data/image.jpg');`
 
-Output in the browser:
-
-    url('../data/image.jpg');
-
-_Example_:
-
-    data-uri('image/jpeg;base64', '../data/image.jpg');
-
-_Output_:
-
-    url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');
+_Output_: `url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');`
 
 
-#Math functions
+# Math functions
+
 ### ceil
 
 > Rounds up to the next highest integer.
 
-_Parameters_:
-
-* `number`: A floating point number.
+_Parameters_: `number` - a floating point number.
 
 **Returns**: `integer`
 
-_Example_:
+_Example_: `ceil(2.4)`
 
-    ceil(2.4)
-
-_Output_:
+_Output_: `3`
 
 
-    3
 ### floor
 
 > Rounds down to the next lowest integer.
 
-_Parameters_:
-
-* `number`: A floating point number.
+_Parameters_: `number` - a floating point number.
 
 **Returns**: `integer`
 
-_Example_:
+_Example_: `floor(2.6)`
 
-    floor(2.6)
-
-_Output_:
+_Output_: `2`
 
 
-    2
 ### percentage
 
 > Converts a floating point number into a percentage string.
 
-_Parameters_:
-
-* `number`: A floating point number.
+_Parameters_: `number` - a floating point number.
 
 **Returns**: `string`
 
-_Example_:
+_Example_: `percentage(0.5)`
 
-    percentage(0.5)
-
-_Output_:
+_Output_: `50%`
 
 
-    50%
 ### round
 
 > Applies rounding.
@@ -298,21 +272,13 @@ _Parameters_:
 
 **Returns**: `number`
 
-_Example_:
+_Example_: `round(1.67)`
 
-    round(1.67)
+_Output_: `2`
 
-_Output_:
+_Example_: `round(1.67, 1)`
 
-    2
-
-_Example_:
-
-    round(1.67, 1)
-
-_Output_:
-
-    1.7
+_Output_: `1.7`
 
 
 ### sqrt
@@ -321,7 +287,7 @@ _Output_:
 
 _Parameters_:
 
-* `number`: A floating point number.
+* `number`: a floating point number.
 
 **Returns**: `number`
 
