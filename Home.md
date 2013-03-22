@@ -1,10 +1,20 @@
-# Welcome to the LESS wiki!
+# Welcome to the Less.js wiki!
 
-> The official documentation for LESS and Less.js. 
+> Documentation for Less.js, the official compiler for the LESS language
+
+**About LESS**
 
 As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS uses _existing CSS syntax_ for the extra features it adds. This makes learning LESS a _breeze_, and allows you to you fall back to CSS if in doubt.
 
-**Visit the website, [lesscss.org](http://www.lesscss.org)** for more information about the language and features.
+**For more information** about the language and features visit [lesscss.org](http://www.lesscss.org).
+
+### Quick navigation
+
+| About Less.js              | Project & Community             | Getting Started               | Language Features         |
+|----------------------------|---------------------------------|-------------------------------|---------------------------|
+| [[/images/help.png|align=center]] | [[/images/community.png|align=center]] | [[/images/docs.png|align=center]] | [[/images/features.png|align=center]] |
+| [[About Less.js|overview]] | [[Project & Community|less-project-and-community]] | [[Getting Started|getting-started]] | [[Language Features|features]]|
+| Introducing Less.js, the  | About our community and how to contribute | A step-by-step guide to getting started | Detailed technical documentation about Less.js Features |
 
 
 ### [[Getting Started]]
