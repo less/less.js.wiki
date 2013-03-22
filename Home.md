@@ -50,7 +50,7 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 
 TESTS: Ignore these!
 
-[About LESS](https://github.com/cloudhead/less.js/wiki/images/about.png)
-![About LESS](https://github.com/cloudhead/less.js/wiki/images/about.png)
-[![About LESS|About](wiki/images/help.png)](wiki/About)
-![About LESS](wiki/images/help.png)
+[About LESS](https://github.com/cloudhead/less.js/wiki/icons/about.png)
+![About LESS](https://github.com/cloudhead/less.js/wiki/icons/about.png)
+[![About LESS|About](wiki/icons/help.png)](wiki/About)
+![About LESS](wiki/icons/help.png)
