@@ -2,8 +2,9 @@
 
 **TODO**: Clean up v1.4.0 changes. Sort into "breaking changes", "features" and "bugs"
 
+---
 
-## v1.4.x-beta
+### v1.4.x-beta
 
 Released: 2013-03-07
 
@@ -39,14 +40,18 @@ Released: 2013-03-07
  - lessc "-lint" option just reports errors
  - other bug fixes
 
-## v1.3.3
+---
+
+### v1.3.3
 
 Released: 2012-12-30
 
  - Fix critical bug with mixin call if using multiple brackets
  - when using the filter contrast function, the function is passed through if the first argument is not a color
 
-## v1.3.2
+---
+
+### v1.3.2
 
 Released: 2012-12-28
 
@@ -83,7 +88,9 @@ Released: 2012-12-28
  - sass debug statements are now chrome compatible
  - modifyVars function added to re-render with different root variables
 
-## v1.3.1
+---
+
+### v1.3.1
 
 Released: 2012-10-18
 
@@ -108,7 +115,9 @@ Released: 2012-10-18
 - implement named parameters when calling mixins
 - many numerous bug fixes
 
-## v1.3.0
+---
+
+### v1.3.0
 
 Released: 2012-03-10
 
@@ -125,8 +134,9 @@ Released: 2012-03-10
 - Fix `::` selector output
 - Fix a bug when using @media with mixins
 
+---
 
-## v1.2.1
+### v1.2.1
 
 Released: 2012-01-15
 
@@ -135,8 +145,9 @@ Released: 2012-01-15
 - Fix Runtime error reports from imported files
 - Fix `File not found` import error reporting
 
+---
 
-## v1.2.0
+### v1.2.0
 
 Released: 2012-01-07
 
