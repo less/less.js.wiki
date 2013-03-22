@@ -106,13 +106,9 @@ _Parameters_:
 
 **Returns**: escaped `string` content without quotes.
 
-_Example_:
+_Example_: `escape('a=1')`
 
-    escape('a=1')
-
-_Output_:
-
-    a%3D1
+_Output_: `a%3D1`
     
 Note: Function behavior if a parameter is non-string parameters is not defined. Current implementation returns `undefined` on color and unchanged input on any other kind of argument. This behaviour should not be relied on and can change in the future.
 
@@ -129,13 +125,9 @@ _Parameters_:
 
 **Returns**: `string` content without quotes.
 
-_Example_:
+_Example_: `filter: ~"ms:alwaysHasItsOwnSyntax.For.Stuff()";`
 
-    filter: ~"ms:alwaysHasItsOwnSyntax.For.Stuff()";
-
-_Output_:
-
-    filter: ms:alwaysHasItsOwnSyntax.For.Stuff();
+_Output_: `filter: ms:alwaysHasItsOwnSyntax.For.Stuff();`
     
 Note: The function accepts also `~""` escaped values and numbers as parameters. Anything else returns an error.
 
@@ -187,13 +179,9 @@ _Parameters_:
 
 * `string`: A string of the color
 
-_Example_:
+_Example_: `color("#aaa");`
 
-    color("#aaa");
-
-_Output_:
-
-    #aaa
+_Output_: `#aaa`
 
 
 ### unit
@@ -205,21 +193,13 @@ _Parameters_:
 * `dimension`: A number, with or without a dimension
 * `unit`: Optional: the unit to change to, or if omitted it will remove the unit
 
-_Example_:
+_Example_: `unit(5, px)`
 
-    unit(5, px)
+_Output_: `5px`
 
-_Output_:
+_Example_: `unit(5em)`
 
-    5px
-
-_Example_:
-
-    unit(5em)
-
-_Output_:
-
-    5
+_Output_: `5`
 
 
 ### data-uri
