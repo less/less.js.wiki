@@ -1,7 +1,6 @@
-**TODO**: Clean up v1.4.0 changes. Sort into "breaking changes", "features" and "bugs"
-
 # Release History
 
+**TODO**: Clean up v1.4.0 changes. Sort into "breaking changes", "features" and "bugs"
 
 
 ## v1.4.x-beta
