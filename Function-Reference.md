@@ -30,7 +30,7 @@
 - [Unit](https://github.com/cloudhead/less.js/wiki/Function-Reference#unit-1)
 
 
-### [Color functions](https://github.com/cloudhead/less.js/wiki/Function-Reference#color-functions)
+## [Color functions](https://github.com/cloudhead/less.js/wiki/Function-Reference#color-functions)
 #### [Color definition](https://github.com/cloudhead/less.js/wiki/Function-Reference#color-definition)
   - [rgb](https://github.com/cloudhead/less.js/wiki/Function-Reference#rgb)
   - [rgba](https://github.com/cloudhead/less.js/wiki/Function-Reference#rgba)
