@@ -22,7 +22,7 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 
 ### Usage and compiling
 **Command line**
-* [[Command Line use of LESS]]
+* [[Converting LESS to CSS]]
 * [[Watch Mode]]
 
 **GUI tools**
