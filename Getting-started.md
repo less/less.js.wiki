@@ -1,8 +1,8 @@
-> Compile LESS to CSS using the command line or GUI tools
+> It's simple to compile LESS to CSS using the command line or GUI tools
 
 ### Command Line
 
-To compile LESS to CSS using the command line, you must first install [Node.js with the Node Package Manager](http://nodejs.org/download/):
+To compile LESS to CSS using the command line, start by installing Less.js with the [Node Package Manager](http://nodejs.org/download/):
 
 ``` bash
 npm install -g less
