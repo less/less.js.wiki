@@ -1,22 +1,27 @@
-**TODO**: Combine with [[Command Line Options]]
+**TODO**: organize with [[Command Line Options]]
 
 Some examples of how to use LESS on the command line to compile .less files to .css. For GUI compilers see [this page](https://github.com/cloudhead/less.js/wiki/GUI-compilers-that-use-LESS.js).
 
-## Cross Platform
-### lessc
-The binary included in this repository, `bin/lessc` works with Node.js on *nix, OSX and Windows.
+### Getting Started
 
-Installation:
+#### Cross platform
+**lessc**
+> The binary included in this repository, `bin/lessc` works with Node.js on *nix, OSX and Windows.
 
-1. Install [Node.js with the Node Package Manager](http://nodejs.org/download/) if you don't have it installed yet.
-2. `npm install -g less`
-
-Usage:
+Too compile to CSS using the command line, first install [Node.js with the Node Package Manager](http://nodejs.org/download/):
+``` bash
+npm install -g less
 ```
+And then:
+``` bash
+lessc styles.less styles.css
+```
+**Usage pattern**
+``` bash
 lessc [option option=parameter ...] <source> [destination]
 ```
-Options:
-```
+**Options**:
+``` 
   -h, --help              Print help (this message) and exit.
   --include-path          Set include paths. Separated by `:'. Use `;' on Windows.
   --no-color              Disable colorized output.
@@ -41,43 +46,43 @@ Options:
   -ru, --relative-urls    re-write relative urls to the base less file.
 ```
 
-### Wro4j Runner CLI
+### Node.js
+* **[assemble-styles](https://github.com/assemble/assemble-styles)**: Full-featured Grunt.js plugin for compiling LESS files to CSS, with additional options for maintaining libraries of LESS components and themes. For advanced users, this plugin allows you to define and manage LESS "packages" or "bundles" using JSON, [Lo-dash](https://github.com/bestiejs/lodash)(underscore) templates (e.g. `<%= bootstrap.less %>`), and [node-glob](https://github.com/isaacs/node-glob) / [minimatch](https://github.com/isaacs/minimatch) (e.g. `'../src/**/*.less"`).
+* **[RECESS](https://github.com/twitter/recess)**: Twitter's code quality tool for CSS built on top of LESS.
+* **[autoless](https://github.com/jgonera/autoless)**: A LESS files watcher, with dependency tracking (changes to imported files cause other files to be updated too) and growl notifications.
+
+
+## Other platforms
+### Java
+**Wro4j Runner CLI**
 Download the [wro4j-runner.jar](http://wro4j.googlecode.com/files/wro4j-runner-1.4.1-jar-with-dependencies.jar) file and run the following command: 
-
-`java -jar wro4j-runner-1.5.0-jar-with-dependencies.jar --preProcessors lessCss`
-
+``` bash
+java -jar wro4j-runner-1.5.0-jar-with-dependencies.jar --preProcessors lessCss`
+```
 More details can be found here: [Wro4j Runner CLI](http://code.google.com/p/wro4j/wiki/wro4jRunner)
 
-### recess
-Twitter's code quality tool for CSS built on top of LESS
-
-https://github.com/twitter/recess
-
-### CSS::LESSp
-
+### Perl
+**CSS::LESSp**
 http://search.cpan.org/~drinchev/CSS-LESSp/
+``` bash
+lessp.pl styles.less > styles.css
+```
 
-`lessp.pl css.less > css.css`
-
-### autoless
-A .less files watcher, with dependency tracking (changes to imported files cause other files to be updated too) and growl notifications.
-
-https://github.com/jgonera/autoless
-
-## Windows
-### with Windows Script Host
-
+### Windows
+**Windows Script Host**
 [LESS.js for Windows](https://github.com/duncansmart/less.js-windows) with this usage: 
 
-`cscript //nologo lessc.wsf input.less [output.css] [-compress]` 
-
+``` bash
+cscript //nologo lessc.wsf input.less [output.css] [-compress]
+```
 or 
+``` bash
+lessc input.less [output.css] [-compress]
+```
 
-`lessc input.less [output.css] [-compress]`
-
-### dotless
+**dotless**
 [dotless for Windows](http://www.dotlesscss.org/) can be run like this:
 
-`dotless.Compiler.exe [-switches] <inputfile> [outputfile]`
-
-
+``` bash
+dotless.Compiler.exe [-switches] <inputfile> [outputfile]
+```
