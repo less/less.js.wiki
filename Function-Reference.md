@@ -1,6 +1,4 @@
-## Index
-
-**Table of Contents**  
+### Table of Contents 
 
 ### [String functions](https://github.com/cloudhead/less.js/wiki/Function-Reference#string-functions)
 - [escape](https://github.com/cloudhead/less.js/wiki/Function-Reference#escape)
@@ -31,8 +29,6 @@
 - [convert](https://github.com/cloudhead/less.js/wiki/Function-Reference#convert)
 - [Unit](https://github.com/cloudhead/less.js/wiki/Function-Reference#unit-1)
 
-
-## [Color](https://github.com/cloudhead/less.js/wiki/Function-Reference#color-1)
 
 ### [Color functions](https://github.com/cloudhead/less.js/wiki/Function-Reference#color-functions)
 #### [Color definition](https://github.com/cloudhead/less.js/wiki/Function-Reference#color-definition)
@@ -81,6 +77,8 @@
   - [average](https://github.com/cloudhead/less.js/wiki/Function-Reference#average)
   - [negation](https://github.com/cloudhead/less.js/wiki/Function-Reference#negation)
 
+
+---
 
 
 | Name                            | Description          |
