@@ -12,14 +12,13 @@ And then:
 lessc styles.less styles.css
 ```
 
-### Additional options
-
-**Node.js**
+### node.js tools
+There are a number of 3rd-party tools available for compiling LESS to CSS, including:
 * **[assemble-styles](https://github.com/assemble/assemble-styles)**: Full-featured Grunt.js plugin for compiling LESS files to CSS.
 * **[RECESS](https://github.com/twitter/recess)**: Twitter's code quality tool for CSS built on top of LESS. 
 * **[autoless](https://github.com/jgonera/autoless)**: A LESS files watcher, with dependency tracking and growl notifications.
 
-[[more info|Converting-LESS-to-CSS]] about node.js compilers.
+**[[More information|Converting-LESS-to-CSS]]** about node.js compilers.
 
-### GUI 
+### GUI tools
 TODO: add a summary of GUI tools
