@@ -104,7 +104,7 @@ _Parameters_:
 
 * `string`: A string to escape
 
-**Returns**: escaped `string` content without quotes.
+_Returns_: escaped `string` content without quotes.
 
 _Example_: `escape('a=1')`
 
@@ -123,7 +123,7 @@ _Parameters_:
 
 * `string`: A string to escape
 
-**Returns**: `string` content without quotes.
+_Returns_: `string` content without quotes.
 
 _Example_: `filter: ~"ms:alwaysHasItsOwnSyntax.For.Stuff()";`
 
@@ -150,7 +150,7 @@ _Parameters_:
 * `string`: format string with placeholders,
 * `anything`* : values to replace placeholders.
 
-**Returns**: formatted `string`.
+_Returns_: formatted `string`.
 
 _Example_:
 
@@ -228,7 +228,7 @@ _Output_: `url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');`
 
 _Parameters_: `number` - a floating point number.
 
-**Returns**: `integer`
+_Returns_: `integer`
 
 _Example_: `ceil(2.4)`
 
@@ -241,7 +241,7 @@ _Output_: `3`
 
 _Parameters_: `number` - a floating point number.
 
-**Returns**: `integer`
+_Returns_: `integer`
 
 _Example_: `floor(2.6)`
 
@@ -254,7 +254,7 @@ _Output_: `2`
 
 _Parameters_: `number` - a floating point number.
 
-**Returns**: `string`
+_Returns_: `string`
 
 _Example_: `percentage(0.5)`
 
@@ -270,7 +270,7 @@ _Parameters_:
 * `number`: A floating point number.
 * `decimalPlaces`: Optional: The number of decimal places to round to. Defaults to 0.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_: `round(1.67)`
 
@@ -289,7 +289,7 @@ _Parameters_:
 
 * `number`: a floating point number.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -316,7 +316,7 @@ _Parameters_:
 
 * `number`: A floating point number.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -346,7 +346,7 @@ _Parameters_:
 
 * `number`: A floating point number.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -371,7 +371,7 @@ _Parameters_:
 
 * `number`: A floating point number from [-1, 1] interval.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -396,7 +396,7 @@ _Parameters_:
 
 * `number`: A floating point number.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -421,7 +421,7 @@ _Parameters_:
 
 * `number`: A floating point number from [-1, 1] interval.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -446,7 +446,7 @@ _Parameters_:
 
 * `number`: A floating point number.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -471,7 +471,7 @@ _Parameters_:
 
 * `number`: A floating point number.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -494,7 +494,7 @@ _Parameters_:
 
 * none
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -516,7 +516,7 @@ _Parameters_:
 * `number`: base -a floating point number.
 * `number`: exponent - a floating point number.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -546,7 +546,7 @@ _Parameters_:
 * `number`: a floating point number.
 * `number`: a floating point number.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -578,7 +578,7 @@ _Parameters_:
 * `number`: a floating point number with units.
 * `identifier`, `string` or `escaped value`: units
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -604,7 +604,7 @@ _Parameters_:
 * `number`: a floating point number with units.
 * `identifier` or `escaped value`: units.
 
-**Returns**: `number`
+_Returns_: `number`
 
 _Example_:
 
@@ -627,7 +627,7 @@ _Parameters_:
 
 * `identifier` or `escaped value` with valid color in hexadecimal or shorthand representation.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -658,7 +658,7 @@ _Parameters_:
 * `green`: An integer 0-255 or percentage 0-100%.
 * `blue`: An integer 0-255 or percentage 0-100%.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -679,7 +679,7 @@ _Parameters_:
 * `blue`: An integer 0-255 or percentage 0-100%.
 * `alpha`: An number 0-1 or percentage 0-100%.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -699,7 +699,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `string`
+_Returns_: `string`
 
 _Example_:
 
@@ -719,7 +719,7 @@ _Parameters_:
 * `saturation`: A percentage 0-100% or number 0-1.
 * `lightness`: A percentage 0-100% or number 0-1.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -747,7 +747,7 @@ _Parameters_:
 * `lightness`: A percentage 0-100% or number 0-1.
 * `alpha`: A percentage 0-100% or number 0-1.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -769,7 +769,7 @@ _Parameters_:
 * `saturation`: A percentage 0-100% or number 0-1.
 * `value`: A percentage 0-100% or number 0-1.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -793,7 +793,7 @@ _Parameters_:
 * `value`: A percentage 0-100% or number 0-1.
 * `alpha`: A percentage 0-100% or number 0-1.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -814,7 +814,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `integer` 0-360
+_Returns_: `integer` 0-360
 
 _Example_:
 
@@ -833,7 +833,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `percentage` 0-100
+_Returns_: `percentage` 0-100
 
 _Example_:
 
@@ -853,7 +853,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `percentage` 0-100
+_Returns_: `percentage` 0-100
 
 _Example_:
 
@@ -873,7 +873,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `integer` 0-360
+_Returns_: `integer` 0-360
 
 _Example_:
 
@@ -893,7 +893,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `percentage` 0-100
+_Returns_: `percentage` 0-100
 
 _Example_:
 
@@ -913,7 +913,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `percentage` 0-100
+_Returns_: `percentage` 0-100
 
 _Example_:
 
@@ -933,7 +933,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `integer` 0-255
+_Returns_: `integer` 0-255
 
 _Example_:
 
@@ -953,7 +953,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `integer` 0-255
+_Returns_: `integer` 0-255
 
 _Example_:
 
@@ -973,7 +973,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `integer` 0-255
+_Returns_: `integer` 0-255
 
 _Example_:
 
@@ -993,7 +993,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `float` 0-1
+_Returns_: `float` 0-1
 
 _Example_:
 
@@ -1015,7 +1015,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `percentage` 0-100%
+_Returns_: `percentage` 0-100%
 
 _Example_:
 
@@ -1041,7 +1041,7 @@ _Parameters_:
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1061,7 +1061,7 @@ _Parameters_:
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1080,7 +1080,7 @@ _Parameters_:
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1099,7 +1099,7 @@ _Parameters_:
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1120,7 +1120,7 @@ _Parameters_:
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1139,7 +1139,7 @@ _Parameters_:
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1159,7 +1159,7 @@ _Parameters_:
 * `color`: A color object.
 * `amount`: A percentage 0-100%.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1189,7 +1189,7 @@ _Parameters_:
 * `color`: A color object.
 * `angle`: A number of degrees to rotate (+ or -).
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1211,7 +1211,7 @@ _Parameters_:
 * `color1`: A color object.
 * `weight`: Optional, a percentage balance point between the two colors, defaults to 50%.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1233,7 +1233,7 @@ _Parameters_:
 
 * `color`: A color object.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1256,7 +1256,7 @@ _Parameters_:
 * `light`: optional - A designated light color (defaults to white).
 * `threshold`: optional - A percentage 0-100% specifying where the transition from "dark" to "light" is (defaults to 43%). This is used to bias the contrast one way or another, for example to allow you to decide whether a 50% grey background should result in black or white text. You would generally set this lower for 'lighter' palettes, higher for 'darker' ones. Defaults to 43%.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1290,7 +1290,7 @@ _Parameters_:
 * `color1`: A color object to multiply against.
 * `color2`: A color object to multiply against.
 
-**Returns**: `color`
+_Returns_: `color`
 
 **Examples**:
 
@@ -1358,7 +1358,7 @@ _Parameters_:
 * `color1`: A color object to _screen_ against.
 * `color2`: A color object to _screen_ against.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1426,7 +1426,7 @@ _Parameters_:
 * `color1`: A color object to overlay another. Also it is the determinant color to make the result lighter or darker.
 * `color2`: A color object to be _overlayed_.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1494,7 +1494,7 @@ _Parameters_:
 * `color1`: A color object to _soft light_ another.
 * `color2`: A color object to be _soft lighten_.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1562,7 +1562,7 @@ _Parameters_:
 * `color1`: A color object to overlay another.
 * `color2`: A color object to be _overlayed_. Also it is the determinant color to make the result lighter or darker.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1630,7 +1630,7 @@ _Parameters_:
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1698,7 +1698,7 @@ _Parameters_:
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1766,7 +1766,7 @@ _Parameters_:
 * `color1`: A color object.
 * `color2`: A color object.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
@@ -1837,7 +1837,7 @@ _Parameters_:
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
-**Returns**: `color`
+_Returns_: `color`
 
 _Example_:
 
