@@ -1,7 +1,6 @@
 # Browser Options
 
-> You can set options by setting things on a global LESS object **before** the script:
-
+You can set options by setting things on a global LESS object **before** the script:
 ``` html
 <!-- set options before less.js script -->
 <script>
@@ -74,6 +73,8 @@ Type: `String`
 Default: `false`
 
 A path to add on to the start of every URL resource.
+
+---
 
 ## Watch mode
 To enable Watch Mode, development mode must be enabled (less.env).  Development mode is set automatically, based on whether the document's URL starts with file:// or localhost.
