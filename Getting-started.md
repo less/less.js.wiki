@@ -1,4 +1,4 @@
-> It's simple to compile LESS to CSS using the command line or GUI tools
+> There are many options for compiling LESS to CSS, using the command line or GUI tools
 
 ### Command Line
 
