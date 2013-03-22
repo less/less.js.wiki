@@ -74,7 +74,6 @@ Default: `false`
 
 A path to add on to the start of every URL resource.
 
----
 
 ## Watch mode
 To enable Watch Mode, development mode must be enabled (less.env).  Development mode is set automatically, based on whether the document's URL starts with file:// or localhost.
