@@ -38,7 +38,7 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
   * [[Pattern Matching]] TODO
   * [[Nested Rules]] TODO
   * [[Operations]] TODO
-  * [[Functions|Funtion Refernce]] 
+  * [[Functions|Function-Reference]] 
   * [[Namespaces]] TODO
   * [[Scope]] TODO
   * [[Comments]] TODO
