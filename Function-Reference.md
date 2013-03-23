@@ -1,3 +1,6 @@
+
+> Built-in functions supported by Less.js.
+
 ### Table of Contents 
 
 ### [String functions](https://github.com/cloudhead/less.js/wiki/Function-Reference#string-functions)
@@ -81,17 +84,17 @@
 ---
 
 
-| Name                            | Description          |
+| Function                        | Description          |
 | ------------------------------- | -------------------- |
-| `escape(@string);`                | URL encodes a string |
-| `e(@string);`                     | escape string content |
-| `%(@string, values...);`          | formats a string |
+| `escape(@string);`              | URL encodes a string |
+| `e(@string);`                   | escape string content |
+| `%(@string, values...);`        | formats a string |
 
 | Name                            | Description          |
 | ------------------------------- | -------------------- |
-| `unit(@dimension, [@unit: ""]);`  | remove or change the unit of a dimension |
-| `color(@string);`                 | parses a string to a color |
-| `data-uri([mimetype,] url);`        | \* inlines a resource and falls back to url() |
+| `unit(@dimension, [@unit: ""]);` | remove or change the unit of a dimension |
+| `color(@string);`               | parses a string to a color |
+| `data-uri([mimetype,] url);`    | \* inlines a resource and falls back to url() |
 
 | Name                            | Description          |
 | ------------------------------- | -------------------- |
@@ -108,14 +111,14 @@
 | `tan(number);`                    | \* tangent function |
 | `atan(number);`                   | \* arctangent - inverse of tangent function |
 | `pi();`                           | \* returns pi |
-| `pow(@base, @exponent);`      | \* first argument raised to the power of the second argument |
-| `mod(number, number);`      | \* first argument modulus second argument |
+| `pow(@base, @exponent);`          | \* first argument raised to the power of the second argument |
+| `mod(number, number);`            | \* first argument modulus second argument |
 
 | Name                            | Description          |
 | ------------------------------- | -------------------- |
-| `convert(number, units);`     | \* converts between number types |
-| `unit(number, units);`        | \* changes number units without converting it |
-| `color(string);`              | converts string or escaped value into color |
+| `convert(number, units);`       | \* converts between number types |
+| `unit(number, units);`          | \* changes number units without converting it |
+| `color(string);`                | converts string or escaped value into color |
 
 | Name                            | Description          |
 | ------------------------------- | -------------------- |
@@ -157,15 +160,15 @@
 
 | Name                            | Description          |
 | ------------------------------- | -------------------- |
-| `multiply(@color1, @color2);`  | description... |
-| `screen(@color1, @color2);`  |  description... |
-| `overlay(@color1, @color2);`  |  description... |
+| `multiply(@color1, @color2);`   |  description... |
+| `screen(@color1, @color2);`     |  description... |
+| `overlay(@color1, @color2);`    |  description... |
 | `softlight(@color1, @color2);`  |  description... |
 | `hardlight(@color1, @color2);`  |  description... |
-| `difference(@color1, @color2);`  |  description... |
+| `difference(@color1, @color2);` |  description... |
 | `exclusion(@color1, @color2);`  |  description... |
-| `average(@color1, @color2);`  |  description... |
-| `negation(@color1, @color2);`  |  description... |
+| `average(@color1, @color2);`    |  description... |
+| `negation(@color1, @color2);`   |  description... |
 
 \* These functions are only available in the 1.4.0 beta
   
@@ -180,15 +183,13 @@
 * Following characters are exceptions and not encoded: `,`, `/`, `?`, `@`, `&`, `+`, `'`, `~`, `!` and `$`. 
 * Most common encoded characters are: `\<space\>`, `#`, `^`, `(`, `)`, `{`, `}`, `|`, `:`, `>`, `<`, `;`, `]`, `[` and `=`.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `string`: a string to escape.
 
-* `string`: A string to escape
+<span class="warning">Returns</span>: escaped `string` content without quotes.
 
-_Returns_: escaped `string` content without quotes.
+<span class="warning">Example</span>: `escape('a=1')`
 
-_Example_: `escape('a=1')`
-
-_Output_: `a%3D1`
+<span class="warning">Output</span>: `a%3D1`
     
 Note: Function behavior if a parameter is non-string parameters is not defined. Current implementation returns `undefined` on color and unchanged input on any other kind of argument. This behaviour should not be relied on and can change in the future.
 
@@ -199,15 +200,13 @@ Note: Function behavior if a parameter is non-string parameters is not defined. 
 
 It expects string as a parameter and return its content as is, but without quotes. It can be used to output CSS value which is either not valid CSS syntax, or uses proprietary syntax which LESS doesn�t recognize.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `string` - a string to escape.
 
-* `string`: A string to escape
+<span class="warning">Returns</span>: `string` content without quotes.
 
-_Returns_: `string` content without quotes.
+<span class="warning">Example</span>: `filter: ~"ms:alwaysHasItsOwnSyntax.For.Stuff()";`
 
-_Example_: `filter: ~"ms:alwaysHasItsOwnSyntax.For.Stuff()";`
-
-_Output_: `filter: ms:alwaysHasItsOwnSyntax.For.Stuff();`
+<span class="warning">Output</span>: `filter: ms:alwaysHasItsOwnSyntax.For.Stuff();`
     
 Note: The function accepts also `~""` escaped values and numbers as parameters. Anything else returns an error.
 
@@ -225,21 +224,21 @@ Placeholders:
 * `d`, `D`, `a`, `A` - can be replaced by any kind of argument (color, number, escaped value, expression, ...). If you use them in combination with string, the whole string will be used - including its quotes. However, the quotes are placed into the string as they are, they are not escaped by "/" nor anything similar.
 * `s`, `S` - can be replaced by any kind of argument except color. If you use them in combination with string, only the string value will be used - string quotes are omitted.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `string`: format string with placeholders,
 * `anything`* : values to replace placeholders.
 
-_Returns_: formatted `string`.
+<span class="warning">Returns</span>: formatted `string`.
 
-_Example_:
+<span class="warning">Example</span>:
 
     format-a-d: %("repetitions: %a file: %d", 1 + 2, "directory/file.less");
     format-a-d-upper: %('repetitions: %A file: %D', 1 + 2, "directory/file.less");
     format-s: %("repetitions: %s file: %s", 1 + 2, "directory/file.less");
     format-s-upper: %('repetitions: %S file: %S', 1 + 2, "directory/file.less");
 
-_Output_:
+<span class="warning">Output</span>:
 
     format-a-d: "repetitions: 3 file: "directory/file.less"";
     format-a-d-upper: "repetitions: 3 file: %22directory%2Ffile.less%22";
@@ -249,141 +248,139 @@ _Output_:
 
 
 
-# Misc functions
+## Misc functions
 
 ### color
 
 > Parses a color, so a string representing a color becomes a color.
 
-_Parameters_: `string` - a string of the color
+<span class="warning">Parameters</span>: `string` - a string of the color.
 
-_Example_: `color("#aaa");`
+<span class="warning">Example</span>: `color("#aaa");`
 
-_Output_: `#aaa`
+<span class="warning">Output</span>: `#aaa`
 
 
 ### unit
 
 > Remove or change the unit of a dimension
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `dimension`: A number, with or without a dimension
 * `unit`: Optional: the unit to change to, or if omitted it will remove the unit
 
-_Example_: `unit(5, px)`
+<span class="warning">Example</span>: `unit(5, px)`
 
-_Output_: `5px`
+<span class="warning">Output</span>: `5px`
 
-_Example_: `unit(5em)`
+<span class="warning">Example</span>: `unit(5em)`
 
-_Output_: `5`
+<span class="warning">Output</span>: `5`
 
 
 ### data-uri
 
 > Inlines a resource and falls back to `url()` if the ieCompat option is on and the resource is too large, or if you use the function in the browser. If the mime is not given then node uses the mime package to determine the correct mime type.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `mimetype`: A mime type string. Optional.
 * `url`: The URL of the file to inline.
 
-_Example_: `data-uri('../data/image.jpg');`
+<span class="warning">Example</span>: `data-uri('../data/image.jpg');`
 
-_Output_: `url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');`
+<span class="warning">Output</span>: `url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');`
 
-_Output in the browser_: `url('../data/image.jpg');`
+<span class="warning">Output in browser</span>: `url('../data/image.jpg');`
 
-_Example_: `data-uri('image/jpeg;base64', '../data/image.jpg');`
+<span class="warning">Example</span>: `data-uri('image/jpeg;base64', '../data/image.jpg');`
 
-_Output_: `url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');`
+<span class="warning">Output</span>: `url('data:image/jpeg;base64,bm90IGFjdHVhbGx5IGEganBlZyBmaWxlCg==');`
 
 
-# Math functions
+## Math functions
 
 ### ceil
 
 > Rounds up to the next highest integer.
 
-_Parameters_: `number` - a floating point number.
+<span class="warning">Parameters</span>: `number` - a floating point number.
 
-_Returns_: `integer`
+<span class="warning">Returns</span>: `integer`
 
-_Example_: `ceil(2.4)`
+<span class="warning">Example</span>: `ceil(2.4)`
 
-_Output_: `3`
+<span class="warning">Output</span>: `3`
 
 
 ### floor
 
 > Rounds down to the next lowest integer.
 
-_Parameters_: `number` - a floating point number.
+<span class="warning">Parameters</span>: `number` - a floating point number.
 
-_Returns_: `integer`
+<span class="warning">Returns</span>: `integer`
 
-_Example_: `floor(2.6)`
+<span class="warning">Example</span>: `floor(2.6)`
 
-_Output_: `2`
+<span class="warning">Output</span>: `2`
 
 
 ### percentage
 
 > Converts a floating point number into a percentage string.
 
-_Parameters_: `number` - a floating point number.
+<span class="warning">Parameters</span>: `number` - a floating point number.
 
-_Returns_: `string`
+<span class="warning">Returns</span>: `string`
 
-_Example_: `percentage(0.5)`
+<span class="warning">Example</span>: `percentage(0.5)`
 
-_Output_: `50%`
+<span class="warning">Output</span>: `50%`
 
 
 ### round
 
 > Applies rounding.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `number`: A floating point number.
 * `decimalPlaces`: Optional: The number of decimal places to round to. Defaults to 0.
 
-_Returns_: `number`
+<span class="warning">Returns</span>: `number`
 
-_Example_: `round(1.67)`
+<span class="warning">Example</span>: `round(1.67)`
 
-_Output_: `2`
+<span class="warning">Output</span>: `2`
 
-_Example_: `round(1.67, 1)`
+<span class="warning">Example</span>: `round(1.67, 1)`
 
-_Output_: `1.7`
+<span class="warning">Output</span>: `1.7`
 
 
 ### sqrt
 
 > Calculates square root of a number. Keeps units as they are.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `number` - floating point number.
 
-* `number`: a floating point number.
+<span class="warning">Returns</span>: `number`
 
-_Returns_: `number`
-
-_Example_:
+<span class="warning">Example</span>:
 
     sqrt(25cm)
 
-_Output_:
+<span class="warning">Output</span>:
 
     5cm
   
-_Example_:
+<span class="warning">Example</span>:
 
     sqrt(18.6%)
 
-_Output_:
+<span class="warning">Output</span>:
 
     4.312771730569565%;
 
@@ -392,27 +389,17 @@ _Output_:
 
 > Calculates absolute value of a number. Keeps units as they are.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `number` - a floating point number.
 
-* `number`: A floating point number.
+<span class="warning">Returns</span>: `number`
 
-_Returns_: `number`
+<span class="warning">Example #1</span>: `abs(25cm)`
 
-_Example_:
-
-    abs(25cm)
-
-_Output_:
-
-    25cm
+<span class="warning">Output</span>: `25cm`
   
-_Example_:
+<span class="warning">Example #2</span>: `abs(-18.6%)`
 
-    abs(-18.6%)
-
-_Output_:
-
-    18.6%;
+<span class="warning">Output</span>: `18.6%;`
 
 
 
@@ -422,19 +409,17 @@ _Output_:
 
 Assumes radians on numbers without units.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `number` - a floating point number.
 
-* `number`: A floating point number.
+<span class="warning">Returns</span>: `number`
 
-_Returns_: `number`
-
-_Example_:
+<span class="warning">Example</span>:
 
     sin(1); // sine of 1 radian
     sin(1deg); // sine of 1 degree
     sin(1grad); // sine of 1 gradian
 
-_Output_:
+<span class="warning">Output</span>:
 
     0.8414709848078965; // sine of 1 radian
     0.01745240643728351; // sine of 1 degree
@@ -447,19 +432,17 @@ _Output_:
 
 Returns number in radians e.g. a number between -&pi;/2 and &pi;/2.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `number` - floating point number from [-1, 1] interval.
 
-* `number`: A floating point number from [-1, 1] interval.
+<span class="warning">Returns</span>: `number`
 
-_Returns_: `number`
-
-_Example_:
+<span class="warning">Example</span>:
 
     asin(-0.8414709848078965)
     asin(0) 
     asin(2)
 
-_Output_:
+<span class="warning">Output</span>:
 
     -1rad
     0rad
@@ -472,19 +455,17 @@ _Output_:
 
 Assumes radians on numbers without units.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `number` - a floating point number.
 
-* `number`: A floating point number.
+<span class="warning">Returns</span>: `number`
 
-_Returns_: `number`
-
-_Example_:
+<span class="warning">Example</span>:
 
     cos(1) // cosine of 1 radian
     cos(1deg) // cosine of 1 degree
     cos(1grad) // cosine of 1 gradian
 
-_Output_:
+<span class="warning">Output</span>:
 
     0.5403023058681398 // cosine of 1 radian
     0.9998476951563913 // cosine of 1 degree
@@ -497,19 +478,17 @@ _Output_:
 
 Returns number in radians e.g. a number between 0 and &pi;.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `number` - a floating point number from [-1, 1] interval.
 
-* `number`: A floating point number from [-1, 1] interval.
+<span class="warning">Returns</span>: `number`
 
-_Returns_: `number`
-
-_Example_:
+<span class="warning">Example</span>:
 
     acos(0.5403023058681398)
     acos(1) 
     acos(2)
 
-_Output_:
+<span class="warning">Output</span>:
 
     1rad
     0rad
@@ -522,19 +501,17 @@ _Output_:
 
 Assumes radians on numbers without units.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `number` - a floating point number.
 
-* `number`: A floating point number.
+<span class="warning">Returns</span>: `number`
 
-_Returns_: `number`
-
-_Example_:
+<span class="warning">Example</span>:
 
     tan(1) // tangent of 1 radian
     tan(1deg) // tangent of 1 degree
     tan(1grad) // tangent of 1 gradian
 
-_Output_:
+<span class="warning">Output</span>:
 
     1.5574077246549023 // tangent of 1 radian
     0.017455064928217585 // tangent of 1 degree
@@ -547,19 +524,17 @@ _Output_:
 
 Returns number in radians e.g. a number between -&pi;/2 and &pi;/2.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `number` - a floating point number.
 
-* `number`: A floating point number.
+<span class="warning">Returns</span>: `number`
 
-_Returns_: `number`
-
-_Example_:
+<span class="warning">Example</span>:
 
     atan(-1.5574077246549023)
     atan(0)
     round(atan(22), 6) // arctangent of 22 rounded to 6 decimal places
 
-_Output_:
+<span class="warning">Output</span>:
 
     -1rad
     0rad
@@ -570,17 +545,15 @@ _Output_:
 
 > Returns &pi; (pi);
 
-_Parameters_:
+<span class="warning">Parameters</span>: `none`
 
-* none
+<span class="warning">Returns</span>: `number`
 
-_Returns_: `number`
-
-_Example_:
+<span class="warning">Example</span>:
 
     pi()
 
-_Output_:
+<span class="warning">Output</span>:
 
     3.141592653589793
 
@@ -591,14 +564,14 @@ _Output_:
 
 Returned value has the same dimension as the first parameter and the dimension of the second parameter is ignored.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `number`: base -a floating point number.
 * `number`: exponent - a floating point number.
 
-_Returns_: `number`
+<span class="warning">Returns</span>: `number`
 
-_Example_:
+<span class="warning">Example</span>:
 
     pow(0cm, 0px)
     pow(25, -2)
@@ -606,7 +579,7 @@ _Example_:
     pow(-25, 0.5)
     pow(-25%, -0.5)
 
-_Output_:
+<span class="warning">Output</span>:
 
     1cm
     0.0016
@@ -621,20 +594,20 @@ _Output_:
 
 Returned value has the same dimension as the first parameter, the dimension of the second parameter is ignored. The function is able to handle also negative and floating point numbers.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `number`: a floating point number.
 * `number`: a floating point number.
 
-_Returns_: `number`
+<span class="warning">Returns</span>: `number`
 
-_Example_:
+<span class="warning">Example</span>:
 
     mod(0cm, 0px)
     mod(11cm, 6px);
     mod(-26%, -5);
 
-_Output_:
+<span class="warning">Output</span>:
 
     NaNcm;
     5cm
@@ -647,26 +620,26 @@ _Output_:
 
 First argument contains number with units and second argument contains units. If both units are compatible, the number is converted. If they are not compatible, function returns first argument without modifying it.
 
-Compatible unit groups:
+<span class="warning">_Compatible unit groups_</span>:
+
 * lengths: `m`, `cm`, `mm`, `in`, `pt` and `pc`,
 * time: `s` and `ms`, 
 * angle: `rad`, `deg`, `grad` and `turn`.
 
-
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `number`: a floating point number with units.
 * `identifier`, `string` or `escaped value`: units
 
-_Returns_: `number`
+<span class="warning">Returns</span>: `number`
 
-_Example_:
+<span class="warning">Example</span>:
 
     convert(9s, "ms")
     convert(14cm, mm)
     convert(8, mm) // incompatible unit types
 
-_Output_:
+<span class="warning">Output</span>:
 
     9000ms
     140mm
@@ -679,19 +652,19 @@ _Output_:
 
 The function assumes that second parameter contains valid unit type.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `number`: a floating point number with units.
 * `identifier` or `escaped value`: units.
 
-_Returns_: `number`
+<span class="warning">Returns</span>: `number`
 
-_Example_:
+<span class="warning">Example</span>:
 
     unit(9s, ~"ms")
     unit(-9, m)
 
-_Output_:
+<span class="warning">Output</span>:
 
     9ms
     -9m
@@ -703,18 +676,16 @@ _Output_:
 
 The input must contain color in hexadecimal or shorthand representation. 
 
-_Parameters_:
+<span class="warning">Parameters</span>: `identifier` or `escaped value` with valid color in hexadecimal or shorthand representation.
 
-* `identifier` or `escaped value` with valid color in hexadecimal or shorthand representation.
+<span class="warning">Returns</span>: `color`
 
-_Returns_: `color`
-
-_Example_:
+<span class="warning">Example</span>:
 
     color("#445566")
     color(~"#123")
 
-_Output_:
+<span class="warning">Output</span>:
 
     #445566
     #112233
@@ -722,9 +693,7 @@ _Output_:
 
 
 
-# Color functions
-
-## Color definition
+## Color Functions: Color Definition
 
 ### rgb
 
@@ -732,86 +701,66 @@ _Output_:
 
 Literal color values in standard HTML/CSS formats may also be used to define colors, for example `#ff0000`.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `red`: An integer 0-255 or percentage 0-100%.
 * `green`: An integer 0-255 or percentage 0-100%.
 * `blue`: An integer 0-255 or percentage 0-100%.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `rgb(90, 129, 32)`
 
-    rgb(90, 129, 32)
+<span class="warning">Output</span>: `#5a8120`
 
-_Output_:
-
-
-    #5a8120
 ### rgba
 
 > Creates a transparent color object from decimal red, green, blue and alpha (RGBA) values.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `red`: An integer 0-255 or percentage 0-100%.
 * `green`: An integer 0-255 or percentage 0-100%.
 * `blue`: An integer 0-255 or percentage 0-100%.
 * `alpha`: An number 0-1 or percentage 0-100%.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `rgba(90, 129, 32, 0.5)`
 
-    rgba(90, 129, 32, 0.5)
+<span class="warning">Output</span>: `rgba(90, 129, 32, 0.5)`
 
-_Output_:
-
-
-    rgba(90, 129, 32, 0.5)
 ### argb
 
 > Creates a hex representation of a color in `#AARRGGBB` format (**NOT** `#RRGGBBAA`!). 
 
 This format is used in Internet Explorer, and .NET and Android development.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `string`
 
-_Returns_: `string`
+<span class="warning">Example</span>: `argb(rgba(90, 23, 148, 0.5));`
 
-_Example_:
+<span class="warning">Output</span>: `#805a1794`
 
-    argb(rgba(90, 23, 148, 0.5));
-
-_Output_:
-
-
-    #805a1794
 ### hsl
 
 > Creates an opaque color object from hue, saturation and lightness (HSL) values.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
 * `lightness`: A percentage 0-100% or number 0-1.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `hsl(90, 100%, 50%)`
 
-    hsl(90, 100%, 50%)
+<span class="warning">Output</span>: `#80ff00`
 
-_Output_:
-
-    #80ff00
-
-This is useful if you want to create a new color based on another color's channel, for _example_:
-
-    @new: hsl(hue(@old), 45%, 90%);
+This is useful if you want to create a new color based on another color's channel, for <span class="warning">Example</span>: `@new: hsl(hue(@old), 45%, 90%);`
 
 `@new` will have `@old`'s *hue*, and its own saturation and lightness.
 
@@ -820,44 +769,36 @@ This is useful if you want to create a new color based on another color's channe
 
 > Creates a transparent color object from hue, saturation, lightness and alpha (HSLA) values.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
 * `lightness`: A percentage 0-100% or number 0-1.
 * `alpha`: A percentage 0-100% or number 0-1.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `hsl(90, 100%, 50%, 0.5)`
 
-    hsl(90, 100%, 50%, 0.5)
+<span class="warning">Output</span>: `rgba(128, 255, 0, 0.5)`
 
-_Output_:
-
-
-    rgba(128, 255, 0, 0.5)
 ### hsv
 
 > Creates an opaque color object from hue, saturation and value (HSV) values. 
 
 Note that this is not the same as `hsl`, and is a color space available in Photoshop.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
 * `value`: A percentage 0-100% or number 0-1.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `hsv(90, 100%, 50%)`
 
-    hsv(90, 100%, 50%)
-
-_Output_:
-
-    #408000
+<span class="warning">Output</span>: `#408000`
 
 
 ### hsva
@@ -866,62 +807,47 @@ _Output_:
 
 Note that this is not the same as `hsla`, and is a color space available in Photoshop.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `hue`: An integer 0-360 representing degrees.
 * `saturation`: A percentage 0-100% or number 0-1.
 * `value`: A percentage 0-100% or number 0-1.
 * `alpha`: A percentage 0-100% or number 0-1.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `hsva(90, 100%, 50%, 0.5)`
 
-    hsva(90, 100%, 50%, 0.5)
-
-_Output_:
-
-    rgba(64, 128, 0, 0.5)
+<span class="warning">Output</span>: `rgba(64, 128, 0, 0.5)`
 
 
-##Color channel information
+
+## Color Functions: Color Channel Information
 
 ### hue
 
 > Extracts the hue channel of a color object.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `integer` `0-360`
 
-_Returns_: `integer` 0-360
+<span class="warning">Example</span>: `hue(hsl(90, 100%, 50%))`
 
-_Example_:
-
-    hue(hsl(90, 100%, 50%))
-
-_Output_:
-
-    90
+<span class="warning">Output</span>: `90`
 
 
 ### saturation
 
 > Extracts the saturation channel of a color object.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `percentage` `0-100`
 
-_Returns_: `percentage` 0-100
+<span class="warning">Example</span>: `saturation(hsl(90, 100%, 50%))`
 
-_Example_:
-
-    saturation(hsl(90, 100%, 50%))
-
-_Output_:
-
-    100%
+<span class="warning">Output</span>: `100%`
 
 
 
@@ -929,19 +855,13 @@ _Output_:
 
 > Extracts the lightness channel of a color object.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `percentage` `0-100`
 
-_Returns_: `percentage` 0-100
+<span class="warning">Example</span>: `lightness(hsl(90, 100%, 50%))`
 
-_Example_:
-
-    lightness(hsl(90, 100%, 50%))
-
-_Output_:
-
-    50%
+<span class="warning">Output</span>: `50%`
 
 
 
@@ -949,19 +869,13 @@ _Output_:
 
 > Extracts the hue channel of a color object in the HSV color space.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `integer` `0-360`
 
-_Returns_: `integer` 0-360
+<span class="warning">Example</span>: `hsvhue(hsv(90, 100%, 50%))`
 
-_Example_:
-
-    hsvhue(hsv(90, 100%, 50%))
-
-_Output_:
-
-    90
+<span class="warning">Output</span>: `90`
 
 
 
@@ -969,19 +883,13 @@ _Output_:
 
 > Extracts the saturation channel of a color object in the HSV color space.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `percentage` 0-100
 
-_Returns_: `percentage` 0-100
+<span class="warning">Example</span>: `hsvsaturation(hsv(90, 100%, 50%))`
 
-_Example_:
-
-    hsvsaturation(hsv(90, 100%, 50%))
-
-_Output_:
-
-    100%
+<span class="warning">Output</span>: `100%`
 
 
 
@@ -989,19 +897,13 @@ _Output_:
 
 > Extracts the value channel of a color object in the HSV color space.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `percentage` 0-100
 
-_Returns_: `percentage` 0-100
+<span class="warning">Example</span>: `hsvvalue(hsv(90, 100%, 50%))`
 
-_Example_:
-
-    hsvvalue(hsv(90, 100%, 50%))
-
-_Output_:
-
-    50%
+<span class="warning">Output</span>: `50%`
 
 
 
@@ -1009,19 +911,13 @@ _Output_:
 
 > Extracts the red channel of a color object.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `integer` `0-255`
 
-_Returns_: `integer` 0-255
+<span class="warning">Example</span>: `red(rgb(10, 20, 30))`
 
-_Example_:
-
-    red(rgb(10, 20, 30))
-
-_Output_:
-
-    10
+<span class="warning">Output</span>: `10`
 
 
 
@@ -1029,19 +925,13 @@ _Output_:
 
 > Extracts the green channel of a color object.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `integer` 0-255
 
-_Returns_: `integer` 0-255
+<span class="warning">Example</span>: `green(rgb(10, 20, 30))`
 
-_Example_:
-
-    green(rgb(10, 20, 30))
-
-_Output_:
-
-    20
+<span class="warning">Output</span>: `20`
 
 
 
@@ -1049,19 +939,13 @@ _Output_:
 
 > Extracts the blue channel of a color object.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `integer` 0-255
 
-_Returns_: `integer` 0-255
+<span class="warning">Example</span>: `blue(rgb(10, 20, 30))`
 
-_Example_:
-
-    blue(rgb(10, 20, 30))
-
-_Output_:
-
-    30
+<span class="warning">Output</span>: `30`
 
 
 
@@ -1069,19 +953,13 @@ _Output_:
 
 > Extracts the alpha channel of a color object.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `float` `0-1`
 
-_Returns_: `float` 0-1
+<span class="warning">Example</span>: `alpha(rgba(10, 20, 30, 0.5))`
 
-_Example_:
-
-    alpha(rgba(10, 20, 30, 0.5))
-
-_Output_:
-
-    0.5
+<span class="warning">Output</span>: `0.5`
 
 
 
@@ -1091,163 +969,132 @@ _Output_:
 
 Uses SMPTE C / Rec. 709 coefficients, as recommended in [WCAG 2.0](http://www.w3.org/TR/2008/REC-WCAG20-20081211/#relativeluminancedef). This calculation is also used in the contrast function.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `percentage` 0-100%
 
-_Returns_: `percentage` 0-100%
+<span class="warning">Example</span>: `luma(rgb(100, 200, 30))`
 
-_Example_:
-
-    luma(rgb(100, 200, 30))
-
-_Output_:
-
-    65%
+<span class="warning">Output</span>: `65%`
 
 
+## Color Functions: Color operations
 
-## Color operations
 Color operations generally take parameters in the same units as the values they are changing, and percentage are handled as absolutes, so increasing a 10% value by 10% results in 20%, not 11%, and values are clamped to their allowed ranges; they do not wrap around. Where return values are shown, we've also shown formats that make it clear what each function has done, in addition to the hex versions that you will usually be be working with.
-
 
 
 ### saturate
 
 > Increase the saturation of a color by an absolute amount.
 
-_Parameters_:
+<span class="warning">Parameters</span>: 
 
-* `color`: A color object.
+* `color` - a color object.
 * `amount`: A percentage 0-100%.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `saturate(hsl(90, 90%, 50%), 10%)`
 
-    saturate(hsl(90, 90%, 50%), 10%)
-
-_Output_:
-
-    #80ff00 // hsl(90, 100%, 50%)
+<span class="warning">Output</span>: `#80ff00 // hsl(90, 100%, 50%)`
 
 
 ### desaturate
 
 > Decrease the saturation of a color by an absolute amount.
 
-_Parameters_:
+<span class="warning">Parameters</span>: 
 
-* `color`: A color object.
+* `color` - a color object.
 * `amount`: A percentage 0-100%.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `desaturate(hsl(90, 90%, 50%), 10%)`
 
-    desaturate(hsl(90, 90%, 50%), 10%)
-
-_Output_:
+<span class="warning">Output</span>: `#80e51a // hsl(90, 80%, 50%)`
 
 
-    #80e51a // hsl(90, 80%, 50%)
 ### lighten
 
 > Increase the lightness of a color by an absolute amount.
 
-_Parameters_:
+<span class="warning">Parameters</span>: 
 
-* `color`: A color object.
+* `color` - a color object.
 * `amount`: A percentage 0-100%.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `lighten(hsl(90, 90%, 50%), 10%)`
 
-    lighten(hsl(90, 90%, 50%), 10%)
-
-_Output_:
+<span class="warning">Output</span>: `#99f53d // hsl(90, 90%, 60%)`
 
 
-    #99f53d // hsl(90, 90%, 60%)
 ### darken
 
 > Decrease the lightness of a color by an absolute amount.
 
-_Parameters_:
+<span class="warning">Parameters</span>: 
 
-* `color`: A color object.
+* `color` - a color object.
 * `amount`: A percentage 0-100%.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `darken(hsl(90, 90%, 50%), 10%)`
 
-    darken(hsl(90, 90%, 50%), 10%)
-
-_Output_:
+<span class="warning">Output</span>: `#66c20a // hsl(90, 90%, 40%)`
 
 
-    #66c20a // hsl(90, 90%, 40%)
 ### fadein
 
 > Decrease the transparency (or increase the opacity) of a color, making it more opaque. 
 
 Has no effect on opaque colours. To fade in the other direction use `fadeout`.
 
-_Parameters_:
+<span class="warning">Parameters</span>: 
 
-* `color`: A color object.
+* `color` - a color object.
 * `amount`: A percentage 0-100%.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `fadein(hsla(90, 90%, 50%, 0.5), 10%)`
 
-    fadein(hsla(90, 90%, 50%, 0.5), 10%)
-
-_Output_:
+<span class="warning">Output</span>: `rgba(128, 242, 13, 0.6) // hsla(90, 90%, 50%, 0.6)`
 
 
-    rgba(128, 242, 13, 0.6) // hsla(90, 90%, 50%, 0.6)
 ### fadeout
 
 > Increase the transparency (or decrease the opacity) of a color, making it less opaque. To fade in the other direction use `fadein`.
 
-_Parameters_:
+<span class="warning">Parameters</span>: 
 
-* `color`: A color object.
+* `color` - a color object.
 * `amount`: A percentage 0-100%.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `fadeout(hsla(90, 90%, 50%, 0.5), 10%)`
 
-    fadeout(hsla(90, 90%, 50%, 0.5), 10%)
-
-_Output_:
-
-    rgba(128, 242, 13, 0.4) // hsla(90, 90%, 50%, 0.6)
+<span class="warning">Output</span>: `rgba(128, 242, 13, 0.4) // hsla(90, 90%, 50%, 0.6)`
 
 
 ### fade
 
 > Set the absolute transparency of a color. Can be applied to colors whether they already have an opacity value or not.
 
-_Parameters_:
+<span class="warning">Parameters</span>: 
 
-* `color`: A color object.
+* `color` - a color object.
 * `amount`: A percentage 0-100%.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>: `fade(hsl(90, 90%, 50%), 10%)`
 
-    fade(hsl(90, 90%, 50%), 10%)
-
-_Output_:
-
-    rgba(128, 242, 13, 0.1) //hsla(90, 90%, 50%, 0.1)
+<span class="warning">Output</span>: `rgba(128, 242, 13, 0.1) //hsla(90, 90%, 50%, 0.1)`
 
 
 ### spin
@@ -1264,81 +1111,82 @@ Do this instead:
 
 Colors are always returned as RGB values, so applying `spin` to a grey value will do nothing.
 
-_Parameters_:
+<span class="warning">Parameters</span>: 
 
-* `color`: A color object.
+* `color` - a color object.
 * `angle`: A number of degrees to rotate (+ or -).
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>:
 
     spin(hsl(10, 90%, 50%), 20)
     spin(hsl(10, 90%, 50%), -20)
 
-_Output_:
+<span class="warning">Output</span>:
 
     #f27f0d // hsl(30, 90%, 50%)
 
     #f20d33 // hsl(350, 90%, 50%)
+
+
 ### mix
 
 > Mix two colors together in variable proportion. Opacity is included in the calculations.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `color1`: A color object.
-* `color1`: A color object.
+* `color2`: A color object.
 * `weight`: Optional, a percentage balance point between the two colors, defaults to 50%.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>:
 
     mix(#ff0000, #0000ff, 50%)
     mix(rgba(100,0,0,1.0), rgba(0,100,0,0.5), 50%)
 
-_Output_:
+<span class="warning">Output</span>:
 
     #800080
 
     rgba(75, 25, 0, 0.75)
+
+
 ### greyscale
 
 > Remove all saturation from a color; the same as calling `desaturate(@color, 100%)`. 
 
 Because the saturation is not affected by hue, the resulting color mapping may be somewhat dull or muddy; `luma` may provide a better result as it extracts perceptual rather than linear brightness, for example `greyscale('#0000ff')` will return the same value as `greyscale('#00ff00')`, though they appear quite different in brightness to the human eye.
 
-_Parameters_:
+<span class="warning">Parameters</span>: `color` - a color object.
 
-* `color`: A color object.
+<span class="warning">Returns</span>: `color`
 
-_Returns_: `color`
+<span class="warning">Example</span>: `greyscale(hsl(90, 90%, 50%))`
 
-_Example_:
-
-    greyscale(hsl(90, 90%, 50%))
-
-_Output_:
+<span class="warning">Output</span>: `#808080 // hsl(90, 0%, 50%)`
 
 
-    #808080 // hsl(90, 0%, 50%)
 ### contrast
 
-> Choose which of two colors provides the greatest contrast with another. This is useful for ensuring that a color is readable against a background, which is also useful for accessibility compliance. This function works the same way as the [contrast function in Compass for SASS](http://compass-style.org/reference/compass/utilities/color/contrast/). In accordance with [WCAG 2.0](http://www.w3.org/TR/2008/REC-WCAG20-20081211/#relativeluminancedef), colors are compared using their luma value, not their lightness.
+> Choose which of two colors provides the greatest contrast with another. 
+
+This is useful for ensuring that a color is readable against a background, which is also useful for accessibility compliance. This function works the same way as the [contrast function in Compass for SASS](http://compass-style.org/reference/compass/utilities/color/contrast/). In accordance with [WCAG 2.0](http://www.w3.org/TR/2008/REC-WCAG20-20081211/#relativeluminancedef), colors are compared using their luma value, not their lightness.
 
 The light and dark parameters can be supplied in either order - the function will calculate their luma values and assign light and dark appropriately.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `color`: A color object to compare against.
 * `dark`: optional - A designated dark color (defaults to black).
 * `light`: optional - A designated light color (defaults to white).
 * `threshold`: optional - A percentage 0-100% specifying where the transition from "dark" to "light" is (defaults to 43%). This is used to bias the contrast one way or another, for example to allow you to decide whether a 50% grey background should result in black or white text. You would generally set this lower for 'lighter' palettes, higher for 'darker' ones. Defaults to 43%.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>:
 
     contrast(#aaaaaa)
     contrast(#222222, #101010)
@@ -1346,7 +1194,7 @@ _Example_:
     contrast(hsl(90, 100%, 50%),#000000,#ffffff,40%);
     contrast(hsl(90, 100%, 50%),#000000,#ffffff,60%);
 
-_Output_:
+<span class="warning">Output</span>:
 
     #000000 // black
     #ffffff // white
@@ -1355,8 +1203,7 @@ _Output_:
     #ffffff // white
 
 
-
-## Color blending
+## Color Functions: Color blending
 
 These operations are _similar_ as the blend modes found in image editors like Photoshop, Firework or GIMP, so you can use them to make your CSS colors match your images.
 
@@ -1365,12 +1212,12 @@ These operations are _similar_ as the blend modes found in image editors like Ph
 
 > Multiply two colors. For each two colors their RGB channel are multiplied then divided by 255. The result is a darker color.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `color1`: A color object to multiply against.
 * `color2`: A color object to multiply against.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
 **Examples**:
 
@@ -1433,14 +1280,14 @@ _Returns_: `color`
 
 > Do the opposite effect from `multiply`. The result is a brighter color.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `color1`: A color object to _screen_ against.
 * `color2`: A color object to _screen_ against.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>:
 
     screen(#ff6600, #000000);
 
@@ -1501,14 +1348,14 @@ _Example_:
 
 > Combines the effect from both `multiply` and `screen`. Conditionally make light channels lighter and dark channels darker. **Note**: The results of the conditions are determined by the first color parameter.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `color1`: A color object to overlay another. Also it is the determinant color to make the result lighter or darker.
 * `color2`: A color object to be _overlayed_.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>:
 
     overlay(#ff6600, #000000);
 
@@ -1569,14 +1416,14 @@ _Example_:
 
 > Similar to `overlay` but avoid pure black resulting in pure black, and pure white resulting in pure white.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `color1`: A color object to _soft light_ another.
 * `color2`: A color object to be _soft lighten_.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>:
 
     softlight(#ff6600, #000000);
 
@@ -1637,14 +1484,14 @@ _Example_:
 
 > Similar to `overlay` but use the second color to detect light and dark channels instead of using the first color.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `color1`: A color object to overlay another.
 * `color2`: A color object to be _overlayed_. Also it is the determinant color to make the result lighter or darker.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>:
 
     hardlight(#ff6600, #000000);
 
@@ -1705,14 +1552,14 @@ _Example_:
 
 > Substracts the second color from the first color. The operation is made per RGB channels. The result is a darker color.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>:
 
     difference(#ff6600, #000000);
 
@@ -1773,14 +1620,14 @@ _Example_:
 
 > Similar effect to `difference` with lower contrast.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>:
 
     exclusion(#ff6600, #000000);
 
@@ -1841,14 +1688,14 @@ _Example_:
 
 > Compute the average of two colors. The operation is made per RGB channels.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `color1`: A color object.
 * `color2`: A color object.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>:
 
     average(#ff6600, #000000);
 
@@ -1912,14 +1759,14 @@ _Example_:
 
 The result is a brighter color. **Note**: The _opposite_ effect doesn't mean the _inverted_ effect as resulting to an _addition_ operation.
 
-_Parameters_:
+<span class="warning">Parameters</span>:
 
 * `color1`: A color object to act as the minuend.
 * `color2`: A color object to act as the subtrahend.
 
-_Returns_: `color`
+<span class="warning">Returns</span>: `color`
 
-_Example_:
+<span class="warning">Example</span>:
 
     negation(#ff6600, #000000);
 
