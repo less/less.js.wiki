@@ -13,17 +13,15 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 
 
 ### Developer information
-* [[Command Line Options]]
+* [[Options]]
 * [[Browser Options]]
 * [[Developing less.js]]
 * [[Roadmap]]
-* [[Other ports of LESS]]
+* [[Other ports of LESS|Ports of LESS]]
 
 
 ### Usage and compiling
-**Command line**
-* [[Command Line use of LESS]]
-* [[Watch Mode]]
+* [[Converting LESS to CSS]]
 
 **GUI tools**
 * [[GUI compilers that use LESS.js]]
@@ -33,7 +31,6 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 
 
 ### General information
-* [[Problem solving deployments]]
+* [Function Reference](https://github.com/cloudhead/less.js/wiki/Function-Reference#index)
 * [[Include Data URI Base64 encoded images easily]]
 * [[Parent Selectors]]
-* [[Using Pseudo class Selectors in Mixins]]
