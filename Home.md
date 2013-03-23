@@ -6,13 +6,22 @@
 
 As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS uses _existing CSS syntax_ for the extra features it adds. This makes learning LESS a _breeze_, and allows you to you fall back to CSS if in doubt.
 
-**For more information** about the language and features visit [lesscss.org](http://www.lesscss.org).
+<span class="warning">For more information about the language and features visit [lesscss.org][website]</span>
+
 
 ### [[Getting Started]]
 * [[About]]
 
+**[[External Resources]]**
+* [[Example LESS Projects]]
+* [StackOverflow: Questions tagged with "LESS"][stackoverflow]
+* [Sitepoint, "A Comprehensive Introduction to LESS"][sitepoint-article]
 
-### Usage and compiling
+
+## Usage
+
+### [[Usage and compiling]]
+
 * [[Converting LESS to CSS]]
 * [[Command Line Usage]]
 * [[Command Line Options|Options]]
@@ -21,47 +30,43 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 **GUI tools**
 * [[GUI compilers that use LESS.js]]
 * [[Editors and Plugins]]
+
+
+### [[General information]]
+* [[Function Reference]]
+* [[Include Data URI Base64 encoded images easily]]
 * [[Frameworks that use LESS.js]]
 * [[Combining 960grid with LESS.js]]
 
-**Help and Resources**
-  * [[Example LESS Projects]]
-  * [StackOverflow questions tagged with "LESS"][stackoverflow]
+
+### [[Language Features]]
+
+* [[Variables]] TODO
+* [[Mixins]] TODO
+* [[Extends]] TODO
+* [[Pattern Matching]] TODO
+* [[Nested Rules]] TODO
+* [[Operations]] TODO
+* [[Functions|Function-Reference]] 
+* [[Namespaces]] TODO
+* [[Scope]] TODO
+* [[Comments]] TODO
+* [[Importing]] TODO
 
 
-### General information
-* [[Function Reference]]
-* [[Include Data URI Base64 encoded images easily]]
-* [[Parent Selectors]]
-
-
-### Language Features
-
-  * [[Variables]] TODO
-  * [[Mixins]] TODO
-  * [[Extends]] TODO
-  * [[Pattern Matching]] TODO
-  * [[Nested Rules]] TODO
-  * [[Operations]] TODO
-  * [[Functions|Function-Reference]] 
-  * [[Namespaces]] TODO
-  * [[Scope]] TODO
-  * [[Comments]] TODO
-  * [[Importing]] TODO
-
-
-### Developer information
-* [[Developing less.js]]
+## Developer information
 * [[Roadmap]]
+* [Contributing][contributing]
+* [[Developing Less.js]]
 * [[Other ports of LESS|Ports of LESS]]
 
-### External Guides
-  * [Sitepoint, "A Comprehensive Introduction to LESS"][sitepoint-article]
 
+<!-- referenced links, these stay invisible unless in edit mode. Try to use these inside the content instead of full paths. -->
 
-<!-- referenced links, these stay invisible unless in edit mode -->
-[sitepoint-article]: http://www.sitepoint.com/a-comprehensive-introduction-to-less/
-[stackoverflow]:     http://stackoverflow.com/questions/tagged/less
-[website]:      http://lesscss.org/ "Less.js Official Website"
-[contributing]: https://github.com/cloudhead/less.js/blob/master/CONTRIBUTING.md "Contributing to Less.js"
-[issues]:       https://github.com/cloudhead/less.js/issues?state=open "Visit GitHub Issues for Less.js"
+[website]:           http://lesscss.org/ "Less.js Official Website"
+[contributing]:      https://github.com/cloudhead/less.js/blob/master/CONTRIBUTING.md "Contributing to Less.js"
+[issues]:            https://github.com/cloudhead/less.js/issues?state=open "Visit GitHub Issues for Less.js"
+
+[sitepoint-article]: http://www.sitepoint.com/a-comprehensive-introduction-to-less/ "Introduction to LESS"
+[stackoverflow]:     http://stackoverflow.com/questions/tagged/less "Questions tagged with 'LESS'"
+
