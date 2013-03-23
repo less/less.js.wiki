@@ -1,8 +1,11 @@
-This page focuses on GUI compilers. For command line usage and tools see [this page](https://github.com/cloudhead/less.js/wiki/Command-Line-use-of-LESS).
+<span class="warning">This page focuses on GUI compilers.</span> For command line usage and tools see [this page](https://github.com/cloudhead/less.js/wiki/Command-Line-use-of-LESS).
 
-Tip: try out the different LESS tools available for your platform, to see which one fits you best.
+**Tip**: try out the different LESS tools available for your platform, to see which one fits you best.
 
 ## Cross platform
+
+> Compilers that are compatible with Windows, Linux and Mac
+
 ### [Crunch!](http://crunchapp.net/)
 [http://crunchapp.net/](http://crunchapp.net/)
 
@@ -30,9 +33,13 @@ Koala is a cross-platform gui application for less, sass adn coffeescript compil
 
 
 
-## Linux
+## Specific platforms
 
-### [Plessc](https://github.com/Mte90/Plessc)
+> Compilers that are compatible with specific platforms
+
+### Linux
+
+#### [Plessc](https://github.com/Mte90/Plessc)
 [https://github.com/Mte90/Plessc](https://github.com/Mte90/Plessc)
 
 Plessc is a gui fronted made with PyQT. Support the log and the option for open the less file (or the less file present in the folder of the input file) on the editor choosen.
@@ -41,9 +48,9 @@ Plessc is a gui fronted made with PyQT. Support the log and the option for open 
 
 
 
-## OSx
+### OSx
 
-### [LESS.app](http://incident57.com/less)
+#### [LESS.app](http://incident57.com/less)
 [http://incident57.com/less](http://incident57.com/less)
 
 LESS.app was the first GUI compiler for LESS. LESS.app has a 'Compiler' tab where you can see the compiler results.
@@ -52,9 +59,9 @@ LESS.app was the first GUI compiler for LESS. LESS.app has a 'Compiler' tab wher
 
 
 
-## Windows
+### Windows
 
-### [WinLess](http://winless.org)
+#### [WinLess](http://winless.org)
 [http://winless.org](http://winless.org)
 
 WinLess started out as a clone of LESS.app. It takes a more feature-complete approach and has several settings. It also supports starting with command line arguments. 
