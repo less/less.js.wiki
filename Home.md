@@ -24,6 +24,11 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 * [[Frameworks that use LESS.js]]
 * [[Combining 960grid with LESS.js]]
 
+**Help and Resources**
+  * [[Example LESS Projects]]
+  * [StackOverflow questions tagged with "LESS"][stackoverflow]
+
+
 ### General information
 * [[Function Reference]]
 * [[Include Data URI Base64 encoded images easily]]
@@ -52,11 +57,6 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 
 ### External Guides
   * [Sitepoint, "A Comprehensive Introduction to LESS"][sitepoint-article]
-
-
-### Help Resources
-  * [[Example LESS Projects]]
-  * [StackOverflow questions tagged with "LESS"][stackoverflow]
 
 
 <!-- referenced links, these stay invisible unless in edit mode -->
