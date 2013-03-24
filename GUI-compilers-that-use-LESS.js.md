@@ -21,6 +21,18 @@ One of the unique features of SimpLESS is that it supports 'prefixing' your CSS 
 
 ![SimpLESS screenshot](http://wearekiss.com/lib/img/simpless/app-windows.png?1)
 
+
+### [Mixture](http://mixture.io/)
+
+> A rapid prototyping and static site generation tool for designers and developers
+
+Mixture brings together a collection of awesome tools and best practices. It's quick, no-fuss, super-powerful and works with your favourite editor.
+
+Get more info: [http://mixture.io/](http://mixture.io)
+
+![mixture screenshot](https://s3.amazonaws.com/mixture-mixed/1/775/assets/img/img1.jpg)
+
+
 ### [Koala](http://koala-app.com/)
 
 > Koala is a cross-platform GUI application for compiling less, sass and coffeescript.
@@ -29,7 +41,7 @@ Features: cross platform, compile error notification supports and compile option
 
 Get more info: [http://koala-app.com/](http://koala-app.com/)
 
-![koala](http://koala-app.com/images/screenshots/windows.png)
+![koala screenshot](http://koala-app.com/images/screenshots/windows.png)
 
 
 
