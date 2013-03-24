@@ -36,16 +36,15 @@ Get more info: [http://koala-app.com/](http://koala-app.com/)
 
 ## Specific platforms
 
-### Linux
+### Windows
 
-#### [Plessc](https://github.com/Mte90/Plessc)
+#### [WinLess](http://winless.org)
 
-> Plessc is a gui fronted made with PyQT. 
+> WinLess started out as a clone of LESS.app, it takes a more feature-complete approach and has several settings. It also supports starting with command line arguments. 
 
-Support the log and the option for open the less file (or the less file present in the folder of the input file) on the editor choosen. Get more info: [https://github.com/Mte90/Plessc](https://github.com/Mte90/Plessc)
+Get more info: [http://winless.org](http://winless.org)
 
-![Plessc screenshot](http://www.mte90.net/wp-content/uploads/2013/02/screenshot.png)
-
+![WinLess screenshot](http://files.web-mark.nl/winless/style/images/WinLess_Screenshot.png)
 
 
 ### OSx
@@ -59,13 +58,13 @@ Get more info: [http://incident57.com/less](http://incident57.com/less)
 ![LESS.app screenshot](http://incident57.com/less/images/hero-window.png)
 
 
+### Linux
 
-### Windows
+#### [Plessc](https://github.com/Mte90/Plessc)
 
-#### [WinLess](http://winless.org)
+> Plessc is a gui fronted made with PyQT. 
 
-> WinLess started out as a clone of LESS.app, it takes a more feature-complete approach and has several settings. It also supports starting with command line arguments. 
+Support the log and the option for open the less file (or the less file present in the folder of the input file) on the editor choosen. Get more info: [https://github.com/Mte90/Plessc](https://github.com/Mte90/Plessc)
 
-Get more info: [http://winless.org](http://winless.org)
+![Plessc screenshot](http://www.mte90.net/wp-content/uploads/2013/02/screenshot.png)
 
-![WinLess screenshot](http://files.web-mark.nl/winless/style/images/WinLess_Screenshot.png)
