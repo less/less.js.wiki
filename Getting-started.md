@@ -14,7 +14,7 @@ lessc styles.less styles.css
 
 ### node.js tools
 There are a number of 3rd-party tools available for compiling LESS to CSS, including:
-* **[assemble-styles](https://github.com/assemble/assemble-styles)**: Full-featured Grunt.js plugin for compiling LESS files to CSS.
+* **[assemble-less](https://github.com/assemble/assemble-less)**: Full-featured, configurable Grunt.js plugin for compiling LESS and LESS "bundles" to CSS.
 * **[RECESS](https://github.com/twitter/recess)**: Twitter's code quality tool for CSS built on top of LESS. 
 * **[autoless](https://github.com/jgonera/autoless)**: A LESS files watcher, with dependency tracking and growl notifications.
 

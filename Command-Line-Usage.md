@@ -15,17 +15,18 @@ The binary included in this repository, `bin/lessc` works with [Node.js](http://
    -v, --version            Print version number and exit.
        --verbose            Be verbose.
    -s, --silent             Suppress output of error messages.
-       --line-numbers=TYPE  Outputs filename and line numbers. (1)
-  -rp, --rootpath           Set rootpath for URL rewriting in relative imports and URLs. (2)
-       --include-path       Set include paths. (3)
+       --line-numbers=TYPE  Outputs filename and line numbers. ☃ (1)
+  -rp, --rootpath           Set rootpath for URL rewriting in relative imports and URLs. ☃ (2)
+       --include-path       Set include paths. ☃ (3)
   -ru, --relative-urls      Re-write relative URLs to the base less file.
        --strict-imports     Force evaluation of imports.
    -x, --compress           Compress output by removing some whitespaces.
        --yui-compress       Compress output using ycssmin
-  -O0, -O1, -O2             Set the parser's optimization level.  (4)
-       --no-color           Disable colorized output.
+  -O0, -O1, -O2             Set the parser's optimization level.  ☃ (4)
+       --no-color           Disable colorized output. 
 ```
-**Comments**:
+
+**☃ Comments**:
 
 **(1)** `--line-numbers` `TYPE` can be:
   * `comments`: output the debug info within comments.
