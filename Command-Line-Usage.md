@@ -6,7 +6,7 @@
 
 The binary included in this repository, `bin/lessc` works with [Node.js](http://nodejs.org/) on *nix, OSX and Windows.
 
-**Usage**: lessc [option option=parameter ...] <source> [dir|file...]
+**Usage**: `lessc [option option=parameter ...] <source> [destination]`
 
 **Options**:
 
@@ -25,7 +25,7 @@ The binary included in this repository, `bin/lessc` works with [Node.js](http://
   -O0, -O1, -O2             Set the parser's optimization level.  (4)
        --no-color           Disable colorized output.
 ```
-Comments:
+**Comments**:
 
 **(1)** `--line-numbers` `TYPE` can be:
   * `comments`: output the debug info within comments.
