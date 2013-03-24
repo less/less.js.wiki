@@ -13,14 +13,6 @@ If you work a lot with LESS files, you should definitely try it out. Crunch is b
 
 ![Crunch screenshot](http://crunchapp.net/img/Crunch.png)
 
-### [SimpLESS](http://wearekiss.com/simpless)
-
-> SimpLESS is a minimalistic LESS compiler. Just drag, drop and compile. 
-
-One of the unique features of SimpLESS is that it supports 'prefixing' your CSS by using [http://prefixr.com.](http://prefixr.com). SimpLESS is built on the Titanium platform. Get more info: [http://wearekiss.com/simpless](http://wearekiss.com/simpless)
-
-![SimpLESS screenshot](http://wearekiss.com/lib/img/simpless/app-windows.png?1)
-
 
 ### [Mixture](http://mixture.io/)
 
@@ -31,6 +23,15 @@ Mixture brings together a collection of awesome tools and best practices. It's q
 Get more info: [http://mixture.io/](http://mixture.io)
 
 ![mixture screenshot](https://s3.amazonaws.com/mixture-mixed/1/775/assets/img/img1.jpg)
+
+
+### [SimpLESS](http://wearekiss.com/simpless)
+
+> SimpLESS is a minimalistic LESS compiler. Just drag, drop and compile. 
+
+One of the unique features of SimpLESS is that it supports 'prefixing' your CSS by using [http://prefixr.com.](http://prefixr.com). SimpLESS is built on the Titanium platform. Get more info: [http://wearekiss.com/simpless](http://wearekiss.com/simpless)
+
+![SimpLESS screenshot](http://wearekiss.com/lib/img/simpless/app-windows.png?1)
 
 
 ### [Koala](http://koala-app.com/)

@@ -1,15 +1,39 @@
-netbeans http://plugins.netbeans.org/plugin/32782/lesscss-module (please someone can update it to netbeans 7? ;) )
 
-textmate https://github.com/appden/less.tmbundle
+## Text Editors
 
-vim https://github.com/groenewege/vim-less
 
-sublimetext (build in support) http://sublimetext.com/
+* [Mindscape Web Workbench][web-workbench] (built-in support) "Accelerate and simplify your Web development experience with Visual Studio integrated Sass, Less and CoffeeScript support"
+* [NetBeans][netbeans] (please someone can update it to netbeans 7? ;)
+* [TextMate](https://github.com/appden/less.tmbundle)
+* [Vim](https://github.com/groenewege/vim-less)
+* [jetBrains](http://www.jetbrains.com/phpstorm/) (built in support) 
 
-jetBrains (build in support) http://www.jetbrains.com/phpstorm/
 
-Visual Studio http://visualstudiogallery.msdn.microsoft.com/dd5635b0-3c70-484f-abcb-cbdcabaa9923
+#### [Sublime Text 2 & 3](http://sublimetext.com/)
+* [LESS-sublime][LESS-sublime]
+* [Sublime-LESS-to-CSS][Sublime-LESS-to-CSS]
+* [LESS-build-sublime][LESS-build-sublime]
+* [SublimeOnSaveBuild][SublimeOnSaveBuild]
 
-Visual Studio 2012 http://tinyurl.com/WebEssentials2012
 
-Dreamweaver http://www.dmxzone.com/go/21528/dmxzone-less-css-compiler/
+#### Visual Studio
+* [CSS Is Less][CSSisLESS] (Visual Studio)
+* [Web Essentials][webessentials] (Visual Studio 2012)
+
+
+#### Dreamweaver
+* [DMXzone LESS CSS Compiler][dmx]
+
+
+
+<!-- invisible links --> 
+
+[SublimeOnSaveBuild]: https://github.com/alexnj/SublimeOnSaveBuild "Sublime Text Package for LESS.js"
+[LESS-sublime]: https://github.com/danro/LESS-sublime "Sublime Text Package for LESS.js"
+[LESS-build-sublime]: https://github.com/berfarah/LESS-build-sublime "Sublime Text Package for LESS.js"
+[Sublime-LESS-to-CSS]: https://github.com/timdouglas/sublime-less2css "Sublime Text Package for LESS.js"
+[webessentials]: http://tinyurl.com/WebEssentials2012
+[CSSisLESS]: http://visualstudiogallery.msdn.microsoft.com/dd5635b0-3c70-484f-abcb-cbdcabaa9923
+[netbeans]: http://plugins.netbeans.org/plugin/32782/lesscss-module "NetBeans"
+[web-workbench]: http://visualstudiogallery.msdn.microsoft.com/2b96d16a-c986-4501-8f97-8008f9db141a
+[dmx]: http://www.dmxzone.com/go/21514/dmxzone-less-css-compiler-features-unveiled/
