@@ -1,12 +1,13 @@
-TODO: add/organize GUI info.
+
 
 #### Node.js compilers
 * **[assemble-styles](https://github.com/assemble/assemble-styles)**: Full-featured Grunt.js plugin for compiling LESS files to CSS, with additional options for maintaining libraries of LESS components and themes. For advanced users, this plugin allows you to define and manage LESS "packages" or "bundles" using JSON, [Lo-dash](https://github.com/bestiejs/lodash)(underscore) templates (e.g. `<%= bootstrap.less %>`), and [node-glob](https://github.com/isaacs/node-glob) / [minimatch](https://github.com/isaacs/minimatch) (e.g. `'../src/**/*.less"`). assemble-styles also has a number of options including minifying CSS
 * **[RECESS](https://github.com/twitter/recess)**: Twitter's code quality tool for CSS built on top of LESS. RECESS has options for compiling LESS to CSS, as well as linting, formatting and minifying CSS.
 * **[autoless](https://github.com/jgonera/autoless)**: A LESS files watcher, with dependency tracking (changes to imported files cause other files to be updated too) and growl notifications.
-
+* **[Connect Middleware for LESS.js](https://github.com/emberfeather/less.js-middleware)**: Connect Middleware for LESS.js compiling
 
 ## Other technologies
+
 ### Java
 **Wro4j Runner CLI**
 Download the [wro4j-runner.jar](http://wro4j.googlecode.com/files/wro4j-runner-1.4.1-jar-with-dependencies.jar) file and run the following command: 

@@ -1,7 +1,7 @@
 Here’s a list of CSS frameworks using LESS.js:
 
 * [Bootstrap, from Twitter](http://twitter.github.com/bootstrap/)
-* [Pre: An enjoyable css framework use less](https://github.com/yuanyan/pre)
+* [Pre: An enjoyable CSS framework use LESS](https://github.com/yuanyan/pre)
 * [Flaw{LESS} CSS Framework](http://github.com/DominikGuzei/flawless.css)
 * [Centage!](http://centage.peruste.net)
 * [More Less](https://github.com/pailoro/Moreless)
