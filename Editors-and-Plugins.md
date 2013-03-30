@@ -1,12 +1,13 @@
+Also see: [[GUI Compilers that use LESS.js]]
 
 ## Text Editors
 
-
+* [Crunch!](http://crunchapp.net/): The LESS editor and compiler that almost makes it too easy.
 * [Mindscape Web Workbench][web-workbench] (built-in support) "Accelerate and simplify your Web development experience with Visual Studio integrated Sass, Less and CoffeeScript support"
 * [NetBeans][netbeans] (please someone can update it to netbeans 7? ;)
 * [TextMate](https://github.com/appden/less.tmbundle)
 * [Vim](https://github.com/groenewege/vim-less)
-* [jetBrains](http://www.jetbrains.com/phpstorm/) (built in support) 
+* [jetBrains](http://www.jetbrains.com/phpstorm/) (built in support)
 
 
 #### [Sublime Text 2 & 3](http://sublimetext.com/)
@@ -25,8 +26,7 @@
 * [DMXzone LESS CSS Compiler][dmx]
 
 
-
-<!-- invisible links --> 
+<!-- invisible links -->
 
 [SublimeOnSaveBuild]: https://github.com/alexnj/SublimeOnSaveBuild "Sublime Text Package for LESS.js"
 [LESS-sublime]: https://github.com/danro/LESS-sublime "Sublime Text Package for LESS.js"
