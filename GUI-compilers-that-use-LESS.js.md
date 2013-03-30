@@ -70,6 +70,14 @@ Get more info: [http://incident57.com/less](http://incident57.com/less)
 
 ![LESS.app screenshot](http://incident57.com/less/images/hero-window.png)
 
+#### [CodeKit](http://incident57.com/codekit)
+
+> CodeKit is the sucessor to LESS.app, and supports LESS among many other preprocessing languages, such as SASS, Jade, Markdown, and many more.
+
+Get more info: [http://incident57.com/codekit](http://incident57.com/codekit)
+
+![CodeKit screenshot](http://incident57.com/codekit/images/hero-window.png)
+
 
 ### Linux
 
@@ -80,4 +88,3 @@ Get more info: [http://incident57.com/less](http://incident57.com/less)
 Support the log and the option for open the less file (or the less file present in the folder of the input file) on the editor choosen. Get more info: [https://github.com/Mte90/Plessc](https://github.com/Mte90/Plessc)
 
 ![Plessc screenshot](http://www.mte90.net/wp-content/uploads/2013/02/screenshot.png)
-
