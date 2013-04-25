@@ -25,6 +25,7 @@ As an extension to CSS, LESS is not only backwards compatible with CSS, but LESS
 
 ### [[Usage and compiling]]
 
+* [[Client Side Usage]]
 * [[Converting LESS to CSS]]
 * [[Command Line Usage]]
 * [[Command Line Options|Options]]
