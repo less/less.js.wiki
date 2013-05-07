@@ -25,6 +25,10 @@ Also see: [[GUI Compilers that use LESS.js]]
 #### Dreamweaver
 * [DMXzone LESS CSS Compiler][dmx]
 
+#### [Notepad++ 6.x][Npp]
+* [Less.js Syntax Highlighting][Npp-Less-Salitrero] User Defined Language by Raúl Salitrero
+* [Less.js Syntax Highlighting][Npp-Less-azrafe7] User Defined Language by azrafe7
+* [How to Install][Npp-How-to]
 
 <!-- invisible links -->
 
@@ -37,3 +41,7 @@ Also see: [[GUI Compilers that use LESS.js]]
 [netbeans]: http://plugins.netbeans.org/plugin/32782/lesscss-module "NetBeans"
 [web-workbench]: http://visualstudiogallery.msdn.microsoft.com/2b96d16a-c986-4501-8f97-8008f9db141a
 [dmx]: http://www.dmxzone.com/go/21514/dmxzone-less-css-compiler-features-unveiled/
+[Npp]: http://notepad-plus-plus.org/ "v6.3+ recommended"
+[Npp-Less-Salitrero]: http://sourceforge.net/apps/mediawiki/notepad-plus/?title=User_Defined_Language_Files#L
+[Npp-Less-azrafe7]: https://github.com/azrafe7/LESS-for-Notepad-plusplus "improved and with a dark theme"
+[Npp-How-to]: http://sourceforge.net/apps/mediawiki/notepad-plus/?title=User_Defined_Language_Files#How_to_install_user_defined_language_files "how to install User Defined Language files"
