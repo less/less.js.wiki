@@ -1,1 +1,1 @@
-dsfadf
+There's no plan to add `--watch` to `lessc`. There are tools like `watchr` which will recompile your .less files on changes. However, these won't noticed if an imported file changes. For that, there's [https://github.com/jgonera/autoless](autoless).
