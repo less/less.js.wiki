@@ -16,6 +16,9 @@ Also see: [[GUI Compilers that use LESS.js]]
 * [LESS-build-sublime][LESS-build-sublime]
 * [SublimeOnSaveBuild][SublimeOnSaveBuild]
 
+#### Eclipse 
+* [Plugin](http://www.normalesup.org/~simonet/soft/ow/eclipse-less.en.html) by Vincent Simonet
+
 
 #### Visual Studio
 * [CSS Is Less][CSSisLESS] (Visual Studio)
