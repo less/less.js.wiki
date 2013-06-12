@@ -4,7 +4,7 @@ Also see: [[GUI Compilers that use LESS.js]]
 
 * [Crunch!](http://crunchapp.net/): The LESS editor and compiler that almost makes it too easy.
 * [Mindscape Web Workbench][web-workbench] (built-in support) "Accelerate and simplify your Web development experience with Visual Studio integrated Sass, Less and CoffeeScript support"
-* [NetBeans][http://bits.netbeans.org/download/trunk/nightly/latest/] (currently available in latest dev version only, planed for 7.4)
+* [NetBeans](http://bits.netbeans.org/download/trunk/nightly/latest) (currently available in latest dev version only, planed for 7.4)
 * [TextMate](https://github.com/appden/less.tmbundle)
 * [Vim](https://github.com/groenewege/vim-less)
 * [jetBrains](http://www.jetbrains.com/phpstorm/) (built in support)
