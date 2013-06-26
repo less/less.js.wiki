@@ -22,7 +22,7 @@ You can set options by setting things on a global LESS object **before** the scr
 Type: `String`
 Default: `development`
 
-Environment to run may be either `development` or `production`
+Environment to run may be either `development` or `production`. If the document's URL starts with file:// or localhost it will automatically be set to 'development'.
 
 
 #### async
@@ -76,19 +76,13 @@ A path to add on to the start of every URL resource.
 
 
 ## Watch mode
-To enable Watch Mode, development mode must be enabled (less.env).  Development mode is set automatically, based on whether the document's URL starts with file:// or localhost.
-
-To get around this, use the following:
+To enable Watch mode, option **env** must be set to `development`. Then AFTER the less.js file is included, call less.watch()
 
 ```html
-<script type="text/javascript">
-var less = { env: "development" };
-</script>
-<script type="text/javascript" src="/lib/less-1.3.0.min.js"></script>
+<script type="text/javascript" src="less.js"></script>
+<script>less.watch()</script>
 ```
-Note that the script must be run before the less.js file is included.
 
-This manually puts Less in development mode, and enables watch mode.
 
 ## More information
 * **Usage**: for an introduction to the language, please visit [lesscss.org](http://lesscss.org). 
