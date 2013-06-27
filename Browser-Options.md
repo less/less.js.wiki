@@ -76,12 +76,14 @@ A path to add on to the start of every URL resource.
 
 
 ## Watch mode
-To enable Watch mode, option **env** must be set to `development`. Then AFTER the less.js file is included, call less.watch()
+To enable Watch mode, option **env** must be set to `development`. Then AFTER the less.js file is included, call less.watch(), like this:
 
 ```html
-<script type="text/javascript" src="less.js"></script>
+<script src="less.js"></script>
 <script>less.watch()</script>
 ```
+
+Alternatively you can temporary enable Watch mode by appending `#!watch` to the URL.
 
 
 ## More information
