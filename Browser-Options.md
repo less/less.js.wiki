@@ -52,7 +52,7 @@ Type: `object`
 User functions, keyed by name.
 
 
-#### dumpLineNumers
+#### dumpLineNumbers
 Type: `String`
 Default: `comments`
 
