@@ -99,7 +99,7 @@ Get more info: [http://livereload.com](http://livereload.com)
 
 > Plessc is a gui fronted made with PyQT. 
 
-Auto compile, log, open the less file with the editor choosen, settings for the compile the file.  
+Auto compile, log viewer, open the less file with the editor choosen, settings for compile the file.  
 Get more info: [https://github.com/Mte90/Plessc](https://github.com/Mte90/Plessc)
 
 ![Plessc screenshot](https://github.com/Mte90/Plessc/raw/master/screenshot.png)
