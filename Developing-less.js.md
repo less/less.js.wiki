@@ -1,6 +1,5 @@
 ## Install these tools
 
-* cygwin (ensure make is selected) - http://cygwin.com/install.html 
 * node - http://nodejs.org/
 * phantomjs - http://phantomjs.org/download.html
 
@@ -14,7 +13,11 @@ make sure the paths are setup. If you startup cygwin and type `node -v` you shou
 
 If you go to the root of the less repository you should be able to do `grunt test` - this will run all the tests. `grunt browsertest` will run only the browser tests and `grunt shell:test` will run only node.js tests. If you want to try out the currrent version of less against a file, from here do `node bin/lessc path/to/file.less`
 
-To debug the browser tests, run `make browser-test-server` then go to http://localhost:8081/browser/test-runner-main.htm or one of the other test runner pages created in `{path-to-less.js-repository}/test/browser/`
+Run following commands to debug the browser tests:
+* `grunt browsertest` - creates test html files inside `tmp/browser/` directory.
+* `grunt connect:server:keepalive` - starts web server on `http://localhost:8081`.
+* Open `http://localhost:8081/tmp/browser/` in a brower. It will show list of test files.
+* Click on a test html file you would like to debug.
 
 Optional: To get the current version of the less compiler do `npm -g install less` - npm is the node package manager and "-g" installs it to be available globally.
 
