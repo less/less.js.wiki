@@ -6,6 +6,7 @@ You can set options by setting things on a global LESS object **before** the scr
 <script>
   less = {
     env: "development",
+    logLevel: 2,
     async: false,
     fileAsync: false,
     poll: 1000,
@@ -24,6 +25,15 @@ Default: `development`
 
 Environment to run may be either `development` or `production`. If the document's URL starts with file:// or localhost it will automatically be set to 'development'.
 
+#### logLevel
+Type: `Number`
+Default: 2
+
+The amount of logging in the javascript console.
+
+    2 - Information and errors
+    1 - Errors
+    0 - Nothing
 
 #### async
 Type: `Boolean`
@@ -31,13 +41,11 @@ Default: `false`
 
 Load imports asynchronously.
 
-
 #### fileAsync
 Type: `Boolean`
 Default: `false`
 
 Load imports asynchronously when in a page under a file protocol.
-
 
 #### poll
 Type: `Integer`
@@ -45,12 +53,10 @@ Default: `1000`
 
 The amount of time (in milliseconds) between polls while in watch mode.
 
-
 #### functions
 Type: `object`
 
 User functions, keyed by name.
-
 
 #### dumpLineNumbers
 Type: `String`
@@ -58,8 +64,7 @@ Default: `comments`
 
 Or "mediaQuery" or "all". 
 
-**TODO**: need more explaination here.
-
+**TODO**: need more explanation here.
 
 #### relativeUrls
 Type: `Boolean`
@@ -74,7 +79,6 @@ Default: `false`
 
 A path to add on to the start of every URL resource.
 
-
 ## Watch mode
 To enable Watch mode, option **env** must be set to `development`. Then AFTER the less.js file is included, call less.watch(), like this:
 
@@ -84,7 +88,6 @@ To enable Watch mode, option **env** must be set to `development`. Then AFTER th
 ```
 
 Alternatively you can temporary enable Watch mode by appending `#!watch` to the URL.
-
 
 ## More information
 * **Usage**: for an introduction to the language, please visit [lesscss.org](http://lesscss.org). 
