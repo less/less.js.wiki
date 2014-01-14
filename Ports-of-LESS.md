@@ -1,3 +1,10 @@
+### [Please visit http://lesscss.org](http://lesscss.org) →
+
+The documentation you're looking for is probably can be can be found at [http://less.github.io/less-docs/about.html#ports](http://less.github.io/less-docs/about.html#ports)
+
+Thanks!
+
+## To be deleted:
 ## LESS ported to or used in other languages, etc.
 
 ### Java
@@ -13,4 +20,4 @@
 * [BW LESS CSS](http://wordpress.org/extend/plugins/bw-less-css/) (WordPress Plugin)
 
 ### Ruby
-* [Less.js In Ruby's V8 Engine](https://github.com/cowboyd/less.rb)
+* [Less.js In Ruby's V8 Engine](https://github.com/cowboyd/less.rb)~~
