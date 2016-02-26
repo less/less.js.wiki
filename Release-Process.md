@@ -15,6 +15,14 @@ Clone less.js and run unit tests:
 All tests should pass on green. 
 
 ## 2. Update Version and Changelog
-* Collect all changes put them into [`CHANGELOG.md`](https://github.com/less/less.js/blob/master/CHANGELOG.md) file. GitHub has [compare tool](https://github.com/less/less.js/compare/v2.5.3...master) which makes it easier.
+* Collect all changes into [`CHANGELOG.md`](https://github.com/less/less.js/blob/master/CHANGELOG.md) file. GitHub has [compare tool](https://github.com/less/less.js/compare/v2.5.3...master) which makes it easier.
 * Update version number in [`lib/less/index.js`](https://github.com/less/less.js/blob/4bd587818c094acfcbfa9c462e3464266f2430b8/lib/less/index.js).
 * Update version number in [`package.json`](https://github.com/less/less.js/blob/4bd587818c094acfcbfa9c462e3464266f2430b8/package.json).
+
+Example can be [found here](https://github.com/less/less.js/commit/33fa72767e7474f3aedbbff83d8343217c08f58a).
+
+## 3. Rebuild, Test and Commit
+* Rebuild `grunt dist`.
+* Test `grunt test`.
+* Commit `git commit -a`.
+* Tag `git tag v<version-number>`. Type `git tag` to see format of previous tags.
