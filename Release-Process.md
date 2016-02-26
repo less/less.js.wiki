@@ -47,4 +47,5 @@ Update version number, rebuild and release
 TODO: then what? https://github.com/less/less-docs/issues/394#issuecomment-181076137
 
 ## 6. Update Less-preview
+Link to [Less-preview repo](https://github.com/less/less-preview).
 TODO: how to do it? 
