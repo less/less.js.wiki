@@ -17,4 +17,4 @@ All tests should pass on green.
 ## 2. Update Version and Changelog
 * Collect all changes put them into [`CHANGELOG.md`](https://github.com/less/less.js/blob/master/CHANGELOG.md) file. GitHub has [compare tool](https://github.com/less/less.js/compare/v2.5.3...master) which makes it easier.
 * Update version number in [`lib/less/index.js`](https://github.com/less/less.js/blob/4bd587818c094acfcbfa9c462e3464266f2430b8/lib/less/index.js).
-* Update version numbber in [`package.json`](https://github.com/less/less.js/blob/4bd587818c094acfcbfa9c462e3464266f2430b8/package.json).
+* Update version number in [`package.json`](https://github.com/less/less.js/blob/4bd587818c094acfcbfa9c462e3464266f2430b8/package.json).
