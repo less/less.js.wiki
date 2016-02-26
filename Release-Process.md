@@ -1,5 +1,5 @@
 ## 0. Prerequisites
-You need to have npm account and that account must be listed as less package owner on [npm](https://www.npmjs.com/package/less). 
+You need to have npm account and that account must be listed as less package owner on [npm](https://www.npmjs.com/package/less). Package ownership is managed via [npm owner](https://docs.npmjs.com/cli/owner) command.
 
 * New npm account can be created either on web page or via `npm adduser` command [manual](https://docs.npmjs.com/cli/adduser).
 * Log into npm account using either `npm adduser` or `npm login` command.
