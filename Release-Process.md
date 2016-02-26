@@ -41,8 +41,10 @@ Update or clone documentation repo:
 Update version number, rebuild and release
 * Update version number inside [`data\less.json`](https://github.com/less/less-docs/blob/5e40fbc5c8dff7c1a65743629ff4154f98191377/data/less.json) file.
 * Rebuild `grunt`.
+* Commit changes `git commit -a`.
+* Push changes `git push`.
 
-https://github.com/less/less-docs/issues/394#issuecomment-181076137
+TODO: then what? https://github.com/less/less-docs/issues/394#issuecomment-181076137
 
 ## 6. Update Less-preview
-TODO
+TODO: how to do it? 
