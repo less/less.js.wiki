@@ -34,7 +34,7 @@ Example can be [found here](https://github.com/less/less.js/commit/33fa72767e747
 [Less.js on npm](https://www.npmjs.com/package/less) should now show correct version.
 
 ## 5. Update Documentation
-Update or clone documentation repo:
+Update or clone [documentation repo](https://github.com/less/less-docs/):
 * Clone documentation `git clone https://github.com/less/less-docs.git`.
 * Install dependencies `npm install`.
 
@@ -48,4 +48,5 @@ TODO: then what? https://github.com/less/less-docs/issues/394#issuecomment-18107
 
 ## 6. Update Less-preview
 Link to [Less-preview repo](https://github.com/less/less-preview).
+
 TODO: how to do it? 
