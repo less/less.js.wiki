@@ -10,6 +10,6 @@ Clone less.js and run unit tests:
 * `git clone https://github.com/less/less.js.git`
 * `cd less.js`
 * `npm install`
-
-## 2. Test
 * `grunt test`
+
+All tests should pass on green. 
