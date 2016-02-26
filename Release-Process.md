@@ -30,3 +30,5 @@ Example can be [found here](https://github.com/less/less.js/commit/33fa72767e747
 
 ## 4. Npm Publish
 * `npm publish`
+
+[Less.js on npm](https://www.npmjs.com/package/less) should now show correct version.
