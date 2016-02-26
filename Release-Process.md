@@ -21,7 +21,7 @@ All tests should pass on green.
 
 Example can be [found here](https://github.com/less/less.js/commit/33fa72767e7474f3aedbbff83d8343217c08f58a).
 
-## 3. Rebuild, Test and Commit
+## 3. Rebuild, Test and Tag
 * Rebuild `grunt dist`.
 * Test `grunt test`.
 * Commit `git commit -a`.
