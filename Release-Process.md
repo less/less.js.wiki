@@ -26,3 +26,4 @@ Example can be [found here](https://github.com/less/less.js/commit/33fa72767e747
 * Test `grunt test`.
 * Commit `git commit -a`.
 * Tag `git tag v<version-number>`. Type `git tag` to see format of previous tags.
+* Push changes to GitHub `git push --tags`.
