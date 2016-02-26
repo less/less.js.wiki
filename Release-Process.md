@@ -32,3 +32,17 @@ Example can be [found here](https://github.com/less/less.js/commit/33fa72767e747
 * `npm publish`
 
 [Less.js on npm](https://www.npmjs.com/package/less) should now show correct version.
+
+## 5. Update Documentation
+Update or clone documentation repo:
+* Clone documentation `git clone https://github.com/less/less-docs.git`.
+* Install dependencies `npm install`.
+
+Update version number, rebuild and release
+* Update version number inside [`data\less.json`](https://github.com/less/less-docs/blob/5e40fbc5c8dff7c1a65743629ff4154f98191377/data/less.json) file.
+* Rebuild `grunt`.
+
+https://github.com/less/less-docs/issues/394#issuecomment-181076137
+
+## 6. Update Less-preview
+TODO
